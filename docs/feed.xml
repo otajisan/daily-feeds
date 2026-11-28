@@ -4,8 +4,16 @@
 <title>daily-feeds</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Sat, 28 Nov 2026 16:06:09 +0000</lastBuildDate>
+<lastBuildDate>Sat, 28 Nov 2026 18:06:53 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Code-driven AI illustrations are more useful than images from dedicated image models</title>
+<link>https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/</link>
+<guid isPermaLink="true">https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/</guid>
+<pubDate>Sat, 28 Nov 2026 17:45:40 +0000</pubDate>
+<category>Simon Willison</category>
+<description>An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative "design" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them witho — Simon Willison / score: 65 (最新LLMのビジュアル生成トレンドに関する有益な知見)</description>
+</item>
 <item>
 <title>Apple Kukatpallyの壁紙とステッカー配布中〜12月10日開店</title>
 <link>https://iphone-mania.jp/funny-609294/</link>
@@ -55,6 +63,14 @@
 <description>「Nape Pro」をDJ機材専門店ORAIRECORDに持ち込み、DJコントローラーとしてプレイを実演。はたして、ORAIRECORD ようすけさんの反応は？ — ギズモード・ジャパン / score: 25 (DJ機器のデモ実演記事のため)</description>
 </item>
 <item>
+<title>GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims | Malspark</title>
+<link>https://malspark.com/blog/malicious-gguf-models-hugging-face/</link>
+<guid isPermaLink="true">https://malspark.com/blog/malicious-gguf-models-hugging-face/</guid>
+<pubDate>Sat, 28 Nov 2026 12:44:56 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims A scan of all 3273389 public Hugging Face model repositories found five malicious models downloaded 2428 times. The main campaign, Mir2k, hides a Windows remote access trojan at the end of GGUF files and later arms the chat... — はてなブックマーク テクノロジー / score: 90 (Hugging Faceでの悪意あるモデル拡散という深刻なセキュリティ脅威)</description>
+</item>
+<item>
 <title>GitHub Actions の lockfile と workflow 定義がずれたとき何が起こるのか - blog.re-taro.dev</title>
 <link>https://blog.re-taro.dev/p/01M7MSE6RTX3ZBPPK94XZC6ZZW/</link>
 <guid isPermaLink="true">https://blog.re-taro.dev/p/01M7MSE6RTX3ZBPPK94XZC6ZZW/</guid>
@@ -85,6 +101,14 @@
 <pubDate>Sat, 28 Nov 2026 12:07:43 +0000</pubDate>
 <category>はてなブックマーク テクノロジー</category>
 <description>なゆえんじん @nayuengin 人類はまだ、「 Windowsキー + Shift + T 」で、本来文字としてコピーできないはずの画像をOCRで無理やり文字列としてコピーして使用できるという事実を意外と知らない 2026-11-28 12:00:03 なゆえんじん @nayuengin 補足：これはPowerToys（Microsoft公式の無料ツール）のText Extractorの機能... — はてなブックマーク テクノロジー / score: 45 (開発者向けの便利なOCR小技として実用的)</description>
+</item>
+<item>
+<title>Farewell · Issue #601 · p-e-w/heretic</title>
+<link>https://github.com/p-e-w/heretic/issues/601</link>
+<guid isPermaLink="true">https://github.com/p-e-w/heretic/issues/601</guid>
+<pubDate>Sat, 28 Nov 2026 12:02:25 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>Dear friends of Heretic, as foreshadowed a while ago, my journey has now come to an end. Unfortunately, this includes my work on Heretic, which has meant so much to me. I sincerely regret the inconvenience this will cause the community. I am archiving this repository to preserve it in its current... — はてなブックマーク テクノロジー / score: 25 (特定ツールの開発終了に関するお知らせで影響範囲が狭いため)</description>
 </item>
 <item>
 <title>ISUCONの立ち上げから現在まで関わった15年、運営と引き継ぎの記録 - 941::blog</title>
@@ -349,14 +373,6 @@
 <pubDate>Sat, 28 Nov 2026 09:23:13 +0000</pubDate>
 <category>はてなブックマーク テクノロジー</category>
 <description>JJUG CCC 2026 Fall の講演資料です CQRS+ES を実践するために必要な、実装の手法からモデリング、各種落とし穴の対策等をお話しています イベント概要：https://jjug.doorkeeper.jp/events/199505 CQRS+ES実践ガイド：https:/… — はてなブックマーク テクノロジー / score: 60 (CQRS+ESの実践手法やモデリングの解説資料)</description>
-</item>
-<item>
-<title>[tauri] Android で端末内のメディアファイルの一覧を読み取る</title>
-<link>https://zenn.dev/oka_yu/articles/7da254086a2986</link>
-<guid isPermaLink="true">https://zenn.dev/oka_yu/articles/7da254086a2986</guid>
-<pubDate>Sat, 28 Nov 2026 09:19:15 +0000</pubDate>
-<category>Zenn トレンド</category>
-<description>Android のファイルシステムは他の Platform と比べてしばしば独特です。 Tauri 公式が提供している File system plugin や Dialog plugin はこれを上手く抽象化してクロスプラットフォームに使えるようにしてくれています。 例えば、アプリのみがアクセスできるプライベートなディレクトリへのアクセスやファイルピッカー、ファイルセーバーなどはプラットフォームに関わらず利用することができます。 しかし、いくつかの機能は Android 独自の制限により利用できません。この例として挙げられるのが、様々なアプリやユーザーがアクセスできる所謂「公開ディレク... — Zenn トレンド / score: 40 (TauriでのAndroid開発に関する知見)</description>
 </item>
 <item>
 <title>OpenAIがAppleを反訴 AI巡り対立</title>
@@ -783,28 +799,12 @@
 <description>リモートワークをすると朝晩の通勤やオフィスビル内の移動がなくなるため、オフィスに出勤する時より仕事がはかどるという人もいるはず。その一方で、リモートワークによって日々の運動時間が大きく減ってしまう可能性があるとの研究結果が発表されました。 続きを読む... — GIGAZINE / score: 30 (リモートワークと運動量に関する健康科学の話題)</description>
 </item>
 <item>
-<title>Amazon CloudFrontで固定IPあるいは証明書を持つユーザーのみのアクセスを許可する構成</title>
-<link>https://zenn.dev/aws_japan/articles/cloudfront-mtls-ip-or-cert</link>
-<guid isPermaLink="true">https://zenn.dev/aws_japan/articles/cloudfront-mtls-ip-or-cert</guid>
-<pubDate>Sat, 28 Nov 2026 02:37:47 +0000</pubDate>
-<category>Zenn トレンド</category>
-<description>社内向けや取引先向けの Web アプリケーションを、セキュリティグループの IP 許可リストで守っていることは多いと思います。ところが、在宅勤務や外出先の利用者のように送信元の IP を固定できない人が増えると、IP 制限だけでは運用がしんどくなります。そこで、登録済みの IP からの接続か、クライアント証明書を持っているかのいずれかの条件で通信を許可するという要件を考えます。 クライアントにも証明書を出させて検証する TLS を mTLS（相互 TLS）と呼び、Amazon CloudFront では利用者と CloudFront の間の mTLS を viewer mTLS として使... — Zenn トレンド / score: 60 (CloudFrontを用いた実用的なアクセス制御の解説)</description>
-</item>
-<item>
 <title>Amazonブラックフライデー先行セール対象のApple製品と割引率まとめ</title>
 <link>https://iphone-mania.jp/sale-609280/</link>
 <guid isPermaLink="true">https://iphone-mania.jp/sale-609280/</guid>
 <pubDate>Sat, 28 Nov 2026 02:30:44 +0000</pubDate>
 <category>iPhone Mania</category>
 <description>Amazonが開催しているブラックフライデー先行セール対象のApple製品（新品）の販売価格と割引率をまとめました。iPhone・iPad・Apple Watch・Mac・Apple Pencilなどが対象です。Amaz […] — iPhone Mania / score: 25 (AmazonセールにおけるApple製品の割引まとめ)</description>
-</item>
-<item>
-<title>【セール】Shokzの骨伝導・イヤーカフ型・耳掛け型の各種イヤホンが最大31％オフに</title>
-<link>https://taisy0.com/2026/11/28/231059.html</link>
-<guid isPermaLink="true">https://taisy0.com/2026/11/28/231059.html</guid>
-<pubDate>Sat, 28 Nov 2026 02:00:00 +0000</pubDate>
-<category>気になる、記になる…</category>
-<description>昨日よりAmazonが「Amazon ブラックフライデー」の先行セールをスタートしましたが、Shokzの各種ワイヤレスイヤホンが最大31％オフとなっています。 期間中は、スポーツシーンに適した骨伝導イヤホンから、日常にな […] — 気になる、記になる… / score: 20 (イヤホンのAmazonセール情報)</description>
 </item>
 </channel>
 </rss>
