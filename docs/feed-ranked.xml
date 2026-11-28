@@ -4,7 +4,7 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Sat, 28 Nov 2026 12:08:15 +0000</lastBuildDate>
+<lastBuildDate>Sat, 28 Nov 2026 14:05:29 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>[95] 「Apache Tomcat」に“致命的”な脆弱性、修正版は未公開／未認証ノードがクラスターに参加可能に。対象環境では「TLS 1.2」への切り替えを推奨</title>
@@ -149,14 +149,6 @@
 <pubDate>Fri, 27 Nov 2026 23:24:49 +0000</pubDate>
 <category>はてなブックマーク テクノロジー</category>
 <description>「脆弱性対応をしてほしい」と頼まれたとき、古い PHP や Laravel のシステムでまずやるべきことは、個別のパッチ当てではありません。サポートが切れたバージョンには、もうセキュリティ修正が出ないからです。脆弱性対応の本体はサポートされているバージョンまで上げることです。 上げると聞くと大仕事に思えますが、... — はてなブックマーク テクノロジー / score: 85 (古いPHPの脆弱性対応とRectorの活用)</description>
-</item>
-<item>
-<title>[85] GMO、サーバー貸出事業で不正アクセス　顧客情報51万件漏洩 - 日本経済新聞</title>
-<link>https://www.nikkei.com/article/DGXZQOUC27B210X21C26A1000000/</link>
-<guid isPermaLink="true">https://www.nikkei.com/article/DGXZQOUC27B210X21C26A1000000/</guid>
-<pubDate>Fri, 27 Nov 2026 22:28:30 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>GMOインターネットグループ傘下のGMOペパボは27日、サーバーの貸し出しサービスで不正アクセスがあったと発表した。顧客情報51万6564件が流出した可能性がある。個人情報に加え、一部顧客のパスワード計約12万件の漏洩も確認されたという。不正アクセスがあったのはGMOペパボが提供する「ロリポップ！レンタルサーバー」... — はてなブックマーク テクノロジー / score: 85 (大規模なサーバー不正アクセスと情報漏洩)</description>
 </item>
 <item>
 <title>[85] マイナアプリ 旧Ver.に脆弱性</title>
@@ -466,9 +458,9 @@
 <title>[75] NVIDIAが画像生成AI「Nemotron-Labs-Image-30B-A3B」を公開、拡散モデルではなく自己回帰モデルを採用しハーネスと組み合わせてGPT-Image-2超えを達成</title>
 <link>https://gigazine.net/news/20261127-nemotron-labs-image-30b-a3b/</link>
 <guid isPermaLink="true">https://gigazine.net/news/20261127-nemotron-labs-image-30b-a3b/</guid>
-<pubDate>Fri, 27 Nov 2026 03:48:52 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>NVIDIAが画像生成AIモデル「Nemotron-Labs-Image-30B-A3B」をオープンウェイトモデルとして無償公開しました。 nvidia/Nemotron-Labs-Image-30B-A3B · Hugging Face https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B Checkout NVIDIA's Nemotron-Labs-VisualCreation and Nemotron-Labs-Image-30B-A3B. Nemot... — はてなブックマーク テクノロジー / score: 75 (NVIDIAの自己回帰型画像生成AIモデル公開)</description>
+<pubDate>Fri, 27 Nov 2026 03:40:00 +0000</pubDate>
+<category>GIGAZINE</category>
+<description>NVIDIAが画像生成AIモデル「Nemotron-Labs-Image-30B-A3B」をオープンウェイトモデルとして無償公開しました。 続きを読む... — GIGAZINE / score: 75 (NVIDIAの自己回帰型画像生成AIモデル公開)</description>
 </item>
 <item>
 <title>[75] Androidアプリ開発者はまもなく自身の住所を公開しなければならなくなる</title>
@@ -735,14 +727,6 @@
 <description>WebKit/JavaScriptCore の Array.prototype.flat の実装において，数値配列に対する処理を最適化して高速に動作するようにしたので，本記事ではそのパッチについて述べていきます． 対象のパッチは次の通りです． JavaScript の Array.prototype.flat は組み込みの Array オブジェクトのメソッドで，ネストした配列を任意の深さまで再帰的に辿って展開します．JSC の従来の実装では，全ての配列に対して次の処理を順に行っていました． 配列を再帰的に辿り，flat() 適用後の配列のサイズを計算する その分のメモリ領域を確保する 配... — Zenn トレンド / score: 70 (JavaScriptエンジンにおける配列処理の高速化)</description>
 </item>
 <item>
-<title>[70] Claude Code で KiCad 基板を設計して JLCPCB に発注し、Codex とも同じ条件で比べた</title>
-<link>https://zenn.dev/kzchd/articles/ai-kicad-pihat-claude-codex</link>
-<guid isPermaLink="true">https://zenn.dev/kzchd/articles/ai-kicad-pihat-claude-codex</guid>
-<pubDate>Fri, 27 Nov 2026 10:30:05 +0000</pubDate>
-<category>Zenn トレンド</category>
-<description>注文した基板の KiCad レンダー（端子台の凡例を入れる前）。65 × 56.5mm、2 層 11 月の後半に、Claude Code に KiCad で Raspberry Pi 用の I/O 基板を設計してもらい、JLCPCB に注文しました。5 枚のうち 2 枚は部品の実装つきで、送料込み $40.44 です。そのあと、同じ依頼文を Codex と Claude Code の両方に出して、一から設計させて比べてみました（こちらは見積もりまで）。 実際に動くかは、基板が届いてから確かめます。 AI に基板を設計させて発注した記事は、もういくつもあります（Nobkat さんの全自動設... — Zenn トレンド / score: 70 (AIを活用した基板設計の比較検証)</description>
-</item>
-<item>
 <title>[70] NVIDIAが海賊版書籍を配布しAdobeと共有したと著者らが主張</title>
 <link>https://gigazine.net/news/20261127-nvidia-adobe-pirate/</link>
 <guid isPermaLink="true">https://gigazine.net/news/20261127-nvidia-adobe-pirate/</guid>
@@ -805,6 +789,22 @@
 <pubDate>Tue, 24 Nov 2026 10:53:00 +0000</pubDate>
 <category>窓の杜</category>
 <description>ベルギーのCrystalIDEAは11月17日（現地時間）、Webブラウザーなどのプロファイルを最適化して動作を高速化するツール「SpeedyFox」v3.0.0を公開した。2012年のv2.0以来、約14年ぶりのメジャーバージョンアップとなる。前バージョンのv2.0.30（2020年10月）からも、約6年ぶりの更新だ。 — 窓の杜 / score: 70 (約14年ぶりとなるSpeedyFoxのメジャーアップデート)</description>
+</item>
+<item>
+<title>[70] [AINews] Jensen Is Back! and OpenAI Shows Its Pretraining Curve, joined by Microsoft</title>
+<link>https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft/</link>
+<guid isPermaLink="true">https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft/</guid>
+<pubDate>Tue, 24 Nov 2026 04:14:16 +0000</pubDate>
+<category>Latent Space</category>
+<description>November 23, 2026 — Nvidia reinstates its founder, and OpenAI publishes its internal loss curve and proposes a shared training limit. — Latent Space / score: 70 (NVIDIAとOpenAIの最新動向に関するニュース)</description>
+</item>
+<item>
+<title>[70] Clay helps sales teams win with Codex and ChatGPT</title>
+<link>https://openai.com/business/customer-stories/clay-plugins-openai</link>
+<guid isPermaLink="true">https://openai.com/business/customer-stories/clay-plugins-openai</guid>
+<pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+<category>OpenAI News</category>
+<description>ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning. — OpenAI News / score: 70 (企業におけるChatGPT/Codex活用の事例発表)</description>
 </item>
 </channel>
 </rss>
