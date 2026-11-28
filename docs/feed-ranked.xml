@@ -4,7 +4,7 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Sat, 28 Nov 2026 20:05:38 +0000</lastBuildDate>
+<lastBuildDate>Sat, 28 Nov 2026 22:05:29 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>[95] 「Apache Tomcat」に“致命的”な脆弱性、修正版は未公開／未認証ノードがクラスターに参加可能に。対象環境では「TLS 1.2」への切り替えを推奨</title>
@@ -415,6 +415,14 @@
 <description>Amazon CloudWatch now offers basic OpenTelemetry enrichment for AWS service metrics at no additional cost. Basic enrichment turns the metrics that AWS services publish to CloudWatch into OpenTelemetry data points you can query with PromQL. It covers metrics that identify a resource, such as Amazon EC2 CPUUtilization with an InstanceId dimension. Enriched metrics get resource attributes for the Amazon Resource Name, cloud provider, Region, and account ID, plus an instrumentation scope naming the  — AWS What's New / score: 75 (AWS CloudWatchとOpenTelemetryの機能拡張)</description>
 </item>
 <item>
+<title>[75] Codex CLI に貼った API キーは ~/.codex/sessions と SQLite に平文で残る：codex delete 後も DB ファイルに文字列が残り、--ephemeral なら残らなかった（Codex CLI 0.172.0で確認）</title>
+<link>https://qiita.com/supportapp3/items/48ddf2dba69dc2382f41?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+<guid isPermaLink="true">https://qiita.com/supportapp3/items/48ddf2dba69dc2382f41?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+<pubDate>Fri, 27 Nov 2026 20:16:53 +0000</pubDate>
+<category>Qiita 人気記事</category>
+<description>先に結論 「このキーで 401 になる: sk-...」のように、Codex CLI のプロンプトに API キーを貼ったとき、それがどこに残るかを試しました（ダミーのキーで確認）。 操作 HOME 以下でキーの文字列が見つかった場所 codex exec... — Qiita 人気記事 / score: 75 (CLIツールにおけるAPIキー平文保存のセキュリティ懸念)</description>
+</item>
+<item>
 <title>[75] GoogleがAIエージェントによるGmailなどへのAPI直接アクセスを制限へ、MCPサーバーかCLIの使用を要求</title>
 <link>https://gigazine.net/news/20261127-google-workspace-ai-tools-mcp/</link>
 <guid isPermaLink="true">https://gigazine.net/news/20261127-google-workspace-ai-tools-mcp/</guid>
@@ -717,14 +725,6 @@
 <pubDate>Fri, 27 Nov 2026 13:56:11 +0000</pubDate>
 <category>Kotlin Blog</category>
 <description>Today, we’re launching the Kotlin Security Newsletter, a single place where you can track security fixes across Kotlin and its ecosystem. We’ll collect recent security fixes across the projects we cover in one digest, publish it on our blog, and send it to your inbox, so you don’t have to follow each Kotlin library or […] — Kotlin Blog / score: 70 (Kotlinエコシステム全体のセキュリティ情報を提供する新企画)</description>
-</item>
-<item>
-<title>[70] 【初心者向け】CrowdStrikeについてわかりやすく解説する</title>
-<link>https://qiita.com/R_Takei/items/17125ea74ff7688649d5?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-<guid isPermaLink="true">https://qiita.com/R_Takei/items/17125ea74ff7688649d5?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-<pubDate>Fri, 27 Nov 2026 12:36:32 +0000</pubDate>
-<category>Qiita 人気記事</category>
-<description>1. はじめに 昨今、企業の情報漏洩やランサムウェアによるシステム障害など、サイバー攻撃に関するニュースを目にする機会が増えています。というか、毎日新たに情報漏洩したというニュースが出てくるため、目にしない日のほうが珍しい気が。。。 ITエンジニアとしてシステムを安全に運... — Qiita 人気記事 / score: 70 (CrowdStrikeのセキュリティ基礎解説)</description>
 </item>
 <item>
 <title>[70] NVIDIAが海賊版書籍を配布しAdobeと共有したと著者らが主張</title>
