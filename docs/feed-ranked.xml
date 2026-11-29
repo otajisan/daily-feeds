@@ -4,7 +4,7 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Sun, 29 Nov 2026 02:08:52 +0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 04:07:48 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>[95] 「Apache Tomcat」に“致命的”な脆弱性、修正版は未公開／未認証ノードがクラスターに参加可能に。対象環境では「TLS 1.2」への切り替えを推奨</title>
@@ -154,9 +154,9 @@
 <title>[85] 古い PHP / Laravel の脆弱性対応は、Rector と AI でだいたい簡単に終わる</title>
 <link>https://zenn.dev/miraizuk/articles/ae8db2bc3ff561</link>
 <guid isPermaLink="true">https://zenn.dev/miraizuk/articles/ae8db2bc3ff561</guid>
-<pubDate>Fri, 27 Nov 2026 23:24:49 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>「脆弱性対応をしてほしい」と頼まれたとき、古い PHP や Laravel のシステムでまずやるべきことは、個別のパッチ当てではありません。サポートが切れたバージョンには、もうセキュリティ修正が出ないからです。脆弱性対応の本体はサポートされているバージョンまで上げることです。 上げると聞くと大仕事に思えますが、... — はてなブックマーク テクノロジー / score: 85 (古いPHPの脆弱性対応とRectorの活用)</description>
+<pubDate>Fri, 27 Nov 2026 16:15:44 +0000</pubDate>
+<category>Zenn トレンド</category>
+<description>「脆弱性対応をしてほしい」と頼まれたとき、古い PHP や Laravel のシステムでまずやるべきことは、個別のパッチ当てではありません。サポートが切れたバージョンには、もうセキュリティ修正が出ないからです。脆弱性対応の本体はサポートされているバージョンまで上げることです。 上げると聞くと大仕事に思えますが、今は Rector で機械的に書き換え、残りを AI に直させれば、たいていのシステムでは想像するほど大変ではありません。何から手を付ければいいかを、順に書きます。 2026 年 11 月 28 日時点の公式の情報です。 PHP 8.2 は、あと 1 か月ほどでセキュリティ修正が終... — Zenn トレンド / score: 85 (古いPHPの脆弱性対応とRectorの活用)</description>
 </item>
 <item>
 <title>[85] マイナアプリ 旧Ver.に脆弱性</title>
@@ -375,6 +375,14 @@
 <description>Cloudflareは2026年11月12日、AIエージェント向けブラウザ「Kitesurf」をApache 2.0ライセンスのもと、GitHub上でオープンソースとして公開した。 — gihyo.jp / score: 80 (Cloudflare製AI向け軽量ブラウザの公開)</description>
 </item>
 <item>
+<title>[75] 一億総“標的”時代　Googleアカウントを「高度な保護」で死守する</title>
+<link>https://www.watch.impress.co.jp/docs/topic/2158618.html</link>
+<guid isPermaLink="true">https://www.watch.impress.co.jp/docs/topic/2158618.html</guid>
+<pubDate>Sun, 29 Nov 2026 02:00:25 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>一億総“標的”時代 Googleアカウントを「高度な保護」で死守する — はてなブックマーク テクノロジー / score: 75 (Googleアカウントの高度な保護に関する重要セキュリティ解説)</description>
+</item>
+<item>
 <title>[75] Codexの余計な通信データが削減に。受信量は80％減、会話スレッドは7.48MB→930KB</title>
 <link>https://www.gizmodo.jp/article/2611-codex-reduces-network-traffic/</link>
 <guid isPermaLink="true">https://www.gizmodo.jp/article/2611-codex-reduces-network-traffic/</guid>
@@ -429,14 +437,6 @@
 <pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate>
 <category>GIGAZINE</category>
 <description>Googleは2027年2月1日から、AIエージェントがGmailやGoogleドライブなどのGoogle Workspaceのサービスにアクセスする際に公式のMCPサーバーやGoogle Workspace CLIを使用するよう求める方針を発表しました。GmailのMCPサーバーを巡ってはメールの送信などが一部の開発者に限定されていることが指摘されていましたが、記事作成時点で機能制限に関する記述がすでに変更されています。 続きを読む... — GIGAZINE / score: 75 (Google WorkspaceへのAIアクセス制限とAPI仕様変更)</description>
-</item>
-<item>
-<title>[75] 組織で結果を出すAI駆動開発 全開発工程を自動化するアーキテクチャ設計の実践知</title>
-<link>https://speakerdeck.com/sergicalsix/ai-driven-development-in-organizations/</link>
-<guid isPermaLink="true">https://speakerdeck.com/sergicalsix/ai-driven-development-in-organizations/</guid>
-<pubDate>Fri, 27 Nov 2026 08:07:20 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>組織で結果を出すAI駆動開発 全開発工程を自動化するアーキテクチャ設計の実践知 アーキテクチャConference 2026の登壇資料はこちらです。 — はてなブックマーク テクノロジー / score: 75 (AI駆動開発のアーキテクチャ設計手法)</description>
 </item>
 <item>
 <title>[75] AIエージェントにも開発マニュアルを ―NVIDIAエンジニア、Linux 7.5に向けて“AIエージェントスキルシリーズ”を提出</title>
