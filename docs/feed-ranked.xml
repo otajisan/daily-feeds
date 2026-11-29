@@ -4,7 +4,7 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Sun, 29 Nov 2026 12:08:15 +0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 14:05:54 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>[95] 「Apache Tomcat」に“致命的”な脆弱性、修正版は未公開／未認証ノードがクラスターに参加可能に。対象環境では「TLS 1.2」への切り替えを推奨</title>
@@ -127,6 +127,14 @@
 <description>Today, we’re introducing Gemini 4 Neon — Gemini (Google Blog) / score: 88 (Googleの新型モデルGemini 4 Neonの発表)</description>
 </item>
 <item>
+<title>[85] ゼロデイ攻撃 AI悪用で拡大恐れ</title>
+<link>https://news.yahoo.co.jp/pickup/6604473?source=rss</link>
+<guid isPermaLink="true">https://news.yahoo.co.jp/pickup/6604473?source=rss</guid>
+<pubDate>Sun, 29 Nov 2026 13:42:25 +0000</pubDate>
+<category>Yahoo!ニュース IT</category>
+<description> — Yahoo!ニュース IT / score: 85 (AI悪用によるゼロデイ攻撃拡大の懸念に関する報道)</description>
+</item>
+<item>
 <title>[85] Codex の対話画面に貼った API キーは ~/.codex/history.jsonl に平文で残る：codex delete 後も残り、history.persistence=none なら history.jsonl は作られなかった（Codex CLI 0.172.0で確認）</title>
 <link>https://qiita.com/supportapp3/items/55f1db682b80365426ea?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
 <guid isPermaLink="true">https://qiita.com/supportapp3/items/55f1db682b80365426ea?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
@@ -165,14 +173,6 @@
 <pubDate>Fri, 27 Nov 2026 16:15:44 +0000</pubDate>
 <category>Zenn トレンド</category>
 <description>「脆弱性対応をしてほしい」と頼まれたとき、古い PHP や Laravel のシステムでまずやるべきことは、個別のパッチ当てではありません。サポートが切れたバージョンには、もうセキュリティ修正が出ないからです。脆弱性対応の本体はサポートされているバージョンまで上げることです。 上げると聞くと大仕事に思えますが、今は Rector で機械的に書き換え、残りを AI に直させれば、たいていのシステムでは想像するほど大変ではありません。何から手を付ければいいかを、順に書きます。 2026 年 11 月 28 日時点の公式の情報です。 PHP 8.2 は、あと 1 か月ほどでセキュリティ修正が終... — Zenn トレンド / score: 85 (古いPHPの脆弱性対応とRectorの活用)</description>
-</item>
-<item>
-<title>[85] マイナアプリ 旧Ver.に脆弱性</title>
-<link>https://news.yahoo.co.jp/pickup/6604215?source=rss</link>
-<guid isPermaLink="true">https://news.yahoo.co.jp/pickup/6604215?source=rss</guid>
-<pubDate>Fri, 27 Nov 2026 09:12:52 +0000</pubDate>
-<category>Yahoo!ニュース IT</category>
-<description> — Yahoo!ニュース IT / score: 85 (マイナアプリ旧バージョンのセキュリティ脆弱性)</description>
 </item>
 <item>
 <title>[85] NVIDIAがシンガポールなど東南アジア4カ国へのサーバー出荷停止をDELLやSupermicroなどに指示</title>
@@ -583,14 +583,6 @@
 <description>Automated API discovery and protection are now generally available, enabling you to discover every API behind Amazon API Gateway, Application Load Balancers, and Amazon CloudFront across your AWS Organization and protect them using AWS WAF. Discovery is available through the new API Gateway API Portal, which identifies the APIs automatically from traffic logs and service configuration records, with no agents to deploy or logs to forward. The API Portal classifies the APIs it finds, identifies zo — AWS What's New / score: 75 (AWS全体でのAPIセキュリティ自動発見・保護機能の一般提供)</description>
 </item>
 <item>
-<title>[75] 著名なRust製OSSをLean 4で形式検証してみたら、めちゃめちゃバグが見つかった話</title>
-<link>https://zenn.dev/koukyosyumei/articles/31c8fcf4da45b7</link>
-<guid isPermaLink="true">https://zenn.dev/koukyosyumei/articles/31c8fcf4da45b7</guid>
-<pubDate>Mon, 23 Nov 2026 05:17:05 +0000</pubDate>
-<category>Zenn トレンド</category>
-<description>こんにちは。コロンビア大学の博士課程でシステムセキュリティ・形式検証の研究をしている Koukyosyumei です。 今回は、ざっくり言うと、Rust製の有名なOSSをLean 4で形式検証するベンチマークを作っていたら、思いがけず実際のセキュリティ脆弱性をいくつも発見してしまった、という話です。 現在私がやっているプロジェクトの一つに、RustのWebアプリケーションをLean 4で形式検証できるフレームワーク h5i があります。h5iは、RustのWebフレームワークであるAxumをベースに、アプリケーションの重要なロジックをLean 4に変換し、認可、データの分離、ビジネスロジ... — Zenn トレンド / score: 75 (形式検証を用いたRust製OSSの脆弱性発見)</description>
-</item>
-<item>
 <title>[75] Cloudflare Radarの「Zero Wire」、脆弱性の影響範囲や深刻度を調べられるページをCVEごとに公開</title>
 <link>https://gihyo.jp/article/2026/11/cloudflare-zero-wire-cve-pages?utm_source=feed</link>
 <guid isPermaLink="true">https://gihyo.jp/article/2026/11/cloudflare-zero-wire-cve-pages?utm_source=feed</guid>
@@ -805,6 +797,14 @@
 <pubDate>Mon, 23 Nov 2026 20:00:00 +0000</pubDate>
 <category>AWS What's New</category>
 <description>Today, Amazon API Gateway announces API Portal , a new feature that discovers, governs, and documents the APIs and AI endpoints behind Amazon API Gateway, Application Load Balancer, and Amazon CloudFront across your AWS organization. Many organizations can't see which APIs are running, which were never registered, which are no longer maintained, and which lack protection. API Portal builds a continuously updated inventory using AWS-side traffic logs and service configuration records, with nothin — AWS What's New / score: 70 (AWS API Gatewayの新機能ポータル発表)</description>
+</item>
+<item>
+<title>[70] Evolving the Java Language: An Inside Perspective</title>
+<link>https://inside.java/2026/11/23/evolving-java-language/</link>
+<guid isPermaLink="true">https://inside.java/2026/11/23/evolving-java-language/</guid>
+<pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+<category>Inside Java</category>
+<description>In this JavaOne keynote, Java Language Architect Brian Goetz takes you inside the process of evolving Java. Through examples spanning lambdas, records, pattern matching, virtual threads, etc., he explores the decisions, constraints, and tradeoffs behind features that feel like they’ve always belonged. — Inside Java / score: 70 (Javaの言語進化のプロセスと将来展望に関する基調講演。)</description>
 </item>
 </channel>
 </rss>
