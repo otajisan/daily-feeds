@@ -4,7 +4,7 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Sun, 29 Nov 2026 16:06:20 +0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 18:07:17 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>[95] 「Apache Tomcat」に“致命的”な脆弱性、修正版は未公開／未認証ノードがクラスターに参加可能に。対象環境では「TLS 1.2」への切り替えを推奨</title>
@@ -263,6 +263,14 @@
 <description>I believe I have, working with Claude, discovered a proof of the Riemann Hypothesis. In fact, the method easily extends much further, resolving the so-called Generalized Riemann Hypothesis, and I expect, with more time, the Extended Riemann Hypothesis too. Claude and I have also formalized the arguments without assumptions. It is natural to feel that this is an end, in my case a loss of a principal guiding light, but what I saw during the course of progress so amazed me that I believe it is one  — Simon Willison / score: 85 (Claudeを活用したリーマン予想の証明に関する大きな話題)</description>
 </item>
 <item>
+<title>[85] ARMORY CASTLE Exploits vSphere</title>
+<link>https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere/</guid>
+<pubDate>Thu, 19 Nov 2026 14:00:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>Written by: Jayson Frost, Bryce Greathouse, Dhanesh Kizhakkinan, John Palmisano, Steve Rasch, Daniel Sislo, John Wolfram Introduction On Oct. 15, 2026, Mandiant and Google Threat Intelligence Group (GTIG) published a blog post detailing recent activity in which the suspected PRC-nexus threat actor ARMORY CASTLE (formerly tracked as UNC5221) exploited CVE-2026-102764, a zero-day vulnerability in BeyondTrust Remote Support, which was patched in BT26-05 . We also described some of the threat actor’ — Google Cloud Blog / score: 85 (VMware vSphereを狙うサイバー攻撃の解説)</description>
+</item>
+<item>
 <title>[85] Google、Gemini 4 Neonを発表 ——Carbonをもとに開発、複雑な作業をより短時間で</title>
 <link>https://gihyo.jp/article/2026/11/gemini-4-neon?utm_source=feed</link>
 <guid isPermaLink="true">https://gihyo.jp/article/2026/11/gemini-4-neon?utm_source=feed</guid>
@@ -375,6 +383,14 @@
 <description>ゼロから新たにレンダリングエンジンやJavaScriptエンジンを開発しWebブラウザとして実装する「Ladybird」の開発を進めている非営利の独立団体「Ladybird Browser Initiative」は、Ladybirdがアルフ... — Publickey / score: 75 (独自エンジンのブラウザがアルファ版到達という快挙)</description>
 </item>
 <item>
+<title>[75] Cryptography Incident Review Group</title>
+<link>https://cirg.org/</link>
+<guid isPermaLink="true">https://cirg.org/</guid>
+<pubDate>Sun, 29 Nov 2026 13:35:08 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>The CIRG is a group of cryptographers aiming to review and help navigate cryptanalytic advances. We advise on how to disclose a break, communicate with those affected, and plan for cryptographic resilience. If you would like to contribute, we would be glad to hear from you. Statements Forthcoming... — はてなブックマーク テクノロジー / score: 75 (暗号技術のインシデント対応に関する重要なグループ。)</description>
+</item>
+<item>
 <title>[75] 一億総“標的”時代　Googleアカウントを「高度な保護」で死守する</title>
 <link>https://www.watch.impress.co.jp/docs/topic/2158618.html</link>
 <guid isPermaLink="true">https://www.watch.impress.co.jp/docs/topic/2158618.html</guid>
@@ -383,7 +399,7 @@
 <description>一億総“標的”時代 Googleアカウントを「高度な保護」で死守する — はてなブックマーク テクノロジー / score: 75 (Googleアカウントの高度な保護に関する重要セキュリティ解説)</description>
 </item>
 <item>
-<title>[75] AIエージェントは古い AGENTS.md を9割信じる。一文足すだけで「コードに従う割合」が4%→91%に</title>
+<title>[75] 【AGENTS.md】AIは古い指示を9割信じる。一文足すだけで「コードに従う割合」が4%→91%に</title>
 <link>https://qiita.com/mizuki_wakabayashi/items/0521a6bcdf967e19a7da?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
 <guid isPermaLink="true">https://qiita.com/mizuki_wakabayashi/items/0521a6bcdf967e19a7da?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
 <pubDate>Sat, 28 Nov 2026 12:29:22 +0000</pubDate>
@@ -789,22 +805,6 @@
 <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
 <category>Inside Java</category>
 <description>In this JavaOne keynote, Java Language Architect Brian Goetz takes you inside the process of evolving Java. Through examples spanning lambdas, records, pattern matching, virtual threads, etc., he explores the decisions, constraints, and tradeoffs behind features that feel like they’ve always belonged. — Inside Java / score: 70 (Javaの言語進化のプロセスと将来展望に関する基調講演。)</description>
-</item>
-<item>
-<title>[70] ChatGPTのAIエージェントdots、米国のBusiness Standardで提供開始。Plusでは少数のユーザーを対象にテスト ——ChatGPTモバイルアプリに自分のdotとの会話を開く専用タブ</title>
-<link>https://gihyo.jp/article/2026/11/chatgpt-dots-expanded-access-and-mobile-app-redesign?utm_source=feed</link>
-<guid isPermaLink="true">https://gihyo.jp/article/2026/11/chatgpt-dots-expanded-access-and-mobile-app-redesign?utm_source=feed</guid>
-<pubDate>Fri, 20 Nov 2026 08:07:46 +0000</pubDate>
-<category>gihyo.jp</category>
-<description>OpenAIは2026年11月19日、AIエージェント「dots」の提供を米国のChatGPT Business Standardで始めた。個人向けのChatGPT Plusでは、少数のユーザーが試験的にdotsを利用できる。 — gihyo.jp / score: 70 (OpenAIの新AIエージェント提供開始)</description>
-</item>
-<item>
-<title>[70] Claude Codeに実験機能「Code Mode」を追加 ——Claudeが複数のツールをつなぐJavaScriptを生成</title>
-<link>https://gihyo.jp/article/2026/11/claude-code-mode?utm_source=feed</link>
-<guid isPermaLink="true">https://gihyo.jp/article/2026/11/claude-code-mode?utm_source=feed</guid>
-<pubDate>Fri, 20 Nov 2026 02:36:23 +0000</pubDate>
-<category>gihyo.jp</category>
-<description>Anthropicは2026年11月12日、実験機能「Code Mode」を追加したClaude Code v2.1.323を公開した。Code Modeを有効にすると、Claudeは利用者の指示に応じて、複数のツールを組み合わせて作業を進めるスクリプトをJavaScriptで生成する。Claude Codeがそのスクリプトを実行すると、ツールの実行結果を次のツールに直接渡せる。 — gihyo.jp / score: 70 (Claude Codeの実験的Code Mode追加の速報)</description>
 </item>
 </channel>
 </rss>
