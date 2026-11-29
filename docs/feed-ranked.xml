@@ -4,7 +4,7 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Sun, 29 Nov 2026 08:08:03 +0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 10:05:59 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>[95] 「Apache Tomcat」に“致命的”な脆弱性、修正版は未公開／未認証ノードがクラスターに参加可能に。対象環境では「TLS 1.2」への切り替えを推奨</title>
@@ -21,14 +21,6 @@
 <pubDate>Tue, 17 Nov 2026 17:45:00 +0000</pubDate>
 <category>OpenAI News</category>
 <description>Introducing GPT‑6.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex, and the API. — OpenAI News / score: 95 (主要なAIモデルのメジャーリリースと機能強化)</description>
-</item>
-<item>
-<title>[90] GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims | Malspark</title>
-<link>https://malspark.com/blog/malicious-gguf-models-hugging-face/</link>
-<guid isPermaLink="true">https://malspark.com/blog/malicious-gguf-models-hugging-face/</guid>
-<pubDate>Sat, 28 Nov 2026 12:44:56 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims A scan of all 3273389 public Hugging Face model repositories found five malicious models downloaded 2428 times. The main campaign, Mir2k, hides a Windows remote access trojan at the end of GGUF files and later arms the chat... — はてなブックマーク テクノロジー / score: 90 (Hugging Faceでの悪意あるモデル拡散という深刻なセキュリティ脅威)</description>
 </item>
 <item>
 <title>[90] スマホの「マイナアプリ」に脆弱性、不正リンクからマイナンバーカード情報窃取のおそれ／iOS版/Android版ともに最新バージョンへのアップデートを</title>
@@ -135,12 +127,28 @@
 <description>Today, we’re introducing Gemini 4 Neon — Gemini (Google Blog) / score: 88 (Googleの新型モデルGemini 4 Neonの発表)</description>
 </item>
 <item>
+<title>[85] Codex の対話画面に貼った API キーは ~/.codex/history.jsonl に平文で残る：codex delete 後も残り、history.persistence=none なら history.jsonl は作られなかった（Codex CLI 0.172.0で確認）</title>
+<link>https://qiita.com/supportapp3/items/55f1db682b80365426ea?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+<guid isPermaLink="true">https://qiita.com/supportapp3/items/55f1db682b80365426ea?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+<pubDate>Sat, 28 Nov 2026 22:02:44 +0000</pubDate>
+<category>Qiita 人気記事</category>
+<description>先に結論 Codex CLI の対話画面（codex または codex 'プロンプト'）に API キーを貼ったとき、それがどこに残るかを試しました（ダミーのキーで確認）。 操作 HOME 以下でキーの文字列が見つかった場所 対話画面に貼る（起動時の引数... — Qiita 人気記事 / score: 85 (Codex CLIにおけるAPIキー平文保存の注意喚起)</description>
+</item>
+<item>
 <title>[85] 情報漏洩はスパコンにも…。世界ランク1位は中国のまま、9位の富岳は停止中で、切ない</title>
 <link>https://www.gizmodo.jp/article/2611-top500-supercomputer-fugaku-security-incident/</link>
 <guid isPermaLink="true">https://www.gizmodo.jp/article/2611-top500-supercomputer-fugaku-security-incident/</guid>
 <pubDate>Sat, 28 Nov 2026 11:30:00 +0000</pubDate>
 <category>ギズモード・ジャパン</category>
 <description>11月16日発表のスパコン世界ランキングで日本の富岳が9位を維持した一方、公開ページの脆弱性を突いた不正アクセスにより、利用者4597人分の情報流出の可能性が判明した。 — ギズモード・ジャパン / score: 85 (スパコンの脆弱性と情報流出インシデントであり重要)</description>
+</item>
+<item>
+<title>[85] GitHub - Root0ne/gguf-radar: Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.</title>
+<link>https://github.com/Root0ne/gguf-radar</link>
+<guid isPermaLink="true">https://github.com/Root0ne/gguf-radar</guid>
+<pubDate>Sat, 28 Nov 2026 07:31:49 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>GGUF Radar checks LLM model files for hidden malware and poisoned chat templates. It never runs the model or its template. If it finds something in a GGUF file, it can also build a clean copy of that file with the same model weights. It works on GGUF files on your disk and on models hosted on Hug... — はてなブックマーク テクノロジー / score: 85 (LLMのマルウェア検知ツールに関する有益な情報)</description>
 </item>
 <item>
 <title>[85] 価格.comのAI駆動による全面刷新の現在地と振り返り</title>
@@ -173,14 +181,6 @@
 <pubDate>Fri, 27 Nov 2026 08:15:00 +0000</pubDate>
 <category>GIGAZINE</category>
 <description>NVIDIAがDELLやSupermicroといったメーカーに対し、シンガポール、マレーシア、インドネシア、タイの東南アジア4カ国にNVIDIA製半導体を搭載したサーバーを出荷しないよう指示したことがわかりました。東南アジア諸国が、NVIDIA製半導体を何とかして入手したい中国にとっての中継地になっており、アメリカの商務省が対策に乗り出したためです。 続きを読む... — GIGAZINE / score: 85 (NVIDIAの東南アジア向けサーバー出荷停止問題)</description>
-</item>
-<item>
-<title>[85] Microsoft、「agent-framework」が不正にPyPlへアップロードされたと発表</title>
-<link>https://codezine.jp/article/detail/30491</link>
-<guid isPermaLink="true">https://codezine.jp/article/detail/30491</guid>
-<pubDate>Thu, 26 Nov 2026 23:00:00 +0000</pubDate>
-<category>CodeZine</category>
-<description> — CodeZine / score: 85 (PyPIへのフレームワーク不正アップロード事案)</description>
 </item>
 <item>
 <title>[85] Amazon RDS for PostgreSQL supports minor versions 18.7, 17.12, 16.16, 15.20, and 14.25</title>
@@ -327,6 +327,14 @@
 <description> — CodeZine / score: 80 (OSS開発における生成AIの影響と調査結果)</description>
 </item>
 <item>
+<title>[80] Claude Code プラグイン入門、3スコープの書き込み先と安全確認を実機で検証した</title>
+<link>https://qiita.com/kai_kou/items/e0401d98b44711e0c7a4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+<guid isPermaLink="true">https://qiita.com/kai_kou/items/e0401d98b44711e0c7a4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+<pubDate>Sat, 28 Nov 2026 07:09:07 +0000</pubDate>
+<category>Qiita 人気記事</category>
+<description>はじめに claude plugin install は 1 行で終わるので、npm パッケージを足すくらいの感覚で試したくなります。ところが公式ドキュメントは、インストールしたプラグインが「ユーザー権限で任意のコードを実行しうる」と明記しています。では、入れる前に何を見... — Qiita 人気記事 / score: 80 (Claude Codeプラグインのセキュリティ検証)</description>
+</item>
+<item>
 <title>[80] Anthropic、MCPサーバーがスキルを配信する「Skills over MCP」をパブリックベータ公開 ―Tasks、Elicitationの一般提供も開始</title>
 <link>https://gihyo.jp/article/2026/11/skills-over-mcp?utm_source=feed</link>
 <guid isPermaLink="true">https://gihyo.jp/article/2026/11/skills-over-mcp?utm_source=feed</guid>
@@ -383,6 +391,14 @@
 <description>OpenAIのAIコーディングエージェント「Codex」の改善が進んでいます。今回は、AIとのやり取りでCodexが受け取るデータが削減され、通信が効率化されました。CodexがAIから応答を受け取るときは、文章やコードのほかに、処理の進み… — ギズモード・ジャパン / score: 75 (AIコーディングエージェントの通信効率化)</description>
 </item>
 <item>
+<title>[75] AIエージェントは古い AGENTS.md を9割信じる。一文足すだけで「コードに従う割合」が4%→91%に</title>
+<link>https://qiita.com/mizuki_wakabayashi/items/0521a6bcdf967e19a7da?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+<guid isPermaLink="true">https://qiita.com/mizuki_wakabayashi/items/0521a6bcdf967e19a7da?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+<pubDate>Sat, 28 Nov 2026 12:29:22 +0000</pubDate>
+<category>Qiita 人気記事</category>
+<description>毎回同じ指摘にイライラ 「新しい要件で仕様書を書き直したのに、出てくるコードが微妙に前の設計に寄っている」 「チームで決めた新しいコーディングルールから、AI だけずれたコードを書いてくる」 そのたびに、レビューで同じ指摘をしていないでしょうか。 原因のひとつは、方針は... — Qiita 人気記事 / score: 75 (AIエージェントのプロンプト改善に関する実践的知見)</description>
+</item>
+<item>
 <title>[75] パスキーは最強で美しいよ、正しく実装すればね</title>
 <link>https://zenn.dev/kantacky/articles/b5a03eab70c7b1</link>
 <guid isPermaLink="true">https://zenn.dev/kantacky/articles/b5a03eab70c7b1</guid>
@@ -413,14 +429,6 @@
 <pubDate>Fri, 27 Nov 2026 21:03:00 +0000</pubDate>
 <category>AWS What's New</category>
 <description>Amazon CloudWatch now offers basic OpenTelemetry enrichment for AWS service metrics at no additional cost. Basic enrichment turns the metrics that AWS services publish to CloudWatch into OpenTelemetry data points you can query with PromQL. It covers metrics that identify a resource, such as Amazon EC2 CPUUtilization with an InstanceId dimension. Enriched metrics get resource attributes for the Amazon Resource Name, cloud provider, Region, and account ID, plus an instrumentation scope naming the  — AWS What's New / score: 75 (AWS CloudWatchとOpenTelemetryの機能拡張)</description>
-</item>
-<item>
-<title>[75] Codex CLI に貼った API キーは ~/.codex/sessions と SQLite に平文で残る：codex delete 後も DB ファイルに文字列が残り、--ephemeral なら残らなかった（Codex CLI 0.172.0で確認）</title>
-<link>https://qiita.com/supportapp3/items/48ddf2dba69dc2382f41?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-<guid isPermaLink="true">https://qiita.com/supportapp3/items/48ddf2dba69dc2382f41?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-<pubDate>Fri, 27 Nov 2026 20:16:53 +0000</pubDate>
-<category>Qiita 人気記事</category>
-<description>先に結論 「このキーで 401 になる: sk-...」のように、Codex CLI のプロンプトに API キーを貼ったとき、それがどこに残るかを試しました（ダミーのキーで確認）。 操作 HOME 以下でキーの文字列が見つかった場所 codex exec... — Qiita 人気記事 / score: 75 (CLIツールにおけるAPIキー平文保存のセキュリティ懸念)</description>
 </item>
 <item>
 <title>[75] GoogleがAIエージェントによるGmailなどへのAPI直接アクセスを制限へ、MCPサーバーかCLIの使用を要求</title>
@@ -461,14 +469,6 @@
 <pubDate>Fri, 27 Nov 2026 04:00:00 +0000</pubDate>
 <category>CodeZine</category>
 <description> — CodeZine / score: 75 (GitHub Copilotの課金変更に関する重要なお知らせ)</description>
-</item>
-<item>
-<title>[75] NVIDIAが画像生成AI「Nemotron-Labs-Image-30B-A3B」を公開、拡散モデルではなく自己回帰モデルを採用しハーネスと組み合わせてGPT-Image-2超えを達成</title>
-<link>https://gigazine.net/news/20261127-nemotron-labs-image-30b-a3b/</link>
-<guid isPermaLink="true">https://gigazine.net/news/20261127-nemotron-labs-image-30b-a3b/</guid>
-<pubDate>Fri, 27 Nov 2026 03:40:00 +0000</pubDate>
-<category>GIGAZINE</category>
-<description>NVIDIAが画像生成AIモデル「Nemotron-Labs-Image-30B-A3B」をオープンウェイトモデルとして無償公開しました。 続きを読む... — GIGAZINE / score: 75 (NVIDIAの自己回帰型画像生成AIモデル公開)</description>
 </item>
 <item>
 <title>[75] Cognition、コーディングAIモデル「SWE-2.1」をリリース</title>
