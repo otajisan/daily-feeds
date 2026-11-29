@@ -4,7 +4,7 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Sun, 29 Nov 2026 10:05:59 +0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 12:08:15 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>[95] 「Apache Tomcat」に“致命的”な脆弱性、修正版は未公開／未認証ノードがクラスターに参加可能に。対象環境では「TLS 1.2」への切り替えを推奨</title>
@@ -135,14 +135,6 @@
 <description>先に結論 Codex CLI の対話画面（codex または codex 'プロンプト'）に API キーを貼ったとき、それがどこに残るかを試しました（ダミーのキーで確認）。 操作 HOME 以下でキーの文字列が見つかった場所 対話画面に貼る（起動時の引数... — Qiita 人気記事 / score: 85 (Codex CLIにおけるAPIキー平文保存の注意喚起)</description>
 </item>
 <item>
-<title>[85] 情報漏洩はスパコンにも…。世界ランク1位は中国のまま、9位の富岳は停止中で、切ない</title>
-<link>https://www.gizmodo.jp/article/2611-top500-supercomputer-fugaku-security-incident/</link>
-<guid isPermaLink="true">https://www.gizmodo.jp/article/2611-top500-supercomputer-fugaku-security-incident/</guid>
-<pubDate>Sat, 28 Nov 2026 11:30:00 +0000</pubDate>
-<category>ギズモード・ジャパン</category>
-<description>11月16日発表のスパコン世界ランキングで日本の富岳が9位を維持した一方、公開ページの脆弱性を突いた不正アクセスにより、利用者4597人分の情報流出の可能性が判明した。 — ギズモード・ジャパン / score: 85 (スパコンの脆弱性と情報流出インシデントであり重要)</description>
-</item>
-<item>
 <title>[85] GitHub - Root0ne/gguf-radar: Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.</title>
 <link>https://github.com/Root0ne/gguf-radar</link>
 <guid isPermaLink="true">https://github.com/Root0ne/gguf-radar</guid>
@@ -157,6 +149,14 @@
 <pubDate>Sat, 28 Nov 2026 04:48:16 +0000</pubDate>
 <category>はてなブックマーク テクノロジー</category>
 <description>アーキテクチャカンファレンス2026の登壇資料です。 価格.comでは、約960万行のC#／Classic ASPで構築されたシステムを、AIを活用して全面刷新する「DODAIプロジェクト」を進めています。本発表では、2026年6月の発表から約半年が経過したプロジェクトの現在地と、実践を通じて見え… — はてなブックマーク テクノロジー / score: 85 (大規模レガシーシステムのAI刷新事例)</description>
+</item>
+<item>
+<title>[85] Has AI just cracked Internet encryption? Rumoured ‘bombshell’ stuns scientists</title>
+<link>https://www.nature.com/articles/d41586-026-03875-6?utm_source=x&amp;utm_medium=social&amp;utm_campaign=nature&amp;linkId=64515430</link>
+<guid isPermaLink="true">https://www.nature.com/articles/d41586-026-03875-6?utm_source=x&amp;utm_medium=social&amp;utm_campaign=nature&amp;linkId=64515430</guid>
+<pubDate>Sat, 28 Nov 2026 03:40:11 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>Thank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in Internet Explorer). In the meantime, to ensure continued support, we are displaying the... — はてなブックマーク テクノロジー / score: 85 (インターネット暗号化への影響に関する重大な噂)</description>
 </item>
 <item>
 <title>[85] 古い PHP / Laravel の脆弱性対応は、Rector と AI でだいたい簡単に終わる</title>
@@ -399,14 +399,6 @@
 <description>毎回同じ指摘にイライラ 「新しい要件で仕様書を書き直したのに、出てくるコードが微妙に前の設計に寄っている」 「チームで決めた新しいコーディングルールから、AI だけずれたコードを書いてくる」 そのたびに、レビューで同じ指摘をしていないでしょうか。 原因のひとつは、方針は... — Qiita 人気記事 / score: 75 (AIエージェントのプロンプト改善に関する実践的知見)</description>
 </item>
 <item>
-<title>[75] パスキーは最強で美しいよ、正しく実装すればね</title>
-<link>https://zenn.dev/kantacky/articles/b5a03eab70c7b1</link>
-<guid isPermaLink="true">https://zenn.dev/kantacky/articles/b5a03eab70c7b1</guid>
-<pubDate>Sat, 28 Nov 2026 08:31:00 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>はじめに 近年、パスワード漏洩やフィッシングによる不正アクセス、さらには証券口座の乗っ取りといった認証にまつわるセキュリティ事件が後を絶ちません。こうしたニュースが出るたびに、「パスワードを使い回さないようにしよう」「SMS や認証アプリによる 2 段階認証を設定しよう」といった対策記事や呼びかけを目に... — はてなブックマーク テクノロジー / score: 75 (パスキーの正しい実装とセキュリティ解説)</description>
-</item>
-<item>
 <title>[75] Hugging Face、最大1,000体のAIエージェントでルールベースのチャットボット「PyBot」を開発 ——開発用エージェントの運用ツールも公開</title>
 <link>https://gihyo.jp/article/2026/11/pybot?utm_source=feed</link>
 <guid isPermaLink="true">https://gihyo.jp/article/2026/11/pybot?utm_source=feed</guid>
@@ -421,6 +413,14 @@
 <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
 <category>CodeZine</category>
 <description> — CodeZine / score: 75 (Node.jsのアルファ版リリースと新機能)</description>
+</item>
+<item>
+<title>[75] パスキーは最強で美しいよ、正しく実装すればね</title>
+<link>https://zenn.dev/kantacky/articles/b5a03eab70c7b1</link>
+<guid isPermaLink="true">https://zenn.dev/kantacky/articles/b5a03eab70c7b1</guid>
+<pubDate>Fri, 27 Nov 2026 23:00:52 +0000</pubDate>
+<category>Zenn トレンド</category>
+<description>近年、パスワード漏洩やフィッシングによる不正アクセス、さらには証券口座の乗っ取りといった認証にまつわるセキュリティ事件が後を絶ちません。こうしたニュースが出るたびに、「パスワードを使い回さないようにしよう」「SMS や認証アプリによる 2 段階認証を設定しよう」といった対策記事や呼びかけを目にします。 しかし、現在の攻撃手法はそれよりも一歩先を行っており、偽サイトを中継してリアルタイムに認証情報を奪う リアルタイムフィッシング（AiTM: Adversary-in-the-Middle 攻撃） の前では、従来の SMS や認証アプリを使った 2 段階認証すら突破されてしまいます。実際、金... — Zenn トレンド / score: 75 (パスキーの正しい実装とセキュリティ解説)</description>
 </item>
 <item>
 <title>[75] Amazon CloudWatch announces basic OpenTelemetry enrichment at no additional cost</title>
