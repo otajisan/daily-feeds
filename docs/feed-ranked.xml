@@ -4,8 +4,16 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Mon, 30 Nov 2026 06:15:17 +0000</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 08:10:35 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>[95] 「Ruby」パッケージを配布する「RubyGems.org」にリモートコード実行の脆弱性／深刻度は「Critical」、「CVSS 4.0」の基本値は「9.0」</title>
+<link>https://forest.watch.impress.co.jp/docs/news/2160301.html</link>
+<guid isPermaLink="true">https://forest.watch.impress.co.jp/docs/news/2160301.html</guid>
+<pubDate>Mon, 30 Nov 2026 06:40:00 +0000</pubDate>
+<category>窓の杜</category>
+<description>「Ruby」のパッケージ（gem）を公開・配布するサービス「RubyGems.org」に、リモートコード実行（RCE）の脆弱性が見つかった。11月26日に公開されたセキュリティアドバイザリ「GHSA-7h7w-m82c-x2xg」によると、深刻度はもっとも高い「Critical」、「CVSS 4.0」の基本値は「9.0」と評価されている。 — 窓の杜 / score: 95 (RubyGems.orgに深刻度CriticalのRCE脆弱性)</description>
+</item>
 <item>
 <title>[95] 「Apache Tomcat」に“致命的”な脆弱性、修正版は未公開／未認証ノードがクラスターに参加可能に。対象環境では「TLS 1.2」への切り替えを推奨</title>
 <link>https://forest.watch.impress.co.jp/docs/news/2159305.html</link>
@@ -23,20 +31,20 @@
 <description>Introducing GPT‑6.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex, and the API. — OpenAI News / score: 95 (主要なAIモデルのメジャーリリースと機能強化)</description>
 </item>
 <item>
-<title>[90] ZOZOTOWNの開発環境に不正アクセス、最大約594万人分の注文情報など漏えいの恐れ　本番の複製データを保存 | テクノエッジ TechnoEdge</title>
-<link>https://www.techno-edge.net/article/2026/11/30/5847.html</link>
-<guid isPermaLink="true">https://www.techno-edge.net/article/2026/11/30/5847.html</guid>
-<pubDate>Mon, 30 Nov 2026 03:36:22 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>ZOZOは11月27日、ZOZOTOWNとWEAR by ZOZOのシステムが第三者による不正アクセスを受け、一部の顧客情報が漏えいした、またはその恐れがあると発表しました。ZOZOTOWNの開発環境に保存していた最大約594万人分の情報が、漏えいの恐れがある対象に含まれます。 同社のセキュリティ監視システムが10月21日に異常を検知し、... — はてなブックマーク テクノロジー / score: 90 (約594万人分の情報漏えいの恐れがある重大な不正アクセス事案。)</description>
+<title>[90] 止まらない世界的ハッキング被害。アメリカ空軍システムも</title>
+<link>https://www.gizmodo.jp/article/2611-us-air-force-cloud-one-hacking/</link>
+<guid isPermaLink="true">https://www.gizmodo.jp/article/2611-us-air-force-cloud-one-hacking/</guid>
+<pubDate>Mon, 30 Nov 2026 06:50:00 +0000</pubDate>
+<category>ギズモード・ジャパン</category>
+<description>米空軍のクラウドシステム「Cloud One」で10月にハッキングが判明していたことが明らかに。個人情報や給与情報だけでなく、飛行機制御システムにもアクセスされた状態にあったという。 — ギズモード・ジャパン / score: 90 (米空軍システムも標的となった大規模なハッキング被害)</description>
 </item>
 <item>
 <title>[90] Hugging Faceで配布されている「無検閲モデル」にマルウェアが仕込まれていたという報告、パスワードやキー入力を外部に送信しマイニングも実行</title>
 <link>https://gigazine.net/news/20261130-hugging-face-gguf-malware/</link>
 <guid isPermaLink="true">https://gigazine.net/news/20261130-hugging-face-gguf-malware/</guid>
-<pubDate>Mon, 30 Nov 2026 03:25:00 +0000</pubDate>
-<category>GIGAZINE</category>
-<description>Hugging Faceで配布されているAIモデルの中には「無検閲」をアピールするものも多く含まれています。セキュリティ研究者のDüzgün氏が300万件以上のリポジトリをスキャンした結果、5種類の無検閲モデルにマルウェアが仕込まれていることが判明しました。 続きを読む... — GIGAZINE / score: 90 (AIモデル配布プラットフォームにおけるマルウェア混入の危険性)</description>
+<pubDate>Mon, 30 Nov 2026 03:32:27 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>Hugging Faceで配布されているAIモデルの中には「無検閲」をアピールするものも多く含まれています。セキュリティ研究者のDüzgün氏が300万件以上のリポジトリをスキャンした結果、5種類の無検閲モデルにマルウェアが仕込まれていることが判明しました。 GGUF LLM Models with Hidden Malware on Hugging Face Reached 24... — はてなブックマーク テクノロジー / score: 90 (AIモデル配布プラットフォームにおけるマルウェア混入の危険性)</description>
 </item>
 <item>
 <title>[90] スマホの「マイナアプリ」に脆弱性、不正リンクからマイナンバーカード情報窃取のおそれ／iOS版/Android版ともに最新バージョンへのアップデートを</title>
@@ -127,20 +135,20 @@
 <description>Today, we’re introducing Gemini 4 Neon — Gemini (Google Blog) / score: 88 (Googleの新型モデルGemini 4 Neonの発表)</description>
 </item>
 <item>
+<title>[85] 「RSA暗号がAIに破られた」うわさ拡散　平将明・元デジタル相、政府に「対応の準備を」</title>
+<link>https://www.itmedia.co.jp/news/article/2611/30/2000003559/</link>
+<guid isPermaLink="true">https://www.itmedia.co.jp/news/article/2611/30/2000003559/</guid>
+<pubDate>Mon, 30 Nov 2026 05:47:10 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>RSAは公開鍵暗号で最も一般的な手法の一つで、銀行アプリやWebブラウザのセキュリティなどを支えている。2つの大きな素数を掛け合わせるのは簡単だが、掛け合わせた数から元の2つの素数を割り出すには非常に時間がかかるという性質を利用し、安全を保っている。 Natureの11月26日の記事によると、「OpenAIやAnthropicと... — はてなブックマーク テクノロジー / score: 85 (RSA暗号とAIに関するセキュリティ上の重大な噂)</description>
+</item>
+<item>
 <title>[85] アメリカ空軍の中枢クラウド基盤「Cloud One」がハッキングされる、戦術・人事・兵站など膨大なデータが流出した可能性</title>
 <link>https://gigazine.net/news/20261130-hackers-breach-us-air-force-cloud-one/</link>
 <guid isPermaLink="true">https://gigazine.net/news/20261130-hackers-breach-us-air-force-cloud-one/</guid>
 <pubDate>Mon, 30 Nov 2026 05:44:00 +0000</pubDate>
 <category>GIGAZINE</category>
 <description>アメリカ空軍が2017年から運用している中枢クラウド基盤の「Cloud One」がハッキングされたと、ロイターが報じました。今回のハッキングにより、機密性の高い戦術・人事・兵站に関する膨大なデータが危険にさらされた可能性があります。 続きを読む... — GIGAZINE / score: 85 (米空軍の中枢クラウド基盤における大規模なハッキング被害。)</description>
-</item>
-<item>
-<title>[85] 日本アムウェイで不正アクセス　個人情報への影響は調査中</title>
-<link>https://ascii.jp/elem/000/004/456/4456197/?rss</link>
-<guid isPermaLink="true">https://ascii.jp/elem/000/004/456/4456197/?rss</guid>
-<pubDate>Mon, 30 Nov 2026 04:20:00 +0000</pubDate>
-<category>ASCII.jp</category>
-<description>日本アムウェイは、会員向けサイト「amwaylive」一部会員アカウントに対する不正アクセスを確認したと公表した。 — ASCII.jp / score: 85 (企業サイトにおける不正アクセスの発生。)</description>
 </item>
 <item>
 <title>[85] 老舗MMORPGの「RuneScape」がハッキングされ数百万件の個人情報が流出、開発元はパスワードの更新を呼びかけ</title>
@@ -175,28 +183,12 @@
 <description>Google Playが同日、EEAと英国でオンラインマーケットプレイス型の運営に移行することに伴う措置だ。開発者の所在地は問わないため、日本の個人開発者でも、アプリの配信先にEEAや英国が含まれていれば対象になり得る。 「事業者」には個人も該当し得る Googleによると、法律上の事業者には、法人だけでなく、事業や職業... — はてなブックマーク テクノロジー / score: 85 (個人開発者の個人情報公開に関わる重要ニュース)</description>
 </item>
 <item>
-<title>[85] 老舗レンタルサーバ「ロリポップ！」に不正アクセス　平文保存のパスワード約12万件など流出</title>
-<link>https://www.itmedia.co.jp/news/article/2611/30/2000003538/</link>
-<guid isPermaLink="true">https://www.itmedia.co.jp/news/article/2611/30/2000003538/</guid>
-<pubDate>Sun, 29 Nov 2026 22:58:28 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>GMOグループのGMOペパボは11月27日、今年25周年を迎えた老舗レンタルサーバサービス「ロリポップ！レンタルサーバー」と関連サービスが不正アクセスを受け、利用者の氏名やメールアドレスなど51万6564件と、平文で保存していたパスワード計11万8100件が外部に持ち出されたと発表した。同社のデータ分析基盤を経由し、デ... — はてなブックマーク テクノロジー / score: 85 (平文パスワードの流出を含む大規模な不正アクセス事案。)</description>
-</item>
-<item>
 <title>[85] ゼロデイ攻撃 AI悪用で拡大恐れ</title>
 <link>https://news.yahoo.co.jp/pickup/6604473?source=rss</link>
 <guid isPermaLink="true">https://news.yahoo.co.jp/pickup/6604473?source=rss</guid>
 <pubDate>Sun, 29 Nov 2026 13:42:25 +0000</pubDate>
 <category>Yahoo!ニュース IT</category>
 <description> — Yahoo!ニュース IT / score: 85 (AI悪用によるゼロデイ攻撃拡大の懸念に関する報道)</description>
-</item>
-<item>
-<title>[85] NHK文化センターで個人情報漏えい 121万人分か | NHKニュース</title>
-<link>https://news.web.nhk/newsweb/na/nd-20261129de83350</link>
-<guid isPermaLink="true">https://news.web.nhk/newsweb/na/nd-20261129de83350</guid>
-<pubDate>Sun, 29 Nov 2026 13:07:19 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>NHK文化センターは、自社のサイトが不正アクセスを受け、講座を受講した人の名前や住所、電話番号などの個人情報が外部に漏えいしたと公表しました。およそ121万人分が漏えいしたとみられるということです。 … — はてなブックマーク テクノロジー / score: 85 (100万人規模の大規模な個人情報漏えい)</description>
 </item>
 <item>
 <title>[85] 古い PHP / Laravel の脆弱性対応は、Rector と AI でだいたい簡単に終わる</title>
@@ -327,12 +319,12 @@
 <description>Why you're seeing more Next.js security advisories, and what we're doing about it. — Next.js Blog / score: 85 (セキュリティ強化に関する重要ブログと対応策)</description>
 </item>
 <item>
-<title>[80] AIによる暗号解読のうわさ広がる　著名研究者21人が集結、元デジタル相も危機感</title>
-<link>https://ascii.jp/elem/000/004/456/4456266/?rss</link>
-<guid isPermaLink="true">https://ascii.jp/elem/000/004/456/4456266/?rss</guid>
-<pubDate>Mon, 30 Nov 2026 05:10:00 +0000</pubDate>
-<category>ASCII.jp</category>
-<description>AIが現在の暗号技術を脅かす可能性を巡り、研究者や政府関係者の間で懸念が広がっている。 — ASCII.jp / score: 80 (AIによる暗号解読への懸念と専門家の動向)</description>
+<title>[80] Gmailで外部のメールアドレスを使って送信する機能が2027年1月に終了へ</title>
+<link>https://gigazine.net/news/20261130-gmail-send-as-end/</link>
+<guid isPermaLink="true">https://gigazine.net/news/20261130-gmail-send-as-end/</guid>
+<pubDate>Mon, 30 Nov 2026 07:50:00 +0000</pubDate>
+<category>GIGAZINE</category>
+<description>Googleが2027年1月に、Google以外が管理するメールアドレスを差出人に指定してGmailからメールを送信する機能の提供を終了する予定であることが分かりました。Cloudflareの無料メール転送サービスとGmailを組み合わせて独自ドメインのメールを送受信しているユーザーにも影響が及びます。 続きを読む... — GIGAZINE / score: 80 (Gmailの外部送信機能終了による大きな影響)</description>
 </item>
 <item>
 <title>[80] 「ZOZOTOWN」開発環境に不正アクセス、本番からコピーした過去データ漏えい　最大約594万人分の注文情報など</title>
@@ -495,14 +487,6 @@
 <description>米Microsoftは11月24日（現地時間）、「.NET」向けの新しいドキュメント抽出ライブラリ「DocumentExtractionClient」をプレビュー公開した（「Microsoft.Extensions.DocumentExtraction」パッケージ）。PDFファイル、画像ファイル、スキャンしたドキュメント、「Microsoft Office」ドキュメントなどから、“構造化コンテンツ”（structured content）を取り出すための共通APIだ。 — 窓の杜 / score: 75 (Microsoftによる.NET向けAIドキュメント抽出APIのプレビュー公開)</description>
 </item>
 <item>
-<title>[75] GitHub、Copilot code reviewの課金先が未選択なら12月30日から組織課金に</title>
-<link>https://codezine.jp/article/detail/30487</link>
-<guid isPermaLink="true">https://codezine.jp/article/detail/30487</guid>
-<pubDate>Fri, 27 Nov 2026 04:00:00 +0000</pubDate>
-<category>CodeZine</category>
-<description> — CodeZine / score: 75 (GitHub Copilotの課金変更に関する重要なお知らせ)</description>
-</item>
-<item>
 <title>[75] 1Passwordに不正アクセス〜LastPass流出との違いは？</title>
 <link>https://iphone-mania.jp/app-609233/</link>
 <guid isPermaLink="true">https://iphone-mania.jp/app-609233/</guid>
@@ -591,22 +575,6 @@
 <description>Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry. — Google DeepMind / score: 75 (AIエージェントを用いた量子アルゴリズム高速化の成果。)</description>
 </item>
 <item>
-<title>[75] Amazon Inspector expands runtime reachability analysis for ECR and EC2 findings</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/11/inspector-runtime-reachability/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/inspector-runtime-reachability/</guid>
-<pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Amazon Inspector has expanded its vulnerability management capabilities with runtime reachability analysis for findings originating from Amazon Elastic Container Registry (Amazon ECR) and Amazon Elastic Compute Cloud (Amazon EC2) instances. Previously, Inspector reported every vulnerability found in a resource, including packages that were never used by applications. Security teams had to manually assess which vulnerabilities actually posed risk in their deployed environments. Now, Inspector aut — AWS What's New / score: 75 (Amazon Inspectorの脆弱性管理機能強化)</description>
-</item>
-<item>
-<title>[75] AWS WAF announces automated discovery and protection for API endpoints</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/11/api-security-with-waf/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/api-security-with-waf/</guid>
-<pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Automated API discovery and protection are now generally available, enabling you to discover every API behind Amazon API Gateway, Application Load Balancers, and Amazon CloudFront across your AWS Organization and protect them using AWS WAF. Discovery is available through the new API Gateway API Portal, which identifies the APIs automatically from traffic logs and service configuration records, with no agents to deploy or logs to forward. The API Portal classifies the APIs it finds, identifies zo — AWS What's New / score: 75 (AWS全体でのAPIセキュリティ自動発見・保護機能の一般提供)</description>
-</item>
-<item>
 <title>[75] Cloudflare Radarの「Zero Wire」、脆弱性の影響範囲や深刻度を調べられるページをCVEごとに公開</title>
 <link>https://gihyo.jp/article/2026/11/cloudflare-zero-wire-cve-pages?utm_source=feed</link>
 <guid isPermaLink="true">https://gihyo.jp/article/2026/11/cloudflare-zero-wire-cve-pages?utm_source=feed</guid>
@@ -693,14 +661,6 @@
 <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
 <category>OpenAI News</category>
 <description>How OpenAI is working with NATO and allied cyber agencies to help trusted defenders find vulnerabilities, test fixes and protect essential systems. — OpenAI News / score: 75 (NATO等とAIを活用したサイバー防衛強化の取り組み)</description>
-</item>
-<item>
-<title>[75] Personal Agent Protocol 1.0公開、ShopifyやMetaのMuseが対応</title>
-<link>https://gihyo.jp/article/2026/11/personal-agent-protocol?utm_source=feed</link>
-<guid isPermaLink="true">https://gihyo.jp/article/2026/11/personal-agent-protocol?utm_source=feed</guid>
-<pubDate>Mon, 16 Nov 2026 07:29:45 +0000</pubDate>
-<category>gihyo.jp</category>
-<description>企業向けAIエージェントを開発するSierraは2026年11月13日、個人向けAIエージェントと企業のやり取りを定めるPersonal Agent Protocol（通称Poppy）のバージョン1.0を公開したと発表した。Shopifyの全ストアが対応し、MetaのAIエージェントMuseでは、すべてのユーザーがPoppyを利用できるようになった。 — gihyo.jp / score: 75 (AIエージェント向け新プロトコルの公開)</description>
 </item>
 <item>
 <title>[70] パスワードを変えても侵入者が居座れる……AppleやAdobeなどの14サービス、“攻撃の締め出し”に課題か　米大ら調査</title>
@@ -805,6 +765,46 @@
 <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
 <category>Spring Blog</category>
 <description>Spring AI: Tool Call Confirmation | Session Extensions | Demo A bank support agent can look up why a mortgage payment failed. That is reading, and the model may do it on its own. Collecting the payment today moves money, and a person must approve it first. Asking "may I?" is the easy part. The hard part is the wait. The approver answers minutes or hours later, maybe on another instance of the application, maybe after a restart. Whatever the agent was doing must still be there when the answer com — Spring Blog / score: 70 (Spring AI 2.1におけるHuman-in-the-Loop機能の解説)</description>
+</item>
+<item>
+<title>[70] Amazon API Gateway announces API Portal</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-api-gateway-announces-api-portal/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-api-gateway-announces-api-portal/</guid>
+<pubDate>Mon, 23 Nov 2026 20:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Today, Amazon API Gateway announces API Portal , a new feature that discovers, governs, and documents the APIs and AI endpoints behind Amazon API Gateway, Application Load Balancer, and Amazon CloudFront across your AWS organization. Many organizations can't see which APIs are running, which were never registered, which are no longer maintained, and which lack protection. API Portal builds a continuously updated inventory using AWS-side traffic logs and service configuration records, with nothin — AWS What's New / score: 70 (AWS API Gatewayの新機能ポータル発表)</description>
+</item>
+<item>
+<title>[70] Evolving the Java Language: An Inside Perspective</title>
+<link>https://inside.java/2026/11/23/evolving-java-language/</link>
+<guid isPermaLink="true">https://inside.java/2026/11/23/evolving-java-language/</guid>
+<pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+<category>Inside Java</category>
+<description>In this JavaOne keynote, Java Language Architect Brian Goetz takes you inside the process of evolving Java. Through examples spanning lambdas, records, pattern matching, virtual threads, etc., he explores the decisions, constraints, and tradeoffs behind features that feel like they’ve always belonged. — Inside Java / score: 70 (Javaの言語進化のプロセスと将来展望に関する基調講演。)</description>
+</item>
+<item>
+<title>[70] ChatGPTのAIエージェントdots、米国のBusiness Standardで提供開始。Plusでは少数のユーザーを対象にテスト ——ChatGPTモバイルアプリに自分のdotとの会話を開く専用タブ</title>
+<link>https://gihyo.jp/article/2026/11/chatgpt-dots-expanded-access-and-mobile-app-redesign?utm_source=feed</link>
+<guid isPermaLink="true">https://gihyo.jp/article/2026/11/chatgpt-dots-expanded-access-and-mobile-app-redesign?utm_source=feed</guid>
+<pubDate>Fri, 20 Nov 2026 08:07:46 +0000</pubDate>
+<category>gihyo.jp</category>
+<description>OpenAIは2026年11月19日、AIエージェント「dots」の提供を米国のChatGPT Business Standardで始めた。個人向けのChatGPT Plusでは、少数のユーザーが試験的にdotsを利用できる。 — gihyo.jp / score: 70 (OpenAIの新AIエージェント提供開始)</description>
+</item>
+<item>
+<title>[70] Claude Codeに実験機能「Code Mode」を追加 ——Claudeが複数のツールをつなぐJavaScriptを生成</title>
+<link>https://gihyo.jp/article/2026/11/claude-code-mode?utm_source=feed</link>
+<guid isPermaLink="true">https://gihyo.jp/article/2026/11/claude-code-mode?utm_source=feed</guid>
+<pubDate>Fri, 20 Nov 2026 02:36:23 +0000</pubDate>
+<category>gihyo.jp</category>
+<description>Anthropicは2026年11月12日、実験機能「Code Mode」を追加したClaude Code v2.1.323を公開した。Code Modeを有効にすると、Claudeは利用者の指示に応じて、複数のツールを組み合わせて作業を進めるスクリプトをJavaScriptで生成する。Claude Codeがそのスクリプトを実行すると、ツールの実行結果を次のツールに直接渡せる。 — gihyo.jp / score: 70 (Claude Codeの実験的Code Mode追加の速報)</description>
+</item>
+<item>
+<title>[70] See PR scans in action</title>
+<link>https://openai.com/business/learn/pr-scans-demo</link>
+<guid isPermaLink="true">https://openai.com/business/learn/pr-scans-demo</guid>
+<pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+<category>OpenAI News</category>
+<description>Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow. — OpenAI News / score: 70 (PRスキャンのデモ動画解説)</description>
 </item>
 </channel>
 </rss>
