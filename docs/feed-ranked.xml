@@ -4,7 +4,7 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Mon, 30 Nov 2026 10:07:25 +0000</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 12:09:27 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>[95] 「Ruby」パッケージを配布する「RubyGems.org」にリモートコード実行の脆弱性／深刻度は「Critical」、「CVSS 4.0」の基本値は「9.0」</title>
@@ -135,6 +135,22 @@
 <description>Today, we’re introducing Gemini 4 Neon — Gemini (Google Blog) / score: 88 (Googleの新型モデルGemini 4 Neonの発表)</description>
 </item>
 <item>
+<title>[85] ネット支える「RSA暗号」、AIが解読の可能性浮上　英ネイチャー指摘 - 日本経済新聞</title>
+<link>https://www.nikkei.com/article/DGXZQOUC282FC0Y6A121C2000000/</link>
+<guid isPermaLink="true">https://www.nikkei.com/article/DGXZQOUC282FC0Y6A121C2000000/</guid>
+<pubDate>Mon, 30 Nov 2026 09:37:22 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>インターネットで広く使われている「RSA暗号」が人工知能（AI）で解読される可能性があるとの見方が専門家の間で広がっている。英科学誌ネイチャーが報じ、実業家イーロン・マスク氏や日本の閣僚経験者も言及した。事実ならば通信の安全性が脅かされるおそれがある。ネイチャーが26日に「AIはインターネットの暗号を解読... — はてなブックマーク テクノロジー / score: 85 (RSA暗号がAIで解読される可能性に関する重大な懸念)</description>
+</item>
+<item>
+<title>[85] IIJのISP向けメールシステムに不正アクセス、最大約31万件のメールアドレス・パスワード情報が漏えいした可能性</title>
+<link>https://internet.watch.impress.co.jp/docs/news/2160549.html</link>
+<guid isPermaLink="true">https://internet.watch.impress.co.jp/docs/news/2160549.html</guid>
+<pubDate>Mon, 30 Nov 2026 08:54:31 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>IIJのISP向けメールシステムに不正アクセス、最大約31万件のメールアドレス・パスワード情報が漏えいした可能性 — はてなブックマーク テクノロジー / score: 85 (ISPメールシステムへの不正アクセスと大量情報漏えい)</description>
+</item>
+<item>
 <title>[85] 「RSA暗号がAIに破られた」うわさ拡散　平将明・元デジタル相、政府に「対応の準備を」</title>
 <link>https://www.itmedia.co.jp/news/article/2611/30/2000003559/</link>
 <guid isPermaLink="true">https://www.itmedia.co.jp/news/article/2611/30/2000003559/</guid>
@@ -189,6 +205,14 @@
 <pubDate>Sun, 29 Nov 2026 13:42:25 +0000</pubDate>
 <category>Yahoo!ニュース IT</category>
 <description> — Yahoo!ニュース IT / score: 85 (AI悪用によるゼロデイ攻撃拡大の懸念に関する報道)</description>
+</item>
+<item>
+<title>[85] 古い PHP / Laravel の脆弱性対応は、Rector と AI でだいたい簡単に終わる</title>
+<link>https://zenn.dev/miraizuk/articles/ae8db2bc3ff561</link>
+<guid isPermaLink="true">https://zenn.dev/miraizuk/articles/ae8db2bc3ff561</guid>
+<pubDate>Fri, 27 Nov 2026 16:15:44 +0000</pubDate>
+<category>Zenn トレンド</category>
+<description>「脆弱性対応をしてほしい」と頼まれたとき、古い PHP や Laravel のシステムでまずやるべきことは、個別のパッチ当てではありません。サポートが切れたバージョンには、もうセキュリティ修正が出ないからです。脆弱性対応の本体はサポートされているバージョンまで上げることです。 上げると聞くと大仕事に思えますが、今は Rector で機械的に書き換え、残りを AI に直させれば、たいていのシステムでは想像するほど大変ではありません。何から手を付ければいいかを、順に書きます。 2026 年 11 月 28 日時点の公式の情報です。 PHP 8.2 は、あと 1 か月ほどでセキュリティ修正が終... — Zenn トレンド / score: 85 (古いPHPの脆弱性対応とRectorの活用)</description>
 </item>
 <item>
 <title>[85] Amazon RDS for PostgreSQL supports minor versions 18.7, 17.12, 16.16, 15.20, and 14.25</title>
@@ -311,12 +335,20 @@
 <description>Why you're seeing more Next.js security advisories, and what we're doing about it. — Next.js Blog / score: 85 (セキュリティ強化に関する重要ブログと対応策)</description>
 </item>
 <item>
+<title>[80] 「LibreOffice」に4件の脆弱性、細工された文書でローカルファイルが漏洩するおそれ／「26.2」系統はサポート終了、「26.8」系統への更新を</title>
+<link>https://forest.watch.impress.co.jp/docs/news/2160548.html</link>
+<guid isPermaLink="true">https://forest.watch.impress.co.jp/docs/news/2160548.html</guid>
+<pubDate>Mon, 30 Nov 2026 10:20:00 +0000</pubDate>
+<category>窓の杜</category>
+<description>独The Document Foundationは11月30日（現地時間）、オープンソースのオフィスソフト「LibreOffice」の脆弱性情報を4件公開した。いずれも「LibreOffice 26.8.2」または「LibreOffice 26.8.3」で修正済み。 — 窓の杜 / score: 80 (LibreOfficeの複数の脆弱性とアップデート情報)</description>
+</item>
+<item>
 <title>[80] Gmailで外部のメールアドレスを使って送信する機能が2027年1月に終了へ</title>
 <link>https://gigazine.net/news/20261130-gmail-send-as-end/</link>
 <guid isPermaLink="true">https://gigazine.net/news/20261130-gmail-send-as-end/</guid>
-<pubDate>Mon, 30 Nov 2026 07:50:00 +0000</pubDate>
-<category>GIGAZINE</category>
-<description>Googleが2027年1月に、Google以外が管理するメールアドレスを差出人に指定してGmailからメールを送信する機能の提供を終了する予定であることが分かりました。Cloudflareの無料メール転送サービスとGmailを組み合わせて独自ドメインのメールを送受信しているユーザーにも影響が及びます。 続きを読む... — GIGAZINE / score: 80 (Gmailの外部送信機能終了による大きな影響)</description>
+<pubDate>Mon, 30 Nov 2026 07:52:11 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>Googleが2027年1月に、Google以外が管理するメールアドレスを差出人に指定してGmailからメールを送信する機能の提供を終了する予定であることが分かりました。Cloudflareの無料メール転送サービスとGmailを組み合わせて独自ドメインのメールを送受信しているユーザーにも影響が及びます。 Gmail でのサードパーティ メー... — はてなブックマーク テクノロジー / score: 80 (Gmailの外部送信機能終了による大きな影響)</description>
 </item>
 <item>
 <title>[80] 「ZOZOTOWN」開発環境に不正アクセス、本番からコピーした過去データ漏えい　最大約594万人分の注文情報など</title>
@@ -367,6 +399,14 @@
 <description>Anthropicは2026年11月16日、同社が発見した脆弱性を開発元へ報告してから一般公開するまでの期限を短縮すると発表した。 — gihyo.jp / score: 80 (脆弱性公開スケジュールの短縮に関する重要発表)</description>
 </item>
 <item>
+<title>[75] NVIDIA製AIチップはどのように中国に密輸されているのか、4件の事件から密輸の実態が浮かび上がる</title>
+<link>https://gigazine.net/news/20261130-doj-case-trace-nvidia-chip/</link>
+<guid isPermaLink="true">https://gigazine.net/news/20261130-doj-case-trace-nvidia-chip/</guid>
+<pubDate>Mon, 30 Nov 2026 11:00:00 +0000</pubDate>
+<category>GIGAZINE</category>
+<description>アメリカは国家安全保障上の懸念から中国への高性能AIチップの輸出を規制していますが、規制対象となっているNVIDIA製GPUが中国に流入し続けています。AI関連メディアのAi Latelyがアメリカ司法省の発表した4件の密輸事件を分析し、各事件の規模や密輸に共通する特徴をまとめています。 続きを読む... — GIGAZINE / score: 75 (AIチップの密輸実態に関するセキュリティ・国際ニュース)</description>
+</item>
+<item>
 <title>[75] 最大69日かかるWindows Helloの4桁PIN総当たり攻撃、40時間以内に短縮　ドイツの研究チームが実演、57分で解除</title>
 <link>https://www.itmedia.co.jp/news/article/2611/30/2000003459/</link>
 <guid isPermaLink="true">https://www.itmedia.co.jp/news/article/2611/30/2000003459/</guid>
@@ -391,12 +431,12 @@
 <description>ゼロから新たにレンダリングエンジンやJavaScriptエンジンを開発しWebブラウザとして実装する「Ladybird」の開発を進めている非営利の独立団体「Ladybird Browser Initiative」は、Ladybirdがアルフ... — Publickey / score: 75 (独自エンジンのブラウザがアルファ版到達という快挙)</description>
 </item>
 <item>
-<title>[75] ゆうちょ銀行の2,574億円の勘定系オープン化を読み解く ― 脱メインフレーム、COBOL、PITON、生成AI - Qiita</title>
-<link>https://qiita.com/k2_naka/items/7ae283ff0157c35aee60</link>
-<guid isPermaLink="true">https://qiita.com/k2_naka/items/7ae283ff0157c35aee60</guid>
-<pubDate>Sun, 29 Nov 2026 13:23:11 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>本稿は筆者個人の分析であり、所属組織等の公式見解ではありません。記述は基準日（2026年11月29日）時点の情報に基づきます。引用・判断の前に、原典（各一次資料）をご確認ください。 はじめに 2026年11月26日、日経クロステックが、ゆうちょ銀行の勘定系システムのオープン化をNTTデータが2,574億円で落札したと報じ... — はてなブックマーク テクノロジー / score: 75 (大規模な金融機関の勘定系オープン化の分析)</description>
+<title>[75] ゆうちょ銀行の2,574億円の勘定系オープン化を読み解く ― 脱メインフレーム、COBOL、PITON、生成AI</title>
+<link>https://qiita.com/k2_naka/items/7ae283ff0157c35aee60?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+<guid isPermaLink="true">https://qiita.com/k2_naka/items/7ae283ff0157c35aee60?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+<pubDate>Sun, 29 Nov 2026 04:21:59 +0000</pubDate>
+<category>Qiita 人気記事</category>
+<description>調査基準日：2026年11月29日 筆者表記 工程 担当 課題提示・取捨選択・内容チェック 筆者 調査・原案作成 ChatGPT GPT-6.1 Astra 事実検証（検証メモ）・一次資料照合 Claude Fable 5.2 検証反映・改稿 C... — Qiita 人気記事 / score: 75 (大規模な金融機関の勘定系オープン化の分析)</description>
 </item>
 <item>
 <title>[75] 【AGENTS.md】AIは古い指示を9割信じる。一文足すだけで「コードに従う割合」が4%→91%に</title>
@@ -765,46 +805,6 @@
 <pubDate>Wed, 18 Nov 2026 18:13:42 +0000</pubDate>
 <category>Google DeepMind</category>
 <description> — Google DeepMind / score: 70 (Googleの新しいワールドモデルGenie 4の公開)</description>
-</item>
-<item>
-<title>[70] Genie 4 is now available</title>
-<link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/</link>
-<guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/</guid>
-<pubDate>Wed, 18 Nov 2026 18:00:00 +0000</pubDate>
-<category>Gemini (Google Blog)</category>
-<description>We are rolling out a new Project Genie experience to eligible Google AI Ultra subscribers, opening access to our new Genie 4 world model. — Gemini (Google Blog) / score: 70 (GoogleのGenie 4ワールドモデルの一般提供)</description>
-</item>
-<item>
-<title>[70] マイクロソフト、AIが生成したアプリを企業内で安全に実行するランタイム「Copilot Managed Runtime」正式リリース</title>
-<link>https://www.publickey1.jp/blog/26/aicopilot_managed_runtime.html</link>
-<guid isPermaLink="true">https://www.publickey1.jp/blog/26/aicopilot_managed_runtime.html</guid>
-<pubDate>Wed, 18 Nov 2026 15:58:32 +0000</pubDate>
-<category>Publickey</category>
-<description>マイクロソフトは日本時間11月18日未明に開幕した年次イベント「Microsoft Ignite 2026」で、AIが生成したアプリなどを企業内で安全に実行するための基盤となる「Copilot Managed Runtime」の正式リリース... — Publickey / score: 70 (AI生成アプリ実行基盤の正式リリース)</description>
-</item>
-<item>
-<title>[70] [AINews] GPT-6.2 Astra, the #2 Frontier Model is better and 20%-600% cheaper, but has mixed reviews; 6.2 Sol likely main workhorse</title>
-<link>https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol/</link>
-<guid isPermaLink="true">https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol/</guid>
-<pubDate>Wed, 18 Nov 2026 10:19:04 +0000</pubDate>
-<category>Latent Space</category>
-<description>November 17, 2026 — GPT-6.2 Astra and Sol lower benchmark costs. Early testers disagree on what Astra is like to work with. — Latent Space / score: 70 (フロンティアAIモデルの価格改定と性能評価)</description>
-</item>
-<item>
-<title>[70] Research acceleration: The jagged frontier</title>
-<link>https://openai.com/index/research-acceleration-jagged-frontier</link>
-<guid isPermaLink="true">https://openai.com/index/research-acceleration-jagged-frontier</guid>
-<pubDate>Wed, 18 Nov 2026 08:00:00 +0000</pubDate>
-<category>OpenAI News</category>
-<description>OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement. — OpenAI News / score: 70 (AI研究の加速とコーディングエージェントの性能評価)</description>
-</item>
-<item>
-<title>[70] Managing frontier AI risk: From training to deployment</title>
-<link>https://openai.com/index/managing-frontier-ai-risk</link>
-<guid isPermaLink="true">https://openai.com/index/managing-frontier-ai-risk</guid>
-<pubDate>Wed, 18 Nov 2026 06:00:00 +0000</pubDate>
-<category>OpenAI News</category>
-<description>OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring. — OpenAI News / score: 70 (最先端AIモデルの安全性管理に関する公式の解説)</description>
 </item>
 </channel>
 </rss>
