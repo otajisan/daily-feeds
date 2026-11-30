@@ -4,7 +4,7 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Mon, 30 Nov 2026 08:10:35 +0000</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 10:07:25 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>[95] 「Ruby」パッケージを配布する「RubyGems.org」にリモートコード実行の脆弱性／深刻度は「Critical」、「CVSS 4.0」の基本値は「9.0」</title>
@@ -191,14 +191,6 @@
 <description> — Yahoo!ニュース IT / score: 85 (AI悪用によるゼロデイ攻撃拡大の懸念に関する報道)</description>
 </item>
 <item>
-<title>[85] 古い PHP / Laravel の脆弱性対応は、Rector と AI でだいたい簡単に終わる</title>
-<link>https://zenn.dev/miraizuk/articles/ae8db2bc3ff561</link>
-<guid isPermaLink="true">https://zenn.dev/miraizuk/articles/ae8db2bc3ff561</guid>
-<pubDate>Fri, 27 Nov 2026 16:15:44 +0000</pubDate>
-<category>Zenn トレンド</category>
-<description>「脆弱性対応をしてほしい」と頼まれたとき、古い PHP や Laravel のシステムでまずやるべきことは、個別のパッチ当てではありません。サポートが切れたバージョンには、もうセキュリティ修正が出ないからです。脆弱性対応の本体はサポートされているバージョンまで上げることです。 上げると聞くと大仕事に思えますが、今は Rector で機械的に書き換え、残りを AI に直させれば、たいていのシステムでは想像するほど大変ではありません。何から手を付ければいいかを、順に書きます。 2026 年 11 月 28 日時点の公式の情報です。 PHP 8.2 は、あと 1 か月ほどでセキュリティ修正が終... — Zenn トレンド / score: 85 (古いPHPの脆弱性対応とRectorの活用)</description>
-</item>
-<item>
 <title>[85] Amazon RDS for PostgreSQL supports minor versions 18.7, 17.12, 16.16, 15.20, and 14.25</title>
 <link>https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-rds-postgresql-18-7-17-12-16-16-15-20-14-25/</link>
 <guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-rds-postgresql-18-7-17-12-16-16-15-20-14-25/</guid>
@@ -343,14 +335,6 @@
 <description> — CodeZine / score: 80 (OSS開発における生成AIの影響と調査結果)</description>
 </item>
 <item>
-<title>[80] Claude Code プラグイン入門、3スコープの書き込み先と安全確認を実機で検証した</title>
-<link>https://qiita.com/kai_kou/items/e0401d98b44711e0c7a4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-<guid isPermaLink="true">https://qiita.com/kai_kou/items/e0401d98b44711e0c7a4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-<pubDate>Sat, 28 Nov 2026 07:09:07 +0000</pubDate>
-<category>Qiita 人気記事</category>
-<description>はじめに claude plugin install は 1 行で終わるので、npm パッケージを足すくらいの感覚で試したくなります。ところが公式ドキュメントは、インストールしたプラグインが「ユーザー権限で任意のコードを実行しうる」と明記しています。では、入れる前に何を見... — Qiita 人気記事 / score: 80 (Claude Codeプラグインのセキュリティ検証)</description>
-</item>
-<item>
 <title>[80] Anthropic、MCPサーバーがスキルを配信する「Skills over MCP」をパブリックベータ公開 ―Tasks、Elicitationの一般提供も開始</title>
 <link>https://gihyo.jp/article/2026/11/skills-over-mcp?utm_source=feed</link>
 <guid isPermaLink="true">https://gihyo.jp/article/2026/11/skills-over-mcp?utm_source=feed</guid>
@@ -381,14 +365,6 @@
 <pubDate>Tue, 17 Nov 2026 01:49:00 +0000</pubDate>
 <category>gihyo.jp</category>
 <description>Anthropicは2026年11月16日、同社が発見した脆弱性を開発元へ報告してから一般公開するまでの期限を短縮すると発表した。 — gihyo.jp / score: 80 (脆弱性公開スケジュールの短縮に関する重要発表)</description>
-</item>
-<item>
-<title>[80] Cloudflare、AIエージェント向け軽量ブラウザ「Kitesurf」をオープンソースとして公開</title>
-<link>https://gihyo.jp/article/2026/11/cloudflare-kitesurf?utm_source=feed</link>
-<guid isPermaLink="true">https://gihyo.jp/article/2026/11/cloudflare-kitesurf?utm_source=feed</guid>
-<pubDate>Mon, 16 Nov 2026 08:25:00 +0000</pubDate>
-<category>gihyo.jp</category>
-<description>Cloudflareは2026年11月12日、AIエージェント向けブラウザ「Kitesurf」をApache 2.0ライセンスのもと、GitHub上でオープンソースとして公開した。 — gihyo.jp / score: 80 (Cloudflare製AI向け軽量ブラウザの公開)</description>
 </item>
 <item>
 <title>[75] 最大69日かかるWindows Helloの4桁PIN総当たり攻撃、40時間以内に短縮　ドイツの研究チームが実演、57分で解除</title>
@@ -428,7 +404,7 @@
 <guid isPermaLink="true">https://qiita.com/mizuki_wakabayashi/items/0521a6bcdf967e19a7da?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
 <pubDate>Sat, 28 Nov 2026 12:29:22 +0000</pubDate>
 <category>Qiita 人気記事</category>
-<description>毎回同じ指摘にイライラ 「新しい要件で仕様書を書き直したのに、出てくるコードが微妙に前の設計に寄っている」 「チームで決めた新しいコーディングルールから、AI だけずれたコードを書いてくる」 そのたびに、レビューで同じ指摘をしていないでしょうか。 原因のひとつは、方針は... — Qiita 人気記事 / score: 75 (AIエージェントのプロンプト改善に関する実践的知見)</description>
+<description>毎回同じ指摘にイライラ(自分が普通に悪かった話) 新しい要件で仕様書を書き直したのに、出てくるコードが微妙に前の設計に寄っている チームで決めた新しいコーディングルールから、AI だけずれたコードを書いてくる そのたびに、レビューで同じ指摘をしていないでしょうか??... — Qiita 人気記事 / score: 75 (AIエージェントのプロンプト改善に関する実践的知見)</description>
 </item>
 <item>
 <title>[75] Hugging Face、最大1,000体のAIエージェントでルールベースのチャットボット「PyBot」を開発 ——開発用エージェントの運用ツールも公開</title>
@@ -663,28 +639,12 @@
 <description>How OpenAI is working with NATO and allied cyber agencies to help trusted defenders find vulnerabilities, test fixes and protect essential systems. — OpenAI News / score: 75 (NATO等とAIを活用したサイバー防衛強化の取り組み)</description>
 </item>
 <item>
-<title>[70] パスワードを変えても侵入者が居座れる……AppleやAdobeなどの14サービス、“攻撃の締め出し”に課題か　米大ら調査</title>
-<link>https://www.itmedia.co.jp/news/article/2611/30/2000003482/</link>
-<guid isPermaLink="true">https://www.itmedia.co.jp/news/article/2611/30/2000003482/</guid>
-<pubDate>Mon, 30 Nov 2026 03:24:13 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>2019年にスタートした本連載「Innovative Tech」は、世界中の幅広い分野から最先端の研究論文を独自視点で厳選、解説する。執筆は研究論文メディア「Seamless」（シームレス）を主宰し、日課として数多くの論文に目を通す山下氏が担当。イラストや漫画は、同メディア所属のアーティスト・おね氏が手掛けている。X：＠shi... — はてなブックマーク テクノロジー / score: 70 (主要サービスの認証・セッション管理に関するセキュリティ課題。)</description>
-</item>
-<item>
 <title>[70] 「火の海」を冷静にみよう！ Web から情報漏えいは 32.5 倍。急増したのは 2 つの手口で、対策は 5 つだけ - Qiita</title>
 <link>https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090</link>
 <guid isPermaLink="true">https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090</guid>
 <pubDate>Sun, 29 Nov 2026 22:16:02 +0000</pubDate>
 <category>はてなブックマーク テクノロジー</category>
 <description>2026 年の 10〜11 月、情報漏えいのニュースが毎日のように続きました。Google トレンドで「情報漏洩」の検索インタレストは、10 月に 2024 年の月平均の 24.1 倍になりました。ニュースだけを見ると、日本中が「火の海」のように見えます。 IT連携マップ編集部は 11 月 24 日の記事で、「日本での事故の数は、ニュース... — はてなブックマーク テクノロジー / score: 70 (Web情報漏えいの傾向と対策の解説)</description>
-</item>
-<item>
-<title>[70] OpenAIはAIの性能よりもコスト削減を優先し始めた可能性がある</title>
-<link>https://gigazine.net/news/20261130-openai-cost-control-mode/</link>
-<guid isPermaLink="true">https://gigazine.net/news/20261130-openai-cost-control-mode/</guid>
-<pubDate>Sun, 29 Nov 2026 21:56:53 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>OpenAIの最新モデルであるAstra 6.2とSol 6.2の性能が以前のバージョンと比較して低下していることが、AIコーディングエージェント関連のオープンソースツールの開発元であるBottomlessによる分析で明らかになりました。性能低下の理由として、コスト削減を目的としたチューニングの結果である可能性が高いと指摘されて... — はてなブックマーク テクノロジー / score: 70 (OpenAIのモデル性能とコスト削減の分析)</description>
 </item>
 <item>
 <title>[70] Introducing the Kotlin Security Newsletter</title>
@@ -759,14 +719,6 @@
 <description>ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning. — OpenAI News / score: 70 (企業におけるChatGPT/Codex活用の事例発表)</description>
 </item>
 <item>
-<title>[70] Human in the Loop with Spring AI 2.1: Tool Calls That Survive a Restart</title>
-<link>https://spring.io/blog/2026/11/24/spring-ai-tool-call-confirmation-park-resume</link>
-<guid isPermaLink="true">https://spring.io/blog/2026/11/24/spring-ai-tool-call-confirmation-park-resume</guid>
-<pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-<category>Spring Blog</category>
-<description>Spring AI: Tool Call Confirmation | Session Extensions | Demo A bank support agent can look up why a mortgage payment failed. That is reading, and the model may do it on its own. Collecting the payment today moves money, and a person must approve it first. Asking "may I?" is the easy part. The hard part is the wait. The approver answers minutes or hours later, maybe on another instance of the application, maybe after a restart. Whatever the agent was doing must still be there when the answer com — Spring Blog / score: 70 (Spring AI 2.1におけるHuman-in-the-Loop機能の解説)</description>
-</item>
-<item>
 <title>[70] Amazon API Gateway announces API Portal</title>
 <link>https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-api-gateway-announces-api-portal/</link>
 <guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-api-gateway-announces-api-portal/</guid>
@@ -805,6 +757,54 @@
 <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
 <category>OpenAI News</category>
 <description>Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow. — OpenAI News / score: 70 (PRスキャンのデモ動画解説)</description>
+</item>
+<item>
+<title>[70] Genie 4 is now available</title>
+<link>https://deepmind.google/blog/genie-4-is-now-available/</link>
+<guid isPermaLink="true">https://deepmind.google/blog/genie-4-is-now-available/</guid>
+<pubDate>Wed, 18 Nov 2026 18:13:42 +0000</pubDate>
+<category>Google DeepMind</category>
+<description> — Google DeepMind / score: 70 (Googleの新しいワールドモデルGenie 4の公開)</description>
+</item>
+<item>
+<title>[70] Genie 4 is now available</title>
+<link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/</link>
+<guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/</guid>
+<pubDate>Wed, 18 Nov 2026 18:00:00 +0000</pubDate>
+<category>Gemini (Google Blog)</category>
+<description>We are rolling out a new Project Genie experience to eligible Google AI Ultra subscribers, opening access to our new Genie 4 world model. — Gemini (Google Blog) / score: 70 (GoogleのGenie 4ワールドモデルの一般提供)</description>
+</item>
+<item>
+<title>[70] マイクロソフト、AIが生成したアプリを企業内で安全に実行するランタイム「Copilot Managed Runtime」正式リリース</title>
+<link>https://www.publickey1.jp/blog/26/aicopilot_managed_runtime.html</link>
+<guid isPermaLink="true">https://www.publickey1.jp/blog/26/aicopilot_managed_runtime.html</guid>
+<pubDate>Wed, 18 Nov 2026 15:58:32 +0000</pubDate>
+<category>Publickey</category>
+<description>マイクロソフトは日本時間11月18日未明に開幕した年次イベント「Microsoft Ignite 2026」で、AIが生成したアプリなどを企業内で安全に実行するための基盤となる「Copilot Managed Runtime」の正式リリース... — Publickey / score: 70 (AI生成アプリ実行基盤の正式リリース)</description>
+</item>
+<item>
+<title>[70] [AINews] GPT-6.2 Astra, the #2 Frontier Model is better and 20%-600% cheaper, but has mixed reviews; 6.2 Sol likely main workhorse</title>
+<link>https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol/</link>
+<guid isPermaLink="true">https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol/</guid>
+<pubDate>Wed, 18 Nov 2026 10:19:04 +0000</pubDate>
+<category>Latent Space</category>
+<description>November 17, 2026 — GPT-6.2 Astra and Sol lower benchmark costs. Early testers disagree on what Astra is like to work with. — Latent Space / score: 70 (フロンティアAIモデルの価格改定と性能評価)</description>
+</item>
+<item>
+<title>[70] Research acceleration: The jagged frontier</title>
+<link>https://openai.com/index/research-acceleration-jagged-frontier</link>
+<guid isPermaLink="true">https://openai.com/index/research-acceleration-jagged-frontier</guid>
+<pubDate>Wed, 18 Nov 2026 08:00:00 +0000</pubDate>
+<category>OpenAI News</category>
+<description>OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement. — OpenAI News / score: 70 (AI研究の加速とコーディングエージェントの性能評価)</description>
+</item>
+<item>
+<title>[70] Managing frontier AI risk: From training to deployment</title>
+<link>https://openai.com/index/managing-frontier-ai-risk</link>
+<guid isPermaLink="true">https://openai.com/index/managing-frontier-ai-risk</guid>
+<pubDate>Wed, 18 Nov 2026 06:00:00 +0000</pubDate>
+<category>OpenAI News</category>
+<description>OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring. — OpenAI News / score: 70 (最先端AIモデルの安全性管理に関する公式の解説)</description>
 </item>
 </channel>
 </rss>
