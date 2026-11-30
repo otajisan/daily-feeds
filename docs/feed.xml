@@ -4,13 +4,13 @@
 <title>daily-feeds</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Mon, 30 Nov 2026 16:07:15 +0000</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 18:08:19 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>This Week in Spring - December 1st, 2026</title>
 <link>https://spring.io/blog/2026/12/01/this-week-in-spring-december-1st-2026</link>
 <guid isPermaLink="true">https://spring.io/blog/2026/12/01/this-week-in-spring-december-1st-2026</guid>
-<pubDate>Mon, 30 Nov 2026 16:06:49 +0000</pubDate>
+<pubDate>Mon, 30 Nov 2026 18:07:53 +0000</pubDate>
 <category>Spring Blog</category>
 <description>Hi, Spring fans! As I write this, I am in amazing Australia for the YOW! conference! I got here from San Francisco, landed in Sydney, and then beat feet all the way to Melbourne, the first stop on the tour. It's summertime down here, even though we've all just entered December, the final month of the year(!!), so I'm elated to have the opportunity to connect with amazing people and have amazing conversations in amazing weather! While I was on the 15-hour journey from San Francisco, I read a lot  — Spring Blog / score: 50 (Springエコシステムの週間アップデート情報)</description>
 </item>
@@ -18,9 +18,57 @@
 <title>Designing Custom Evaluation Metrics in ADK for NL2SQL Data Agents</title>
 <link>https://cloud.google.com/blog/topics/developers-practitioners/designing-custom-evaluation-metrics-in-adk-for-nl2sql-data-agents/</link>
 <guid isPermaLink="true">https://cloud.google.com/blog/topics/developers-practitioners/designing-custom-evaluation-metrics-in-adk-for-nl2sql-data-agents/</guid>
-<pubDate>Mon, 30 Nov 2026 16:06:49 +0000</pubDate>
+<pubDate>Mon, 30 Nov 2026 18:07:53 +0000</pubDate>
 <category>Google Cloud Blog</category>
 <description>Enterprise Natural Language to SQL (NL2SQL) systems have evolved from single-shot query translators into autonomous data agents. Built with frameworks like Google's Agent Development Kit (ADK) and connected to cloud data warehouses like BigQuery, these agents inspect schemas, validate queries, and synthesize answers from live data. While ADK makes it straightforward to build an NL2SQL data agent, you need metrics that are tailored to SQL semantics to prove that the agent is accurate, reliable, a — Google Cloud Blog / score: 50 (Google CloudによるNL2SQLエージェント向け評価指標)</description>
+</item>
+<item>
+<title>What’s new in AI infrastructure and orchestration in November</title>
+<link>https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/</guid>
+<pubDate>Mon, 30 Nov 2026 17:00:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>What’s the difference between AI infrastructure and traditional compute infrastructure? Accelerators, for one. In a month dominated by news of GPUs and their makers, we worked to dramatically expand the TPU ecosystem with new hardware, features, and tools that make them increasingly powerful and relevant to a broad array of AI workloads. We also unveiled new network, storage, and open-source integrations across the stack, and participated at the KubeCon and Supercomputing shows. Here’s a recap o — Google Cloud Blog / score: 70 (Google CloudのAIインフラ最新情報)</description>
+</item>
+<item>
+<title>Govern AI agents on GKE: a deep dive into Gemini platform agent governance</title>
+<link>https://cloud.google.com/blog/products/networking/govern-ai-agents-for-gke-with-agent-gateway/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/products/networking/govern-ai-agents-for-gke-with-agent-gateway/</guid>
+<pubDate>Mon, 30 Nov 2026 17:00:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>As organizations move from AI prototypes to running fleets of agents in production, many are choosing Google Kubernetes Engine (GKE) to build and run their own AI agents and Model Context Protocol (MCP) servers. GKE gives AI engineering teams the flexibility to scale open-source frameworks, custom reasoning loops, and specialized toolchains. Running autonomous agents in production brings new networking and security challenges. Traditional microservices follow predictable call graphs, so teams ca — Google Cloud Blog / score: 65 (GKE環境におけるAIエージェントのガバナンスと管理)</description>
+</item>
+<item>
+<title>Ray-Kubernetes observability: Comprehensive logs, events, and TPU traces for Ray on GKE</title>
+<link>https://cloud.google.com/blog/products/containers-kubernetes/ray-on-gke-observability-logs-events-and-tpu-traces/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/products/containers-kubernetes/ray-on-gke-observability-logs-events-and-tpu-traces/</guid>
+<pubDate>Mon, 30 Nov 2026 17:00:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>When a distributed Ray job fails, the first question is rarely "what happened?" It's "which layer did it happen in?" A RayActorError in your training script might be a bug in your code, a worker Pod that Kubernetes evicted, or a failing GPU on the node underneath. Answering that question has traditionally meant context-switching between the Ray Dashboard, kubectl describe , Cloud Logging, and whatever node-level tooling your platform team set up. Over the past year, in collaboration with Anyscal — Google Cloud Blog / score: 60 (GKE上でのRay分散処理のオブザーバビリティ向上)</description>
+</item>
+<item>
+<title>Apple Music、音楽で一年を振り返る「Replay ’26」を公開——各種年間チャートも発表</title>
+<link>https://taisy0.com/2026/12/01/231142.html</link>
+<guid isPermaLink="true">https://taisy0.com/2026/12/01/231142.html</guid>
+<pubDate>Mon, 30 Nov 2026 16:44:04 +0000</pubDate>
+<category>気になる、記になる…</category>
+<description>本日、Apple Musicが、音楽で一年を振り返るデザインが一新された「Replay ’26」を公開しました。 Apple Musicの「リプレイ」は毎年恒例ですが、今年はハイライトリールのデザインが一新され、年間トッ […] — 気になる、記になる… / score: 25 (Apple Musicの年間振り返り機能公開のニュース)</description>
+</item>
+<item>
+<title>Introducing Olmicro: Small, efficient hybrid models built in the open</title>
+<link>https://huggingface.co/blog/allenai/olmicro</link>
+<guid isPermaLink="true">https://huggingface.co/blog/allenai/olmicro</guid>
+<pubDate>Mon, 30 Nov 2026 16:17:39 +0000</pubDate>
+<category>Hugging Face Blog</category>
+<description> — Hugging Face Blog / score: 65 (軽量ハイブリッドAIモデルのオープンソース公開)</description>
+</item>
+<item>
+<title>Kodee’s Kotlin Roundup: Build Your Next App With One Prompt, a New Coroutines Course, and Kotlin on LinkedIn</title>
+<link>https://blog.jetbrains.com/kotlin/2026/11/kodee-s-kotlin-roundup-build-your-next-app-with-one-prompt-a-new-coroutines-course-and-kotlin-on-linkedin/</link>
+<guid isPermaLink="true">https://blog.jetbrains.com/kotlin/2026/11/kodee-s-kotlin-roundup-build-your-next-app-with-one-prompt-a-new-coroutines-course-and-kotlin-on-linkedin/</guid>
+<pubDate>Mon, 30 Nov 2026 16:05:02 +0000</pubDate>
+<category>Kotlin Blog</category>
+<description>Hi everyone! Got an app idea you’ve been wanting to bring to life? This month, I’ve got something exciting to show you: how to get started with a multiplatform app using just one prompt! We’ll also explore what’s new in the Kotlin Toolchain 0.14, dive into a free 4-hour Kotlin Coroutines course, and say hello […] — Kotlin Blog / score: 50 (Kotlinエコシステムの最新動向まとめと学習リソース)</description>
 </item>
 <item>
 <title>Cloud CISO Perspectives: Security Summit 2026: A CISO's guide to machine-speed defense</title>
@@ -335,6 +383,14 @@
 <description>Appleのスマートフォン「iPhone Air」の512GBモデルがAmazonのブラックフライデーの対象に。参考価格224,800円から23％オフの172,900円で販売中。厚さわずか5.64mm、重量165gのボディーに、A19 Proチップと最大120Hzの6.5インチディスプレーを搭載する。5万1900円引きなら、ストレージ容量を妥協せずに選ぶいい機会だ。 — ASCII.jp / score: 25 (AmazonブラックフライデーのiPhoneセール情報)</description>
 </item>
 <item>
+<title>能動的サイバー防御　国内通信の監視拡大を検討　「秘密侵害」懸念も：朝日新聞</title>
+<link>https://www.asahi.com/articles/ASVCZ2Q03VCZUTFK013M.html</link>
+<guid isPermaLink="true">https://www.asahi.com/articles/ASVCZ2Q03VCZUTFK013M.html</guid>
+<pubDate>Mon, 30 Nov 2026 11:31:09 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>政府はサイバー攻撃を未然に防ぐため、通信情報の収集の強化に向けた検討を始める。不正アクセスなどによる情報漏洩（ろうえい）が相次いでいることを受けたもので、必要な法改正をするため、年内にも有識者会議を… — はてなブックマーク テクノロジー / score: 60 (政府による通信監視拡大とセキュリティ法改正の動き)</description>
+</item>
+<item>
 <title>ゴジラのシルエットがかっこいいノートPCが、FMV直販サイトで10%オフ！</title>
 <link>https://ascii.jp/elem/000/004/455/4455813/?rss</link>
 <guid isPermaLink="true">https://ascii.jp/elem/000/004/455/4455813/?rss</guid>
@@ -517,6 +573,14 @@
 <pubDate>Mon, 30 Nov 2026 10:45:00 +0000</pubDate>
 <category>ASCII.jp</category>
 <description>Amazon.co.jpで「REGAL ストレートチップ GORE-TEX」がブラックフライデーセール中。ゴアテックスを採用したビジネスシューズが参考価格3万800円のところ、14％オフの2万6400円となっています。 — ASCII.jp / score: 15 (アパレルのセール情報)</description>
+</item>
+<item>
+<title>Vim と Neovim で遊べるローグライクゲーム goda-rogue.vim を作った</title>
+<link>https://zenn.dev/shougo/articles/goda-rogue-vim-beta</link>
+<guid isPermaLink="true">https://zenn.dev/shougo/articles/goda-rogue-vim-beta</guid>
+<pubDate>Mon, 30 Nov 2026 10:33:14 +0000</pubDate>
+<category>Zenn トレンド</category>
+<description>goda-rogue.vim は、Vim と Neovim で遊べるローグライクゲームです。本日節目となる v0.1.0 をリリースしました。 goda-rogue.vim の画面を文字だけで表すと以下のようになります。 実際のゲーム画面は以下の通りです。 goda-rogue.vim のマップは全角文字で描きます。主人公は「主」、敵は漢字で、ランクを色で表します。テキストエディタ上で動作させるため、ゲームの画面に画像は使いません。 現在ちゃんと遊べるダンジョンは、はじまりの洞窟（30F）です。これは最初から最後までバランスよく遊べるように調整してあります。奈落の洞窟（50F）と果ての洞... — Zenn トレンド / score: 40 (Vim/Neovim上で動作するローグライクゲームのリリース)</description>
 </item>
 <item>
 <title>第14回 日経「星新一賞」公式ウェブサイト</title>
@@ -727,14 +791,6 @@
 <description>日清食品が「どん兵衛」史上初のドリンク「日清の飲むどん兵衛 出汁缶」＆「どん兵衛」史上初のアイス「日清のどん兵衛 おあげ風アイス」の発売を告知しました。 続きを読む... — GIGAZINE / score: 10 (一般的なヘッドラインニュースのピックアップ)</description>
 </item>
 <item>
-<title>Amazon S3 now supports reading parts of multipart uploads in progress - AWS</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/</guid>
-<pubDate>Mon, 30 Nov 2026 09:24:55 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>Amazon S3 now supports reading parts of multipart uploads in progress - AWS 88% of agent pilots stall. Learn what the rest do differently — はてなブックマーク テクノロジー / score: 60 (S3マルチパートアップロードの途中読み取り対応)</description>
-</item>
-<item>
 <title>iPhoneのロック画面が広告だらけ？iOS28で通知の刷新が噂</title>
 <link>https://iphone-mania.jp/apple-609350/</link>
 <guid isPermaLink="true">https://iphone-mania.jp/apple-609350/</guid>
@@ -749,62 +805,6 @@
 <pubDate>Mon, 30 Nov 2026 09:12:00 +0000</pubDate>
 <category>GIGAZINE</category>
 <description>『グランド・セフト・オートVI(GTA6)』を自律的にプレイ可能なAI「ZETA」が登場しました。開発元は画像生成AI「MOSS-Image」などの開発で知られる中国のAI研究組織「OpenMOSS」です。 続きを読む... — GIGAZINE / score: 45 (AIによるGTA6プレイ自動化の話題)</description>
-</item>
-<item>
-<title>サイバー攻撃で実害、主要企業100社の4割　脆弱性の対応未整備は6割 - 日本経済新聞</title>
-<link>https://www.nikkei.com/article/DGXZQOUC171NE0X11C26A1000000/</link>
-<guid isPermaLink="true">https://www.nikkei.com/article/DGXZQOUC171NE0X11C26A1000000/</guid>
-<pubDate>Mon, 30 Nov 2026 09:11:55 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>9月以降のサイバー攻撃で日本の主要企業の4割が、個人情報の漏洩やシステム停止などの実害を受けたことが日本経済新聞の調査でわかった。全体の6割は重大な脆弱性が発覚した時に社内への報告規定がなかった。サイバー攻撃への対応が未整備な企業が多い状況が浮き彫りとなった。相次ぐサイバー攻撃を受けて、日本経済新聞... — はてなブックマーク テクノロジー / score: 90 (主要企業の4割がサイバー攻撃で実害を受ける深刻な実態)</description>
-</item>
-<item>
-<title>限定クーポンでさらに値下げだ！ Amazonブラックフライデーで狙いたいUGREEN製品5選</title>
-<link>https://www.gizmodo.jp/article/2611-ugreen-amazon-black-friday-sale/</link>
-<guid isPermaLink="true">https://www.gizmodo.jp/article/2611-ugreen-amazon-black-friday-sale/</guid>
-<pubDate>Mon, 30 Nov 2026 09:00:00 +0000</pubDate>
-<category>ギズモード・ジャパン</category>
-<description>AmazonブラックフライデーでUGREENのNASや充電器がお得に。セール価格からさらに値下がる特別クーポンも。 — ギズモード・ジャパン / score: 25 (ガジェット周辺機器のセール情報)</description>
-</item>
-<item>
-<title>12月11日発売のギタマガはマイケル・ジャクソン大特集！　華々しいキャリアを彩ったギタリストたちを一挙紹介</title>
-<link>https://guitarmagazine.jp/news/2026-1130-gm2701-michael-jackson/</link>
-<guid isPermaLink="true">https://guitarmagazine.jp/news/2026-1130-gm2701-michael-jackson/</guid>
-<pubDate>Mon, 30 Nov 2026 09:00:00 +0000</pubDate>
-<category>ギター・マガジンWEB</category>
-<description>ジャクソン5、ザ・ジャクソンズ、ソロ〜 マイケル・ジャクソンのキャリアを支えた名手を深堀り！ 2026年12月11日（金）に発売となるギター・マガジン2027年1月号の表紙＆特集は、『無敵のマイケル・ジャクソンと最強のギタリストたち』。大ヒットした映画『Michael／マイケル』で描かれた、ジャクソン5からソロ作『BAD』まではもちろん、その後の“THIS IS IT”まで含めた全キャリアを、MJと活動を共にしたギタリストたちで辿る大特集！ 機材特集では少数精鋭の完全ハンドメイドを貫く今注目のブランド、“ビルト・ギターズ（BilT Guitars）”を取り上げるほか、マイケル特集に合わせたカッティング・グルーヴ強化のための奏法特集も収録！ Amazonで買う 無敵のマイケル・ジャクソンと最強のギタリストたち ロングラン上映が続く映画『Michael／マイケル』の大ヒットは、2026年の音楽シーンにおける最も印象に残るトピックの1つだ。誰もが心掴まれるキャッチーなメロディ、思わず体を揺らしたくなるグルーヴ、魂ごとグッと引き込まれる圧巻のパフォーマンスは、2009年にこの世を去った以降もな — ギター・マガジンWEB / score: 10 (音楽雑誌の特集案内であり技術ニュースではない)</description>
-</item>
-<item>
-<title>AIが暗号解読のうわさ 懸念広がる</title>
-<link>https://news.yahoo.co.jp/pickup/6604578?source=rss</link>
-<guid isPermaLink="true">https://news.yahoo.co.jp/pickup/6604578?source=rss</guid>
-<pubDate>Mon, 30 Nov 2026 08:54:52 +0000</pubDate>
-<category>Yahoo!ニュース IT</category>
-<description> — Yahoo!ニュース IT / score: 35 (AIによる暗号解読の懸念に関する報道)</description>
-</item>
-<item>
-<title>IIJのISP向けメールシステムに不正アクセス、最大約31万件のメールアドレス・パスワード情報が漏えいした可能性</title>
-<link>https://internet.watch.impress.co.jp/docs/news/2160549.html</link>
-<guid isPermaLink="true">https://internet.watch.impress.co.jp/docs/news/2160549.html</guid>
-<pubDate>Mon, 30 Nov 2026 08:54:31 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>IIJのISP向けメールシステムに不正アクセス、最大約31万件のメールアドレス・パスワード情報が漏えいした可能性 — はてなブックマーク テクノロジー / score: 85 (ISPメールシステムへの不正アクセスと大量情報漏えい)</description>
-</item>
-<item>
-<title>アスクがUnihertzのQWERTY物理キーボード搭載スマホ「Titan 2 Elite」を取り扱い開始</title>
-<link>https://taisy0.com/2026/11/30/231128.html</link>
-<guid isPermaLink="true">https://taisy0.com/2026/11/30/231128.html</guid>
-<pubDate>Mon, 30 Nov 2026 08:42:48 +0000</pubDate>
-<category>気になる、記になる…</category>
-<description>本日、アスクが、Unihertz社製のQWERTY物理キーボード搭載5Gスマホ「Titan 2 Elite」シリーズの取り扱いを開始したことを発表しました。 「Titan 2 Elite」シリーズは、QWERTY配列の物 […] — 気になる、記になる… / score: 25 (物理キーボード搭載スマホの発売情報)</description>
-</item>
-<item>
-<title>NVIDIAが中国向けゲーミングGPUの供給量をさらに20～30％削減するとの報道、グラフィックボードの品薄が深刻化する可能性</title>
-<link>https://gigazine.net/news/20261130-nvidia-cut-gaming-gpu/</link>
-<guid isPermaLink="true">https://gigazine.net/news/20261130-nvidia-cut-gaming-gpu/</guid>
-<pubDate>Mon, 30 Nov 2026 08:15:00 +0000</pubDate>
-<category>GIGAZINE</category>
-<description>NVIDIAがグラフィックボードメーカーに対し、2026年11月から2027年1月までの第4四半期に中国向けゲーミングGPUの供給量をさらに20～30％削減すると通知したことが報じられています。 続きを読む... — GIGAZINE / score: 50 (NVIDIAの中国向けGPU供給削減報道)</description>
 </item>
 </channel>
 </rss>
