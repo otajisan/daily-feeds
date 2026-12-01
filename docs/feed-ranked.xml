@@ -4,7 +4,7 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Tue, 01 Dec 2026 14:08:08 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 16:08:54 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>[95] 「Movable Type」に“緊急”のOSコマンドインジェクション脆弱性 ～すでに攻撃を観測／「CVSS 4.0」の基本値は9.3、サポート終了版にも影響。速やかに更新か回避策を</title>
@@ -37,14 +37,6 @@
 <pubDate>Tue, 17 Nov 2026 17:45:00 +0000</pubDate>
 <category>OpenAI News</category>
 <description>Introducing GPT‑6.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex, and the API. — OpenAI News / score: 95 (主要なAIモデルのメジャーリリースと機能強化)</description>
-</item>
-<item>
-<title>[90] 「ロリポップ!」漏えい、なぜパスワードを平文保存？　GMOペパボに聞いてみたけれど……</title>
-<link>https://www.itmedia.co.jp/news/article/2612/01/2000003585/</link>
-<guid isPermaLink="true">https://www.itmedia.co.jp/news/article/2612/01/2000003585/</guid>
-<pubDate>Tue, 01 Dec 2026 02:35:37 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>GMOペパボのレンタルサーバ「ロリポップ！レンタルサーバー」と関連サービスへの不正アクセスで、平文で保存されていたパスワード計11万8100件が漏えいしたことについて、SNSでは「なぜ平文で保存していたのか」「2026年にあり得ない実装」といった声が出ている。 ITmedia NEWSは同社に対して、平文保存の理由を取材した... — はてなブックマーク テクノロジー / score: 90 (大規模サービスにおける平文パスワード漏えい事故)</description>
 </item>
 <item>
 <title>[90] 「ECDSA が破られた」は本当か：ePrint 2026/3020（決定的な準指数時間の離散対数アルゴリズム）を読む</title>
@@ -117,6 +109,14 @@
 <pubDate>Wed, 18 Nov 2026 21:00:00 +0000</pubDate>
 <category>Gemini (Google Blog)</category>
 <description>Today, we’re introducing Gemini 4 Neon — Gemini (Google Blog) / score: 88 (Googleの新型モデルGemini 4 Neonの発表)</description>
+</item>
+<item>
+<title>[85] Mac用メディアプレイヤー「IINA v1.5.2 (Hotfix)」がリリース。GoogleのBrotliデコーダーに存在する脆弱性「HTTP2Shell」を修正。</title>
+<link>https://applech2.com/archives/20261201-iina-for-mac-fixed-http2shell.html</link>
+<guid isPermaLink="true">https://applech2.com/archives/20261201-iina-for-mac-fixed-http2shell.html</guid>
+<pubDate>Tue, 01 Dec 2026 10:14:12 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>Mac用メディアプレイヤー「IINA v1.5.2 (Hotfix)」がリリースされ、GoogleのBrotliデコーダーに存在する脆弱性「HTTP2Shell」が修正されています。詳細は以下から。 Linux用のメディアプレイヤーmpvとffmpegをベースに、Mac独自の機能を追加したオープンソースのメディアプレイヤー「IINA」を開発するProject IINAは現地... — はてなブックマーク テクノロジー / score: 85 (メディアプレイヤーIINAのBrotli脆弱性修正)</description>
 </item>
 <item>
 <title>[85] AIコーディングツール「Cursor」が「Grok Build」に、エージェント画面を刷新／ターミナル版はサードパーティーのモデルに対応、「Claude Code」の設定も取り込める</title>
@@ -327,14 +327,6 @@
 <description>Anthropicは2026年11月24日、ClaudeおよびClaude Codeにおいて、MCPサーバーがスキルを配信できる「Skills over MCP」などの新機能の提供開始を発表した。 — gihyo.jp / score: 80 (AnthropicによるMCPの新機能とパブリックベータ公開)</description>
 </item>
 <item>
-<title>[80] AWS WAF announces automated discovery and protection for LLM, MCP, and A2A endpoints using Amazon Bedrock Guardrails</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/11/waf-ai-endpoint-discovery-protection/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/waf-ai-endpoint-discovery-protection/</guid>
-<pubDate>Mon, 23 Nov 2026 18:47:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Automated AI endpoint discovery and protection are now generally available, enabling you to discover language model (LLM), Model Context Protocol (MCP), and Agent2Agent (A2A) endpoints behind Amazon API Gateway, Application Load Balancers, and Amazon CloudFront across your AWS Organization and protect them using AWS WAF. Discovery is available through the new API Gateway API Portal, which recognizes the AI endpoints among the APIs it discovers automatically from traffic logs and service configur — AWS What's New / score: 80 (AI・LLMエンドポイントの自動保護機能の一般提供開始)</description>
-</item>
-<item>
 <title>[80] Microsoft、次期WindowsからPowerShell 7を標準搭載へ、Windows PowerShell 5.1の非推奨化も発表</title>
 <link>https://gihyo.jp/article/2026/11/powershell-7-in-next-windows?utm_source=feed</link>
 <guid isPermaLink="true">https://gihyo.jp/article/2026/11/powershell-7-in-next-windows?utm_source=feed</guid>
@@ -351,12 +343,28 @@
 <description>AIコードエディタ「Cursor」の名称が「Grok Build」に変わる。米SpaceX傘下でAI事業を手掛けるSpaceX Super Intelligence（旧xAI、以下SpaceXSI）は11月30日（現地時間）、Cursorと、同社が提供してきたAIコードエディタ「Grok Build」の名前とブランドを、Grok Buildに一本化すると発表した。名称は変わるものの、Curso... — はてなブックマーク テクノロジー / score: 75 (主要AIコードエディタのブランド統合)</description>
 </item>
 <item>
+<title>[75] AWS Identity and Access Management (IAM) announces support for agent and workload identity (preview)</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Today, AWS Identity and Access Management (IAM) announces support for verifiable AI agent and workload identities, now in preview. Each agent or workload (a non-human caller, such as an application, service, or automated workflow) gets its own identity that builds on your existing IAM roles. The role defines what it can do. The identity shows exactly which agent made each request. You can reference the identity in IAM policies and audit it in AWS CloudTrail. With this, you can define identities  — AWS What's New / score: 75 (IAMのAIエージェント・ワークロードID対応プレビュー)</description>
+</item>
+<item>
 <title>[75] シスコとOpenAI、eBPF基盤のオープンソースプロジェクト「Shirudo」を開始</title>
 <link>https://codezine.jp/article/detail/30535</link>
 <guid isPermaLink="true">https://codezine.jp/article/detail/30535</guid>
 <pubDate>Tue, 01 Dec 2026 06:50:00 +0000</pubDate>
 <category>CodeZine</category>
 <description> — CodeZine / score: 75 (シスコとOpenAIによるeBPF基盤OSSの開始)</description>
+</item>
+<item>
+<title>[75] 世界はAIの「転換点」に、英首相が警告 省庁へのサイバー攻撃受け</title>
+<link>https://www.afpbb.com/articles/-/3665097</link>
+<guid isPermaLink="true">https://www.afpbb.com/articles/-/3665097</guid>
+<pubDate>Tue, 01 Dec 2026 06:17:45 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>この写真にはショッキングな表現、または18歳以上の年齢制限の対象となる内容が含まれます。 ご覧になる場合にはご了承の上、クリックしてください。 【12月1日 AFP】英国のアンディ・バーナム首相は11月30日、先週、英政府の省庁を標的としたサイバー攻撃に人工知能（AI）ツールが使われたことを明らかにし、世界はAIを... — はてなブックマーク テクノロジー / score: 75 (英首相によるAIを用いた省庁サイバー攻撃の警告)</description>
 </item>
 <item>
 <title>[75] OpenAIが超知能の能力に見直し可能な上限を提案、Anthropic CEOは再帰的自己改善の待機期間を法律で定める案を示す</title>
@@ -797,14 +805,6 @@
 <pubDate>Tue, 24 Nov 2026 04:14:16 +0000</pubDate>
 <category>Latent Space</category>
 <description>November 23, 2026 — Nvidia reinstates its founder, and OpenAI publishes its internal loss curve and proposes a shared training limit. — Latent Space / score: 70 (NVIDIAとOpenAIの最新動向に関するニュース)</description>
-</item>
-<item>
-<title>[70] Clay helps sales teams win with Codex and ChatGPT</title>
-<link>https://openai.com/business/customer-stories/clay-plugins-openai</link>
-<guid isPermaLink="true">https://openai.com/business/customer-stories/clay-plugins-openai</guid>
-<pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-<category>OpenAI News</category>
-<description>ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning. — OpenAI News / score: 70 (企業におけるChatGPT/Codex活用の事例発表)</description>
 </item>
 </channel>
 </rss>
