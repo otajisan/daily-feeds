@@ -4,8 +4,16 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Tue, 01 Dec 2026 20:08:35 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 22:09:02 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>[95] Upcoming Next.js December Security Release</title>
+<link>https://nextjs.org/blog/upcoming-nextjs-security-release-december-2026</link>
+<guid isPermaLink="true">https://nextjs.org/blog/upcoming-nextjs-security-release-december-2026</guid>
+<pubDate>Tue, 01 Dec 2026 18:00:00 +0000</pubDate>
+<category>Next.js Blog</category>
+<description>Next.js is preparing a scheduled December security release for December 15, 2026. — Next.js Blog / score: 95 (Next.jsの予定されたセキュリティリリース警告)</description>
+</item>
 <item>
 <title>[95] 「Movable Type」に“緊急”のOSコマンドインジェクション脆弱性 ～すでに攻撃を観測／「CVSS 4.0」の基本値は9.3、サポート終了版にも影響。速やかに更新か回避策を</title>
 <link>https://forest.watch.impress.co.jp/docs/news/2160788.html</link>
@@ -29,6 +37,14 @@
 <pubDate>Thu, 26 Nov 2026 05:40:00 +0000</pubDate>
 <category>窓の杜</category>
 <description>脆弱性対策情報ポータルサイト「JVN」は11月25日、脆弱性レポート「JVNVU#92527429」を公開した。「Apache Tomcat」に11件の脆弱性が存在するという。 — 窓の杜 / score: 95 (Apache Tomcatの致命的な脆弱性報告)</description>
+</item>
+<item>
+<title>[90] ty 1.0</title>
+<link>https://simonwillison.net/2026/Dec/1/ty/</link>
+<guid isPermaLink="true">https://simonwillison.net/2026/Dec/1/ty/</guid>
+<pubDate>Tue, 01 Dec 2026 21:53:09 +0000</pubDate>
+<category>Simon Willison</category>
+<description>ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now "recommend it for production use". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x speedup and 73% reduction in peak memory usage . It has built-in support for Django provided the django-types package is also installed. Via Hacker News Tags: django , python , openai , astral , ty — Simon Willison / score: 90 (高速Python型チェッカーtyがv1.0に到達)</description>
 </item>
 <item>
 <title>[90] 「ECDSA が破られた」は本当か：ePrint 2026/3020（決定的な準指数時間の離散対数アルゴリズム）を読む</title>
@@ -55,14 +71,6 @@
 <description>OpenAIとCiscoは2026年11月23日、Linux向けのオープンソース防御基盤「Shirudo」を発表した。 — gihyo.jp / score: 90 (OpenAIとCiscoによるLinux防御用OSSの公開)</description>
 </item>
 <item>
-<title>[90] PostgreSQL 19正式リリース。ノンブロッキングなREPACKやI/Oワーカーのオートスケールなど新機能</title>
-<link>https://www.publickey1.jp/blog/26/postgresql_19repackio.html</link>
-<guid isPermaLink="true">https://www.publickey1.jp/blog/26/postgresql_19repackio.html</guid>
-<pubDate>Mon, 23 Nov 2026 15:45:37 +0000</pubDate>
-<category>Publickey</category>
-<description>オープンソースのリレーショナルデータベース「PostgreSQL」の最新版となる「PostgreSQL 19」正式版がリリースされました（日本語のプレスリリース）。 PostgreSQLは毎年9月もしくは10月にメジャーバージョンアップが行... — Publickey / score: 90 (メジャーなOSSデータベースの大型アップデート)</description>
-</item>
-<item>
 <title>[90] [AINews] Anthropic successfully completes largest IPO in history, valued at $1.5T</title>
 <link>https://latent.space/p/ainews-anthropic-successfully-completes-largest-ipo-in-history-valued-at-1-5t/</link>
 <guid isPermaLink="true">https://latent.space/p/ainews-anthropic-successfully-completes-largest-ipo-in-history-valued-at-1-5t/</guid>
@@ -79,6 +87,14 @@
 <description>NGINXの開発チームは2026年11月18日、オープンソース版NGINXの複数の脆弱性を修正し、メインライン版1.31.9と安定版1.30.7を公開した。修正対象には、複数の研究チームが独立に発見したHTTP/2処理の脆弱性2件が含まれる。 — gihyo.jp / score: 90 (NGINXのHTTP/2に関する重要脆弱性修正)</description>
 </item>
 <item>
+<title>[88] NVIDIA GPU用のRust製Linuxカーネルドライバー「nvdriver」</title>
+<link>https://gigazine.net/news/20261202-nvdriver/</link>
+<guid isPermaLink="true">https://gigazine.net/news/20261202-nvdriver/</guid>
+<pubDate>Tue, 01 Dec 2026 21:00:00 +0000</pubDate>
+<category>GIGAZINE</category>
+<description>「nvdriver」はNVIDIA製GPU向けにクリーンルームで開発されたオープンソースのLinuxカーネルドライバーです。NVIDIAのプロプライエタリなドライバーに代わる完全互換品として機能し、ユーザーが所有するNVIDIA製GPUを完全に制御することを目的としています。 続きを読む... — GIGAZINE / score: 88 (NVIDIA GPU用のRust製OSSドライバー登場)</description>
+</item>
+<item>
 <title>[88] Introducing Gemini 4 Neon</title>
 <link>https://deepmind.google/blog/introducing-gemini-4-neon/</link>
 <guid isPermaLink="true">https://deepmind.google/blog/introducing-gemini-4-neon/</guid>
@@ -93,6 +109,22 @@
 <pubDate>Wed, 18 Nov 2026 21:00:00 +0000</pubDate>
 <category>Gemini (Google Blog)</category>
 <description>Today, we’re introducing Gemini 4 Neon — Gemini (Google Blog) / score: 88 (Googleの新型モデルGemini 4 Neonの発表)</description>
+</item>
+<item>
+<title>[85] ［速報］AWS、独自開発のオープンウェイトモデル「Amazon Ergo」公開。ソフトウェア開発やAIエージェント向けに最適化された推論モデル</title>
+<link>https://www.publickey1.jp/blog/26/awsamazon_ergoai.html</link>
+<guid isPermaLink="true">https://www.publickey1.jp/blog/26/awsamazon_ergoai.html</guid>
+<pubDate>Tue, 01 Dec 2026 20:43:56 +0000</pubDate>
+<category>Publickey</category>
+<description>Amazon Web Services（AWS）は、米ラスベガスで11月30日から開催中の年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートにおいて、ソフトウェア開発やAI... — Publickey / score: 85 (AWS独自のAIモデル公開で業界に大きな影響を与える)</description>
+</item>
+<item>
+<title>[85] Mac用メディアプレイヤー「IINA v1.5.2 (Hotfix)」がリリース。GoogleのBrotliデコーダーに存在する脆弱性「HTTP2Shell」を修正。</title>
+<link>https://applech2.com/archives/20261201-iina-for-mac-fixed-http2shell.html</link>
+<guid isPermaLink="true">https://applech2.com/archives/20261201-iina-for-mac-fixed-http2shell.html</guid>
+<pubDate>Tue, 01 Dec 2026 10:14:12 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>Mac用メディアプレイヤー「IINA v1.5.2 (Hotfix)」がリリースされ、GoogleのBrotliデコーダーに存在する脆弱性「HTTP2Shell」が修正されています。詳細は以下から。 Linux用のメディアプレイヤーmpvとffmpegをベースに、Mac独自の機能を追加したオープンソースのメディアプレイヤー「IINA」を開発するProject IINAは現地... — はてなブックマーク テクノロジー / score: 85 (メディアプレイヤーIINAのBrotli脆弱性修正)</description>
 </item>
 <item>
 <title>[85] AIコーディングツール「Cursor」が「Grok Build」に、エージェント画面を刷新／ターミナル版はサードパーティーのモデルに対応、「Claude Code」の設定も取り込める</title>
@@ -199,14 +231,6 @@
 <description>OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches. — OpenAI News / score: 85 (OpenAIとCiscoによるLinux用オープンソースランタイム発表)</description>
 </item>
 <item>
-<title>[85] Quoting Levent Alpöge</title>
-<link>https://simonwillison.net/2026/Nov/20/levent-alpoge/</link>
-<guid isPermaLink="true">https://simonwillison.net/2026/Nov/20/levent-alpoge/</guid>
-<pubDate>Fri, 20 Nov 2026 16:30:48 +0000</pubDate>
-<category>Simon Willison</category>
-<description>I believe I have, working with Claude, discovered a proof of the Riemann Hypothesis. In fact, the method easily extends much further, resolving the so-called Generalized Riemann Hypothesis, and I expect, with more time, the Extended Riemann Hypothesis too. Claude and I have also formalized the arguments without assumptions. It is natural to feel that this is an end, in my case a loss of a principal guiding light, but what I saw during the course of progress so amazed me that I believe it is one  — Simon Willison / score: 85 (Claudeを活用したリーマン予想の証明に関する大きな話題)</description>
-</item>
-<item>
 <title>[85] Google、Gemini 4 Neonを発表 ——Carbonをもとに開発、複雑な作業をより短時間で</title>
 <link>https://gihyo.jp/article/2026/11/gemini-4-neon?utm_source=feed</link>
 <guid isPermaLink="true">https://gihyo.jp/article/2026/11/gemini-4-neon?utm_source=feed</guid>
@@ -229,6 +253,22 @@
 <pubDate>Wed, 18 Nov 2026 06:56:05 +0000</pubDate>
 <category>gihyo.jp</category>
 <description>OpenAIは2026年11月17日、2つの推論モデル「GPT-6.2 Astra」と「GPT-6.2 Sol」の提供をChatGPT Work、Codex、APIで始めた。Astraは複雑なソフトウェア開発や科学研究に向けたモデルで、Solは日々の文章作成やコーディングでの速さとコスト効率を重視している。 — gihyo.jp / score: 85 (OpenAIによる新推論モデルの発表)</description>
+</item>
+<item>
+<title>[82] ［速報］AWS、「DuckDB SQL」をAWS共通のデータ分析言語に採用。Amazon Athena、Amazon EMR、Amazon Redshiftが同じクエリ言語に</title>
+<link>https://www.publickey1.jp/blog/26/awsduckdb_sqlawsamazon_athenaamazon_emramazon_redshift.html</link>
+<guid isPermaLink="true">https://www.publickey1.jp/blog/26/awsduckdb_sqlawsamazon_athenaamazon_emramazon_redshift.html</guid>
+<pubDate>Tue, 01 Dec 2026 20:39:36 +0000</pubDate>
+<category>Publickey</category>
+<description>Amazon Web Services（AWS）は、米ラスベガスで11月30日から開催中の年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートにおいて、同社CEOのMatt ... — Publickey / score: 82 (AWS主要データ分析基盤の共通クエリ言語採用)</description>
+</item>
+<item>
+<title>[80] ［速報］AWS、多数のDuckDBによる大規模分散処理を可能にする「DuckDB Scales」発表</title>
+<link>https://www.publickey1.jp/blog/26/awsduckdbduckdb_scales.html</link>
+<guid isPermaLink="true">https://www.publickey1.jp/blog/26/awsduckdbduckdb_scales.html</guid>
+<pubDate>Tue, 01 Dec 2026 20:36:35 +0000</pubDate>
+<category>Publickey</category>
+<description>Amazon Web Services（AWS）は、米ラスベガスで11月30日から開催中の年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートにおいて、AWS傘下のDuckL... — Publickey / score: 80 (大規模分散データ処理に関する重要発表)</description>
 </item>
 <item>
 <title>[80] Compose Multiplatform 1.13.0 Released</title>
@@ -327,6 +367,14 @@
 <description>Microsoftは2026年11月17日、次期Windows[1]からPowerShell 7を標準搭載すると発表した。同日、Windows PowerShell 5.1を非推奨とした。 — gihyo.jp / score: 80 (PowerShell 7の標準搭載と旧版非推奨化)</description>
 </item>
 <item>
+<title>[75] AT Protocol: The Spaces Public Beta is Now Live</title>
+<link>https://simonwillison.net/2026/Dec/1/at-protocol-spaces/</link>
+<guid isPermaLink="true">https://simonwillison.net/2026/Dec/1/at-protocol-spaces/</guid>
+<pubDate>Tue, 01 Dec 2026 20:48:54 +0000</pubDate>
+<category>Simon Willison</category>
+<description>AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introduces a model for private and selectively shared data: Spaces expands the open social internet by introducing a way to build applications that let anyone share data with any group of people, rather than the entire public i — Simon Willison / score: 75 (AT Protocolの新機能パブリックベータ公開)</description>
+</item>
+<item>
 <title>[75] Amazon Bedrock AgentCore harness now supports Amazon Ergo</title>
 <link>https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo/</link>
 <guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo/</guid>
@@ -415,6 +463,14 @@
 <description>この写真にはショッキングな表現、または18歳以上の年齢制限の対象となる内容が含まれます。 ご覧になる場合にはご了承の上、クリックしてください。 【12月1日 AFP】英国のアンディ・バーナム首相は11月30日、先週、英政府の省庁を標的としたサイバー攻撃に人工知能（AI）ツールが使われたことを明らかにし、世界はAIを... — はてなブックマーク テクノロジー / score: 75 (英首相によるAIを用いた省庁サイバー攻撃の警告)</description>
 </item>
 <item>
+<title>[75] Amazon EBS now supports multi-Availability Zone volumes - AWS</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes/</guid>
+<pubDate>Tue, 01 Dec 2026 05:54:41 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>Amazon EBS now supports multi-Availability Zone volumes - AWS 88% of agent pilots stall. Learn what the rest do differently — はてなブックマーク テクノロジー / score: 75 (AWS EBSのマルチAZ対応による可用性向上)</description>
+</item>
+<item>
 <title>[75] OpenAIが超知能の能力に見直し可能な上限を提案、Anthropic CEOは再帰的自己改善の待機期間を法律で定める案を示す</title>
 <link>https://gihyo.jp/article/2026/11/openai-anthropic-ai-development-limits?utm_source=feed</link>
 <guid isPermaLink="true">https://gihyo.jp/article/2026/11/openai-anthropic-ai-development-limits?utm_source=feed</guid>
@@ -463,28 +519,12 @@
 <description>Amazon EBS announces Adaptive Volumes, the only cloud block storage that charges for the data stored on each volume, not the size you provision. Now you can size an Adaptive Volume for future growth without paying for unused storage and spend less time resizing volumes and moving data to lower-cost storage. When you migrate from on-premises you can keep your existing volume sizes without paying for unused storage. Adaptive Volumes are available for both the General Purpose and Provisioned IOPS v — AWS What's New / score: 75 (AWS EBSの従量課金制ストレージの新機能提供)</description>
 </item>
 <item>
-<title>[75] Amazon EBS now supports multi-Availability Zone volumes</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes</guid>
-<pubDate>Mon, 30 Nov 2026 16:45:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Amazon EBS now supports multi-Availability Zone volumes for increased resilience within a Region. EBS has always replicated your data within a single-Availability Zone (AZ) and now with multi-AZ volumes your data is synchronously written across two independent Availability Zones, increasing availability and durability. For gp3 and io2, your data stays available through planned application downtime and unexpected events without you having to build and manage your own cross-AZ replication. You can — AWS What's New / score: 75 (AWS EBSのマルチAZ対応による可用性向上)</description>
-</item>
-<item>
 <title>[75] 本番環境に入れるAWSセキュリティ対策6選と、導入前にチームで決めておくこと</title>
 <link>https://qiita.com/Nao52/items/a9903fbbd26af6fba1b4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
 <guid isPermaLink="true">https://qiita.com/Nao52/items/a9903fbbd26af6fba1b4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
 <pubDate>Mon, 30 Nov 2026 11:18:06 +0000</pubDate>
 <category>Qiita 人気記事</category>
 <description>■ この記事はこんな人におすすめ 本番環境のAWSセキュリティ対策を、これから導入・見直ししたい人 RDS暗号化、WAF、GuardDutyなどの名前は知っているが、何を防いで何を防がないのかを整理できていない人 対策ごとの月額コストの目安を把握して、チームで合意を取り... — Qiita 人気記事 / score: 75 (実用的なAWS本番環境セキュリティ対策のまとめ)</description>
-</item>
-<item>
-<title>[75] AI は敵か、味方か？【特集】AI 時代の情報セキュリティ — 悪用された AI の攻撃を、味方の AI で守る</title>
-<link>https://qiita.com/songchong/items/60ed7d9056db1c433556?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-<guid isPermaLink="true">https://qiita.com/songchong/items/60ed7d9056db1c433556?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-<pubDate>Mon, 30 Nov 2026 08:05:08 +0000</pubDate>
-<category>Qiita 人気記事</category>
-<description>2025 年から 2026 年にかけて、AI とサイバー攻撃の見出しが相次ぎました（AI は善意？悪意？過失？）。2026 年 7 月以降は、日本の Web システムからの情報漏えいが「火の海」と言われるほど相次ぎ、攻撃者が AI を使って攻撃を速めていたことも確認されまし... — Qiita 人気記事 / score: 75 (AI時代のセキュリティ課題と対策)</description>
 </item>
 <item>
 <title>[75] AIガバナンスの運用モデルを見直す［前編］  ―IT部門が把握できないAI活用が生むリスク</title>
@@ -679,6 +719,14 @@
 <description>OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra. — OpenAI News / score: 75 (AIを活用したチップ設計の進展に関するニュース。)</description>
 </item>
 <item>
+<title>[70] How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson &amp; Omar Sanseviero</title>
+<link>https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/</link>
+<guid isPermaLink="true">https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/</guid>
+<pubDate>Tue, 01 Dec 2026 20:18:12 +0000</pubDate>
+<category>Latent Space</category>
+<description>Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube ( https://youtu.be/RxhG9QCs7bI ) for the demos, slides, an... — Latent Space / score: 70 (Google DeepMindのGemini 4に関する詳細)</description>
+</item>
+<item>
 <title>[70] AWS builds for more ambitious agents</title>
 <link>https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/</link>
 <guid isPermaLink="true">https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/</guid>
@@ -757,54 +805,6 @@
 <pubDate>Tue, 01 Dec 2026 03:30:48 +0000</pubDate>
 <category>AWS News Blog</category>
 <description>AWS makes it easier for developers and their coding agents to go from idea to app, with the new AWS Amplify for modern web app deployment, shared Kiro Crew for teams, AWS Emulator, Lambda Web Functions, and more. — AWS News Blog / score: 70 (AWSのモダンな開発・デプロイ支援ツールの強化)</description>
-</item>
-<item>
-<title>[70] NVIDIAがイスラエルのAIインフラを大幅に拡充へ、2030年までに20万基以上の最先端GPUを導入</title>
-<link>https://gigazine.net/news/20261201-nvidia-israel-ai-infrastructure/</link>
-<guid isPermaLink="true">https://gigazine.net/news/20261201-nvidia-israel-ai-infrastructure/</guid>
-<pubDate>Tue, 01 Dec 2026 03:10:00 +0000</pubDate>
-<category>GIGAZINE</category>
-<description>NVIDIAが2026年11月30日にイスラエルでの大規模なAIインフラ拡充計画を発表しました。NVIDIAはイスラエル国内外のパートナー企業4社と協力してAIインフラを拡充する計画で、4社は2030年までに合計20万基以上のNVIDIA製GPUを導入する予定です。 続きを読む... — GIGAZINE / score: 70 (NVIDIAのイスラエルAIインフラ拡充計画)</description>
-</item>
-<item>
-<title>[70] Cursorが「Grok Build」にリブランドされる</title>
-<link>https://gigazine.net/news/20261201-grok-build/</link>
-<guid isPermaLink="true">https://gigazine.net/news/20261201-grok-build/</guid>
-<pubDate>Tue, 01 Dec 2026 02:22:00 +0000</pubDate>
-<category>GIGAZINE</category>
-<description>SpaceXが手がけるコーディングAI「Cursor」が、「Grok Build」という名前にリブランドされました。同時に主要な機能が再実装されてメモリ使用量削減や処理速度向上を達成しています。 続きを読む... — GIGAZINE / score: 70 (コーディングAIのリブランドとパフォーマンス改善)</description>
-</item>
-<item>
-<title>[70] AmazonがMicrosoftやGoogleに対抗すべくAIエージェントと共同編集できるオフィスアプリを「AWS Quick」に追加</title>
-<link>https://gigazine.net/news/20261201-amazon-aws-quick-office-suite/</link>
-<guid isPermaLink="true">https://gigazine.net/news/20261201-amazon-aws-quick-office-suite/</guid>
-<pubDate>Tue, 01 Dec 2026 01:58:00 +0000</pubDate>
-<category>GIGAZINE</category>
-<description>Amazon Web Services(AWS)がビジネス向けAIワークスペース「AWS Quick」の新機能として、文書作成アプリ「Quick Docs」、表計算アプリ「Quick Sheets」、プレゼンテーション作成アプリ「Quick Slides」を2026年11月30日に発表しました。いずれも人間とAIエージェントが共同で作業することを前提に設計されており、Microsoft 365やGoogle Workspaceの対抗馬となることが期待されています。 続きを読む... — GIGAZINE / score: 70 (AWSのAIエージェント向けオフィス機能追加)</description>
-</item>
-<item>
-<title>[70] jQuery 4.1.0と3.8.0がリリース、3.x系は最後の機能リリースに</title>
-<link>https://codezine.jp/article/detail/30521</link>
-<guid isPermaLink="true">https://codezine.jp/article/detail/30521</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<category>CodeZine</category>
-<description> — CodeZine / score: 70 (jQuery 4.1.0リリースと3.x系機能追加終了)</description>
-</item>
-<item>
-<title>[70] Introducing Stream-Source: Virtual-Thread Friendly Data Streaming</title>
-<link>https://spring.io/blog/2026/12/01/stream-source-announcement</link>
-<guid isPermaLink="true">https://spring.io/blog/2026/12/01/stream-source-announcement</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<category>Spring Blog</category>
-<description>Project Loom and virtual threads ( JEP 444 ) changed the calculus on blocking. Java applications no longer need to be async and non-blocking to scale. Simply block, and the JDK handles platform thread sharing transparently. Application code doesn't have to change. It's a win-win. Renewed Focus on a Blocking Stack In the Spring ecosystem, Spring MVC and WebFlux are separate stacks, blocking and non-blocking. Spring MVC remained mainstream, and those applications can benefit from virtual threads w — Spring Blog / score: 70 (仮想スレッド対応のJavaデータストリーミング)</description>
-</item>
-<item>
-<title>[70] [AINews] Situational Awareness: 2 years in to "The Decade Ahead"</title>
-<link>https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/</link>
-<guid isPermaLink="true">https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/</guid>
-<pubDate>Mon, 30 Nov 2026 22:02:40 +0000</pubDate>
-<category>Latent Space</category>
-<description>November 30, 2026 — What Situational Awareness called early, why it expects a faster 2027, and where investors disagree. — Latent Space / score: 70 (AI開発の現状と今後の見通しについて)</description>
 </item>
 </channel>
 </rss>
