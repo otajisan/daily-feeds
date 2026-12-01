@@ -4,7 +4,7 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Tue, 01 Dec 2026 16:08:54 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 18:10:43 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>[95] 「Movable Type」に“緊急”のOSコマンドインジェクション脆弱性 ～すでに攻撃を観測／「CVSS 4.0」の基本値は9.3、サポート終了版にも影響。速やかに更新か回避策を</title>
@@ -29,14 +29,6 @@
 <pubDate>Thu, 26 Nov 2026 05:40:00 +0000</pubDate>
 <category>窓の杜</category>
 <description>脆弱性対策情報ポータルサイト「JVN」は11月25日、脆弱性レポート「JVNVU#92527429」を公開した。「Apache Tomcat」に11件の脆弱性が存在するという。 — 窓の杜 / score: 95 (Apache Tomcatの致命的な脆弱性報告)</description>
-</item>
-<item>
-<title>[95] Introducing GPT-6.2 Astra and Sol</title>
-<link>https://openai.com/index/introducing-gpt-6-2-astra-sol</link>
-<guid isPermaLink="true">https://openai.com/index/introducing-gpt-6-2-astra-sol</guid>
-<pubDate>Tue, 17 Nov 2026 17:45:00 +0000</pubDate>
-<category>OpenAI News</category>
-<description>Introducing GPT‑6.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex, and the API. — OpenAI News / score: 95 (主要なAIモデルのメジャーリリースと機能強化)</description>
 </item>
 <item>
 <title>[90] 「ECDSA が破られた」は本当か：ePrint 2026/3020（決定的な準指数時間の離散対数アルゴリズム）を読む</title>
@@ -77,14 +69,6 @@
 <pubDate>Fri, 20 Nov 2026 07:12:24 +0000</pubDate>
 <category>Latent Space</category>
 <description>November 19, 2026 — ANT went from $83 at pricing to $111.50 at the open and $97.17 at the close. Plus, Google opens Genie 4 to developers. — Latent Space / score: 90 (AI企業の歴史的な超大型IPOとGenie 4公開)</description>
-</item>
-<item>
-<title>[90] PostgreSQL 19 Released</title>
-<link>https://simonwillison.net/2026/Nov/19/postgresql-19/</link>
-<guid isPermaLink="true">https://simonwillison.net/2026/Nov/19/postgresql-19/</guid>
-<pubDate>Thu, 19 Nov 2026 20:43:57 +0000</pubDate>
-<category>Simon Willison</category>
-<description>PostgreSQL 19 Released Most years PostgreSQL ships a new release in September, but this year's release came two months later thanks mainly to the flurry of issues that the PostgreSQL team needed to address as part of the ongoing AI-reported vulnerability apocalypse. This release was definitely worth the wait. My favorite new feature is this one: For applications that send reads to standbys, PostgreSQL 19 adds "read-your-writes" consistency with the new WAIT FOR LSN command. A session on a standb — Simon Willison / score: 90 (主要なRDBMSであるPostgreSQL 19のメジャーリリース)</description>
 </item>
 <item>
 <title>[90] NGINX、HTTP/2処理の脆弱性を修正 ——静的ファイルだけを配信する構成でもリモートコード実行を確認</title>
@@ -183,14 +167,6 @@
 <description>Amazon Relational Database Service (RDS) for PostgreSQL now supports the latest minor versions 18.7, 17.12, 16.16, 15.20, and 14.25. We recommend that you upgrade to the latest minor versions to address Common Vulnerabilities and Exposures (CVEs) in prior versions of PostgreSQL, and to benefit from the bug fixes and improvements added by the PostgreSQL community. You can upgrade your databases during scheduled maintenance windows using automatic minor version upgrades. To simplify operations at  — AWS What's New / score: 85 (Amazon RDS for PostgreSQLの最新マイナーバージョン対応)</description>
 </item>
 <item>
-<title>[85] Elastic Load Balancing for Envoy is now generally available</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/11/elastic-load-balancing-for-envoy-generally-available</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/elastic-load-balancing-for-envoy-generally-available</guid>
-<pubDate>Wed, 25 Nov 2026 16:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Today, AWS announces the general availability of ELB for Envoy, a new load balancer type in Elastic Load Balancing (ELB) that runs open-source Envoy proxies. Platform teams that run Envoy themselves own upgrades, security patching, and capacity across Availability Zones (AZs). ELB for Envoy takes on that work. Each load balancer runs its proxies on dedicated Amazon Elastic Compute Cloud (Amazon EC2) instances with hardware isolation from the AWS Nitro System, so a zero-day in Envoy stays contain — AWS What's New / score: 85 (AWSのEnvoy用ELBの一般提供開始)</description>
-</item>
-<item>
 <title>[85] Google、Gmailやドライブなど8サービス向けのWorkspace MCPサーバーと公式CLI「gwscli」を一般提供</title>
 <link>https://gihyo.jp/article/2026/11/google-workspace-mcp-and-cli?utm_source=feed</link>
 <guid isPermaLink="true">https://gihyo.jp/article/2026/11/google-workspace-mcp-and-cli?utm_source=feed</guid>
@@ -271,6 +247,38 @@
 <description>Why you're seeing more Next.js security advisories, and what we're doing about it. — Next.js Blog / score: 85 (セキュリティ強化に関する重要ブログと対応策)</description>
 </item>
 <item>
+<title>[80] Compose Multiplatform 1.13.0 Released</title>
+<link>https://blog.jetbrains.com/kotlin/2026/12/compose-multiplatform-1-13-0/</link>
+<guid isPermaLink="true">https://blog.jetbrains.com/kotlin/2026/12/compose-multiplatform-1-13-0/</guid>
+<pubDate>Tue, 01 Dec 2026 16:35:53 +0000</pubDate>
+<category>Kotlin Blog</category>
+<description>Compose Multiplatform 1.13.0 is now available, bringing improvements to the iOS, web, and desktop development experience. Read on for the highlights: Want the complete picture? Check out What’s new in Compose Multiplatform 1.13.0 or dive into the release notes on GitHub. Get Started with Compose Multiplatform Content-based sizing in SwiftUI and UIKit Compose views embedded […] — Kotlin Blog / score: 80 (Compose Multiplatform 1.13.0のリリース)</description>
+</item>
+<item>
+<title>[80] Introducing AWS Continuum for software supply chain (Preview)</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/</guid>
+<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Today, AWS announces the preview of AWS Continuum for software supply chain, a capability of AWS Continuum that helps protect developers and AI agents from supply chain attacks, so teams can build on open source with confidence. Its blocking capability is now available in public preview and checks open-source packages and MCP servers before they are installed, blocking those identified as malicious. As developers and AI coding agents adopt open source quickly, vetting each package by hand is har — AWS What's New / score: 80 (ソフトウェアサプライチェーン保護のためのAWSの新機能)</description>
+</item>
+<item>
+<title>[80] Claude Managed Agents for Amazon Bedrock is now available in preview</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</guid>
+<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Claude Managed Agents for Amazon Bedrock as a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the model behaves. You can build long-running autonomous Claude agents that plan, write and run code, call tools, and work through long, multi-step tasks, with your agentic input and output data kept within AWS and access go — AWS What's New / score: 80 (BedrockでのClaude Managed Agentsプレビュー提供)</description>
+</item>
+<item>
+<title>[80] Amazon Ergo open weight foundation model is now available on Amazon Bedrock</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</guid>
+<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon Bedrock’s enterprise-grade security and data privacy protections. Developers can use Amazon Ergo to build new features, debug and modernize code, and automate multistep workflows. Fast responses help agents spend less time waiting, while low cost per task helps customers complete more work within the — AWS What's New / score: 80 (Amazon ErgoモデルのBedrockでの利用開始)</description>
+</item>
+<item>
 <title>[80] なんと日本は1人当たりのサイバー攻撃被害数がアメリカ以上、2026年だけで漏洩した個人情報は6億件以上</title>
 <link>https://gigazine.net/news/20261201-japan-cyber-attack/</link>
 <guid isPermaLink="true">https://gigazine.net/news/20261201-japan-cyber-attack/</guid>
@@ -335,12 +343,68 @@
 <description>Microsoftは2026年11月17日、次期Windows[1]からPowerShell 7を標準搭載すると発表した。同日、Windows PowerShell 5.1を非推奨とした。 — gihyo.jp / score: 80 (PowerShell 7の標準搭載と旧版非推奨化)</description>
 </item>
 <item>
+<title>[75] Amazon Bedrock AgentCore harness now supports Amazon Ergo</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo/</guid>
+<pubDate>Tue, 01 Dec 2026 17:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Today, the managed agent harness in AgentCore supports Ergo from Amazon, on Bedrock. Ergo is a fast, cost effective open weight reasoning model built for software engineering and agentic work. Developers can set amazon.ergo-1.0 as a harness default or switch to it for a single invocation, even mid-session, and the conversation keeps its context with no change to agent logic. The harness calls Ergo through the Amazon Bedrock Converse API, using a cross-Region inference profile. Set the model ID t — AWS What's New / score: 75 (Bedrock AgentCoreの新モデル・ハーネス対応)</description>
+</item>
+<item>
+<title>[75] OpenAI and AWS expand partnership at re:Invent</title>
+<link>https://openai.com/index/openai-aws-reinvent-2026</link>
+<guid isPermaLink="true">https://openai.com/index/openai-aws-reinvent-2026</guid>
+<pubDate>Tue, 01 Dec 2026 16:30:00 +0000</pubDate>
+<category>OpenAI News</category>
+<description>OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production. — OpenAI News / score: 75 (OpenAIとAWSのパートナーシップ拡大発表)</description>
+</item>
+<item>
+<title>[75] Announcing AWS Assurance, an AI-powered compliance service for continuous monitoring and audit readiness</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/</guid>
+<pubDate>Tue, 01 Dec 2026 16:11:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Today, AWS announces the general availability of AWS Assurance, an AI-powered compliance service that removes the manual toil of evidence collection and helps governance, risk, and compliance (GRC) teams stay audit-ready. AWS Assurance continuously discovers resources across your AWS environment, collects evidence, and maps it to 15+ regulatory frameworks, including SOC 2, PCI DSS, NIST 800-53, and FedRAMP, across 4,000+ controls. You can also bring your own custom frameworks. It natively scans  — AWS What's New / score: 75 (AWSのAI駆動型コンプライアンス監視サービス発表)</description>
+</item>
+<item>
+<title>[75] AWS Agent Registry now includes fleet view for centralized agent governance</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance/</guid>
+<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>AWS Agent Registry now includes new capabilities for fleet view, which gives platform administrators one view of every agent running across their AWS organization, with risk signals, one-click quarantine and discovery policies. Registry already finds agents automatically on AgentCore runtime, as well as AgentCore gateway. Fleet view adds agents on Amazon Quick, Amazon EKS and AWS DevOps Agent. To declare an EKS agent, teams add a reserved label to its deployment. Through an integration with AWS  — AWS What's New / score: 75 (AWS Agent Registryの集中ガバナンス機能追加)</description>
+</item>
+<item>
+<title>[75] Amazon Bedrock AgentCore runtime now supports Strands Box</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/</guid>
+<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Today, Amazon Bedrock AgentCore runtime announces support for Strands Box, the open source sandbox that confines AI agents and governs their actions with policies written in Dogwood, an open source policy language for agents. Until now, running Strands Box in the cloud meant packaging it yourself and setting up the AWS resources by hand. With the AgentCore CLI, you can create an agent project that runs in a Box from the start, test it locally under the same policy it will use in production, and  — AWS What's New / score: 75 (Bedrock AgentCoreでのサンドボックスサポート)</description>
+</item>
+<item>
+<title>[75] Amazon Bedrock AgentCore now brings third-party guardrails to AgentCore policy</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-policy-3-p-guardrails/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-policy-3-p-guardrails/</guid>
+<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Today, AWS announces third-party guardrails for Amazon Bedrock AgentCore, a new capability in AgentCore policy, in general availability. It lets organizations building AI agents apply security checks from providers they already use. AgentCore then makes consistent allow or deny decisions before selected agent actions proceed. Customers can use guardrails from Check Point Lakera Guard, Netskope AI Guardrails, Rubrik Agent Cloud, SentinelOne Prompt Security, and Zscaler AI Guard, with CrowdStrike  — AWS What's New / score: 75 (AIエージェント向けのサードパーティ製ガードレール対応)</description>
+</item>
+<item>
 <title>[75] さよなら「Cursor」 SpaceXがAIコードエディタ「Grok Build」とブランド統合</title>
 <link>https://www.itmedia.co.jp/news/article/2612/01/2000003606/</link>
 <guid isPermaLink="true">https://www.itmedia.co.jp/news/article/2612/01/2000003606/</guid>
 <pubDate>Tue, 01 Dec 2026 10:46:37 +0000</pubDate>
 <category>はてなブックマーク テクノロジー</category>
 <description>AIコードエディタ「Cursor」の名称が「Grok Build」に変わる。米SpaceX傘下でAI事業を手掛けるSpaceX Super Intelligence（旧xAI、以下SpaceXSI）は11月30日（現地時間）、Cursorと、同社が提供してきたAIコードエディタ「Grok Build」の名前とブランドを、Grok Buildに一本化すると発表した。名称は変わるものの、Curso... — はてなブックマーク テクノロジー / score: 75 (主要AIコードエディタのブランド統合)</description>
+</item>
+<item>
+<title>[75] Amazon EC2 P7-VeraRubin UltraServers and P7-Rubin instances are now generally available</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Today, AWS announces the general availability of Amazon Elastic Compute Cloud (Amazon EC2) P7-VeraRubin UltraServers, accelerated by NVIDIA Vera Rubin NVL72, and Amazon EC2 P7-Rubin instances, accelerated by NVIDIA Rubin GPUs. Together, they offer the highest GPU performance in Amazon EC2 for AI training and inference. Each P7-VeraRubin UltraServer connects 72 NVIDIA Rubin GPUs in a single NVLink domain, delivering 2.3x the GPU compute and 2.4x the GPU memory bandwidth of P6e-GB300 UltraServers. — AWS What's New / score: 75 (NVIDIA Vera Rubin搭載のEC2インスタンスがGA)</description>
 </item>
 <item>
 <title>[75] AWS Identity and Access Management (IAM) announces support for agent and workload identity (preview)</title>
@@ -357,14 +421,6 @@
 <pubDate>Tue, 01 Dec 2026 06:50:00 +0000</pubDate>
 <category>CodeZine</category>
 <description> — CodeZine / score: 75 (シスコとOpenAIによるeBPF基盤OSSの開始)</description>
-</item>
-<item>
-<title>[75] 世界はAIの「転換点」に、英首相が警告 省庁へのサイバー攻撃受け</title>
-<link>https://www.afpbb.com/articles/-/3665097</link>
-<guid isPermaLink="true">https://www.afpbb.com/articles/-/3665097</guid>
-<pubDate>Tue, 01 Dec 2026 06:17:45 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>この写真にはショッキングな表現、または18歳以上の年齢制限の対象となる内容が含まれます。 ご覧になる場合にはご了承の上、クリックしてください。 【12月1日 AFP】英国のアンディ・バーナム首相は11月30日、先週、英政府の省庁を標的としたサイバー攻撃に人工知能（AI）ツールが使われたことを明らかにし、世界はAIを... — はてなブックマーク テクノロジー / score: 75 (英首相によるAIを用いた省庁サイバー攻撃の警告)</description>
 </item>
 <item>
 <title>[75] OpenAIが超知能の能力に見直し可能な上限を提案、Anthropic CEOは再帰的自己改善の待機期間を法律で定める案を示す</title>
@@ -527,14 +583,6 @@
 <description>⭐ New Features Refine forwarded header support #52800 Deprecate Apache Pulsar support #52752 🐞 Bug Fixes Properties migrator does not migrate some properties renamed in 4.0 #52809 Reactive web servers no longer use forwarded headers on a cloud platform after #52800 #52806 Class loading fails with 'Zip file closed' can still be thrown under concurrent access #52803 Auto-configured PulsarTransactionManager is not customized by TransactionManagerCustomizers #52783 InspectedContent records the wrong — Spring Boot リリース / score: 75 (人気フレームワークSpring Boot v4.2.0のリリース)</description>
 </item>
 <item>
-<title>[75] Amazon Bedrock adds bedrock-runtime endpoint support for OpenAI Daybreak Red in AWS GovCloud (US)</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/11/gpt-daybreak-red-runtime-govcloud/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/gpt-daybreak-red-runtime-govcloud/</guid>
-<pubDate>Tue, 24 Nov 2026 21:27:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Eligible customers can now access OpenAI’s specialized cybersecurity models Daybreak Red: GPT-5.6 Cyber through the bedrock-runtime endpoint on Amazon Bedrock in AWS GovCloud (US). Daybreak Red is designed for advanced, authorized tasks such as vulnerability research, exploit reproduction, and mitigation development. For these tasks, a lower refusal threshold, matched by stronger identity verification, monitoring, and access controls, improves the speed and depth of an investigation. Your infere — AWS What's New / score: 75 (Amazon Bedrockでの特殊サイバーセキュリティモデル追加)</description>
-</item>
-<item>
 <title>[75] AWS Weekly Roundup: Local Zone in Bogotá, 30-minute Lambda timeout, and more (November 24, 2026)</title>
 <link>https://aws.amazon.com/blogs/aws/aws-weekly-roundup-local-zone-in-bogota-30-minute-lambda-timeout-and-more-november-24-2026/</link>
 <guid isPermaLink="true">https://aws.amazon.com/blogs/aws/aws-weekly-roundup-local-zone-in-bogota-30-minute-lambda-timeout-and-more-november-24-2026/</guid>
@@ -639,6 +687,70 @@
 <description>OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra. — OpenAI News / score: 75 (AIを活用したチップ設計の進展に関するニュース。)</description>
 </item>
 <item>
+<title>[70] AWS builds for more ambitious agents</title>
+<link>https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/</link>
+<guid isPermaLink="true">https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/</guid>
+<pubDate>Tue, 01 Dec 2026 17:52:24 +0000</pubDate>
+<category>AWS News Blog</category>
+<description>At re:Invent, AWS announced Amazon Ergo, AWS Greenlight, and new Bedrock, Graviton5, and Trainium capabilities to help customers run AI agents at scale with the right quality, cost, and control. — AWS News Blog / score: 70 (大規模AIエージェント向けのAWS新機能発表まとめ)</description>
+</item>
+<item>
+<title>[70] CellGemma: Predicting cell responses to help accelerate cancer research</title>
+<link>https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/</link>
+<guid isPermaLink="true">https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/</guid>
+<pubDate>Tue, 01 Dec 2026 17:01:46 +0000</pubDate>
+<category>Google DeepMind</category>
+<description> — Google DeepMind / score: 70 (がん研究を加速する細胞応答予測AIモデルの発表)</description>
+</item>
+<item>
+<title>[70] Turn unstructured data into structured SQL insights with BigQuery AI.AGG (now GA)</title>
+<link>https://cloud.google.com/blog/products/data-analytics/extract-structured-insights-from-across-entire-tables-of-unstructured-data-with-bigquery-ai/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/extract-structured-insights-from-across-entire-tables-of-unstructured-data-with-bigquery-ai/</guid>
+<pubDate>Tue, 01 Dec 2026 17:00:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>Since we first introduced AI.AGG() in Preview , data teams have used it to synthesize millions of rows of unstructured text and multimodal data directly in SQL, from distilling product feedback to investigating application logs. The AI.AGG() function in BigQuery recently reached general availability (GA). Alongside the GA release, we also rolled out one of the most requested capabilities from our preview users: custom structured output support . Combined with BigQuery's new token-based cost mana — Google Cloud Blog / score: 70 (非構造化データをSQLで扱うBigQuery AI.AGGがGA)</description>
+</item>
+<item>
+<title>[70] Accurate scientific data curation and citation verification with Google Antigravity</title>
+<link>https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/</link>
+<guid isPermaLink="true">https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/</guid>
+<pubDate>Tue, 01 Dec 2026 16:58:29 +0000</pubDate>
+<category>Google DeepMind</category>
+<description>New Scientific Literature customizations to turn papers into datasets and verified manuscripts. — Google DeepMind / score: 70 (科学データのキュレーション自動化に関するツール発表)</description>
+</item>
+<item>
+<title>[70] AWS is making a higher standard of security possible</title>
+<link>https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/</link>
+<guid isPermaLink="true">https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/</guid>
+<pubDate>Tue, 01 Dec 2026 16:32:44 +0000</pubDate>
+<category>AWS News Blog</category>
+<description>At AWS re:Invent, AWS expanded AWS Continuum with new capabilities for software supply chain, threats, and agents, launched AWS Assurance, and added AWS WAF and Certificate Manager features, helping security teams use AI to set a higher standard of security. — AWS News Blog / score: 70 (AWSのセキュリティ機能拡充に関する発表まとめ)</description>
+</item>
+<item>
+<title>[70] Amazon Bedrock AgentCore adds cost visibility for every agent and fleet, plus lower-cost evaluations</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/</guid>
+<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Today at AWS re:Invent, AWS announced new cost visibility capabilities for Amazon Bedrock AgentCore, helping organizations monitor, allocate, and optimize AI agent spending at scale. Unlike traditional applications, AI agents dynamically select models, invoke tools, and execute multi-step workflows, making costs difficult to predict. AgentCore now provides near-real-time cost estimates across agents, sessions, and AWS accounts, helping teams manage spending as they scale from pilot to production — AWS What's New / score: 70 (Bedrock AgentCoreのコスト可視化機能の追加)</description>
+</item>
+<item>
+<title>[70] Amazon Athena powered by DuckDB, now available in preview</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb</guid>
+<pubDate>Tue, 01 Dec 2026 14:59:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Amazon Athena powered by DuckDB, now in preview, brings the speed and simplicity of DuckDB, the open-source analytical database, to Athena’s serverless, fully managed query service. Queries now run up to 2x faster and cost up to 50% less on large datasets compared to Athena version 3. Athena can spread a single query across many nodes, returning results in seconds on tens of terabytes of data. AI agents often run many exploratory queries before they answer a single question. With Athena powered  — AWS What's New / score: 70 (AthenaでDuckDBが利用可能になり高速化)</description>
+</item>
+<item>
+<title>[70] Amazon EKS announces support for agent and workload identity (Preview)</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/eks-supports-iam-for-agents-preview/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/eks-supports-iam-for-agents-preview/</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Today, Amazon Elastic Kubernetes Service (Amazon EKS) announces support for agent and workload identity from AWS Identity and Access Management (IAM) , in preview. An IAM role controls what a pod can access in AWS. Now Amazon EKS Pod Identity also gives each agent or workload its own verifiable identity. That identity stays with the workload regardless of which role it uses. So you can grant access to a specific workload and audit its activity against a single identity, both inside and outside A — AWS What's New / score: 70 (EKSがIAMエージェントおよびワークロードアイデンティティをサポート)</description>
+</item>
+<item>
 <title>[70] Cursorが「Grok Build」に ―パフォーマンスが向上、複数エージェントの並列管理が容易に</title>
 <link>https://gihyo.jp/article/2026/12/cursor-becomes-grok-build?utm_source=feed</link>
 <guid isPermaLink="true">https://gihyo.jp/article/2026/12/cursor-becomes-grok-build?utm_source=feed</guid>
@@ -693,118 +805,6 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <category>Spring Blog</category>
 <description>Project Loom and virtual threads ( JEP 444 ) changed the calculus on blocking. Java applications no longer need to be async and non-blocking to scale. Simply block, and the JDK handles platform thread sharing transparently. Application code doesn't have to change. It's a win-win. Renewed Focus on a Blocking Stack In the Spring ecosystem, Spring MVC and WebFlux are separate stacks, blocking and non-blocking. Spring MVC remained mainstream, and those applications can benefit from virtual threads w — Spring Blog / score: 70 (仮想スレッド対応のJavaデータストリーミング)</description>
-</item>
-<item>
-<title>[70] [AINews] Situational Awareness: 2 years in to "The Decade Ahead"</title>
-<link>https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/</link>
-<guid isPermaLink="true">https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/</guid>
-<pubDate>Mon, 30 Nov 2026 22:02:40 +0000</pubDate>
-<category>Latent Space</category>
-<description>November 30, 2026 — What Situational Awareness called early, why it expects a faster 2027, and where investors disagree. — Latent Space / score: 70 (AI開発の現状と今後の見通しについて)</description>
-</item>
-<item>
-<title>[70] How agents are reshaping software engineering</title>
-<link>https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/</link>
-<guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/</guid>
-<pubDate>Mon, 30 Nov 2026 17:00:00 +0000</pubDate>
-<category>Google AI Blog</category>
-<description>Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt. — Google AI Blog / score: 70 (AIエージェントが変えるソフトウェア開発)</description>
-</item>
-<item>
-<title>[70] What’s new in AI infrastructure and orchestration in November</title>
-<link>https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/</link>
-<guid isPermaLink="true">https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/</guid>
-<pubDate>Mon, 30 Nov 2026 17:00:00 +0000</pubDate>
-<category>Google Cloud Blog</category>
-<description>What’s the difference between AI infrastructure and traditional compute infrastructure? Accelerators, for one. In a month dominated by news of GPUs and their makers, we worked to dramatically expand the TPU ecosystem with new hardware, features, and tools that make them increasingly powerful and relevant to a broad array of AI workloads. We also unveiled new network, storage, and open-source integrations across the stack, and participated at the KubeCon and Supercomputing shows. Here’s a recap o — Google Cloud Blog / score: 70 (Google CloudのAIインフラ最新情報)</description>
-</item>
-<item>
-<title>[70] We're rolling out a new model training control for Search Services History.</title>
-<link>https://blog.google/products-and-platforms/products/search/search-services-history-controls/</link>
-<guid isPermaLink="true">https://blog.google/products-and-platforms/products/search/search-services-history-controls/</guid>
-<pubDate>Mon, 30 Nov 2026 15:00:00 +0000</pubDate>
-<category>Google AI Blog</category>
-<description>Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours. — Google AI Blog / score: 70 (Google検索等の履歴におけるAI学習オプトアウト機能)</description>
-</item>
-<item>
-<title>[70] AWS Elastic Disaster Recovery now supports Amazon EBS multi-AZ volumes</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/11/aws-drs-supports-ebs-multi-az/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/aws-drs-supports-ebs-multi-az/</guid>
-<pubDate>Mon, 30 Nov 2026 14:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>AWS Elastic Disaster Recovery (AWS DRS) now supports Amazon EBS multi-AZ volumes, which synchronously replicate every write across two Availability Zones in the same Region. EBS multi-AZ protects your workload across Availability Zones, and AWS DRS protects it across AWS Regions. After an EBS multi-AZ volume failover, AWS DRS automatically continues replicating the same source server from the standby instance. You don’t need to reinstall anything or onboard the server again, and your recovery po — AWS What's New / score: 70 (AWS災害対策サービスのEBSマルチAZ対応)</description>
-</item>
-<item>
-<title>[70] AutoFA: Towards Targeted AI Improvement</title>
-<link>https://huggingface.co/blog/nvidia/autofa</link>
-<guid isPermaLink="true">https://huggingface.co/blog/nvidia/autofa</guid>
-<pubDate>Mon, 30 Nov 2026 13:56:10 +0000</pubDate>
-<category>Hugging Face Blog</category>
-<description> — Hugging Face Blog / score: 70 (Hugging FaceによるAI改善手法の発表)</description>
-</item>
-<item>
-<title>[70] Reintroducing AWS Amplify for web apps that go live in under a minute</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/11/reintroducing-aws-amplify-for-web-apps/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/reintroducing-aws-amplify-for-web-apps/</guid>
-<pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>AWS Amplify now gives you hosting, a PostgreSQL database, authentication, and an autogenerated Data API in one service. You go from code to a live URL in under a minute with your framework of choice, including full server-side rendering for Next.js, SvelteKit, Astro, and more. One monthly plan covers your hosting, database, and sign-in, with no per-seat fees. With this launch, existing Amplify apps and backends continue to run and deploy as they do today, with no code changes required. Builders  — AWS What's New / score: 70 (AWS Amplifyの大幅な機能刷新と迅速なデプロイ)</description>
-</item>
-<item>
-<title>[70] Introducing the Kotlin Security Newsletter</title>
-<link>https://blog.jetbrains.com/kotlin/2026/11/introducing-the-kotlin-security-newsletter/</link>
-<guid isPermaLink="true">https://blog.jetbrains.com/kotlin/2026/11/introducing-the-kotlin-security-newsletter/</guid>
-<pubDate>Fri, 27 Nov 2026 13:56:11 +0000</pubDate>
-<category>Kotlin Blog</category>
-<description>Today, we’re launching the Kotlin Security Newsletter, a single place where you can track security fixes across Kotlin and its ecosystem. We’ll collect recent security fixes across the projects we cover in one digest, publish it on our blog, and send it to your inbox, so you don’t have to follow each Kotlin library or […] — Kotlin Blog / score: 70 (Kotlinエコシステム全体のセキュリティ情報を提供する新企画)</description>
-</item>
-<item>
-<title>[70] 2026-11-26, Version 27.0.0-alpha.0.2.0 (Alpha), @aduh95</title>
-<link>https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.2.0</link>
-<guid isPermaLink="true">https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.2.0</guid>
-<pubDate>Thu, 26 Nov 2026 10:29:06 +0000</pubDate>
-<category>Node.js リリース</category>
-<description>Notable Changes [ 79db466ecc ] - doc : deprecate util.TextDecoder and util.TextEncoder (LiviaMedeiros) #67461 [ ba3e5c93a3 ] - (SEMVER-MINOR) http2 : add writeProcessing to compat response (Yuya Inoue) #67728 [ bdd02b128c ] - (SEMVER-MINOR) http2 : add missing setHeaders (jakecastelli) #67597 [ 0a67a05d22 ] - (SEMVER-MINOR) http2 : add callback to informational header methods (Yuya Inoue) #67470 [ c47d2564bb ] - (SEMVER-MINOR) lib : graduate the --process-timeout option (James M Snell) #67506 [  — Node.js リリース / score: 70 (Node.jsアルファ版リリースとAPI非推奨化)</description>
-</item>
-<item>
-<title>[70] 「Claude」で作ったアーティファクトがPCにインストール可能に、Windows/Mac対応／月ごとの振り返り機能の正式提供、コネクターとのファイル送受信も、ベータ提供</title>
-<link>https://forest.watch.impress.co.jp/docs/news/2159316.html</link>
-<guid isPermaLink="true">https://forest.watch.impress.co.jp/docs/news/2159316.html</guid>
-<pubDate>Thu, 26 Nov 2026 04:05:00 +0000</pubDate>
-<category>窓の杜</category>
-<description>米Anthropicは11月24日（現地時間）、「Claude」が作成したアーティファクトをアプリとしてWindows/Macにインストールできる機能を発表した。独自のウィンドウとアイコンを持ち、他のアプリと同じように起動できるほか、許可すれば通知やメニューバー項目の追加など、OSの機能も利用できる。 — 窓の杜 / score: 70 (Claudeのアーティファクトをアプリ化する新機能)</description>
-</item>
-<item>
-<title>[70] AWS Lambda now supports orchestrating MicroVMs with Lambda durable functions</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/11/lambda-durable-microvm/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/lambda-durable-microvm/</guid>
-<pubDate>Wed, 25 Nov 2026 20:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Today, AWS announces a developer preview of a new extension for orchestrating Lambda MicroVMs with Lambda durable functions . The extension adds durable operations for running work on MicroVMs and managing their lifecycle. You can use the new operations to build software factories, security scanners, or orchestrate CI/CD jobs that run untrusted or agent-generated code in isolated sandboxes. With Lambda durable functions, you can build resilient, multi-step applications and AI workflows that run  — AWS What's New / score: 70 (AWS LambdaのMicroVMオーケストレーション)</description>
-</item>
-<item>
-<title>[70] 「Google Workspace MCPサーバ」と「Google Workspace CLI」が正式版としてリリース</title>
-<link>https://www.publickey1.jp/blog/26/google_workspace_mcpgoogle_workspace_cli.html</link>
-<guid isPermaLink="true">https://www.publickey1.jp/blog/26/google_workspace_mcpgoogle_workspace_cli.html</guid>
-<pubDate>Wed, 25 Nov 2026 15:27:15 +0000</pubDate>
-<category>Publickey</category>
-<description>Googleは、Google WorkspaceをAIエージェントが操作するためのインターフェイスとして「Google Workspace MCP Server」と「Google Workspace CLI」が正式版になったことを発表しまし... — Publickey / score: 70 (Google WorkspaceのMCP正式版リリース)</description>
-</item>
-<item>
-<title>[70] AWS CloudFormation makes resource coverage comprehensive with 206 new types</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-coverage-expansion/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-coverage-expansion/</guid>
-<pubDate>Tue, 24 Nov 2026 20:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>AWS CloudFormation now supports 206 additional resource types across 88 services, including Amazon SageMaker Hub, Amazon Bedrock AgentCore PolicyEngine, and Amazon EC2 Snapshot. This closes key gaps in CloudFormation coverage and helps customers to standardize on safe and scalable infrastructure management workflows. The launch utilized a new AI-driven internal framework to collapse the costs of onboarding resource types to CloudFormation, setting up CloudFormation for continued coverage expansi — AWS What's New / score: 70 (AWS CloudFormationのリソース網羅性大幅向上)</description>
-</item>
-<item>
-<title>[70] [AINews] Jensen Is Back! and OpenAI Shows Its Pretraining Curve, joined by Microsoft</title>
-<link>https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft/</link>
-<guid isPermaLink="true">https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft/</guid>
-<pubDate>Tue, 24 Nov 2026 04:14:16 +0000</pubDate>
-<category>Latent Space</category>
-<description>November 23, 2026 — Nvidia reinstates its founder, and OpenAI publishes its internal loss curve and proposes a shared training limit. — Latent Space / score: 70 (NVIDIAとOpenAIの最新動向に関するニュース)</description>
 </item>
 </channel>
 </rss>

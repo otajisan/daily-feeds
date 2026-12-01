@@ -4,8 +4,200 @@
 <title>daily-feeds</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Tue, 01 Dec 2026 16:08:54 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 18:10:43 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Claude Platform release notes — December 2, 2026</title>
+<link>https://platform.claude.com/docs/en/release-notes/overview#claude-managed-agents-for-amazon-bedrock</link>
+<guid isPermaLink="true">https://platform.claude.com/docs/en/release-notes/overview#claude-managed-agents-for-amazon-bedrock</guid>
+<pubDate>Tue, 01 Dec 2026 18:10:09 +0000</pubDate>
+<category>Claude リリースノート</category>
+<description>We’ve launched Claude Managed Agents in beta on Amazon Bedrock. AWS operates it and bills your usage, and AWS IAM controls access. See Claude in Amazon Bedrock . — Claude リリースノート / score: 60 (Claudeプラットフォームのベータ機能リリースノート)</description>
+</item>
+<item>
+<title>AWS builds for more ambitious agents</title>
+<link>https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/</link>
+<guid isPermaLink="true">https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/</guid>
+<pubDate>Tue, 01 Dec 2026 17:52:24 +0000</pubDate>
+<category>AWS News Blog</category>
+<description>At re:Invent, AWS announced Amazon Ergo, AWS Greenlight, and new Bedrock, Graviton5, and Trainium capabilities to help customers run AI agents at scale with the right quality, cost, and control. — AWS News Blog / score: 70 (大規模AIエージェント向けのAWS新機能発表まとめ)</description>
+</item>
+<item>
+<title>CellGemma: Predicting cell responses to help accelerate cancer research</title>
+<link>https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/</link>
+<guid isPermaLink="true">https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/</guid>
+<pubDate>Tue, 01 Dec 2026 17:01:46 +0000</pubDate>
+<category>Google DeepMind</category>
+<description> — Google DeepMind / score: 70 (がん研究を加速する細胞応答予測AIモデルの発表)</description>
+</item>
+<item>
+<title>Ask Family Link makes managing parental controls easier</title>
+<link>https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/</link>
+<guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/</guid>
+<pubDate>Tue, 01 Dec 2026 17:00:00 +0000</pubDate>
+<category>Gemini (Google Blog)</category>
+<description>Ask Family Link helps parents manage controls, understand kids’ screen time, and get tailored guidance just by asking. — Gemini (Google Blog) / score: 35 (ファミリーリンク機能に関する一般向けアップデート)</description>
+</item>
+<item>
+<title>Amazon Bedrock AgentCore harness now supports Amazon Ergo</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo/</guid>
+<pubDate>Tue, 01 Dec 2026 17:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Today, the managed agent harness in AgentCore supports Ergo from Amazon, on Bedrock. Ergo is a fast, cost effective open weight reasoning model built for software engineering and agentic work. Developers can set amazon.ergo-1.0 as a harness default or switch to it for a single invocation, even mid-session, and the conversation keeps its context with no change to agent logic. The harness calls Ergo through the Amazon Bedrock Converse API, using a cross-Region inference profile. Set the model ID t — AWS What's New / score: 75 (Bedrock AgentCoreの新モデル・ハーネス対応)</description>
+</item>
+<item>
+<title>Bridge app-to-network diagnostics with Network Services Monitoring</title>
+<link>https://cloud.google.com/blog/products/networking/network-services-monitoring-gke-network-diagnostics/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/products/networking/network-services-monitoring-gke-network-diagnostics/</guid>
+<pubDate>Tue, 01 Dec 2026 17:00:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>When a Google Kubernetes Engine (GKE) service drops connections or hits timeouts, triage often bounces between application owners and network admins. And as workloads evolve from static microservices to sidecarless service meshes and AI agents, correlating application signals with the underlying network only gets more important. We’re announcing the preview of Network Services Monitoring , which was first announced at Google Cloud Next ‘26. Built for GKE ambient networking , Network Services Mon — Google Cloud Blog / score: 65 (GKE向けネットワークサービスモニタリング機能)</description>
+</item>
+<item>
+<title>Process your PDFs for scalable search and analytics with BigQuery document AI</title>
+<link>https://cloud.google.com/blog/products/data-analytics/document-intelligence-in-bigquery-with-parse-chunk-and-search/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/document-intelligence-in-bigquery-with-parse-chunk-and-search/</guid>
+<pubDate>Tue, 01 Dec 2026 17:00:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>You can now build an end-to-end retrieval-augmented generation and document analytics pipeline over complex PDFs and documents in BigQuery using standard SQL. By combining layout-aware document parsing and chunking, background vector maintenance in autonomous embedding tables, and natural-language retrieval, you can turn raw files from Google Cloud Storage into searchable, analytics-ready tables that join directly with your structured business data. Why PDF and document parsing is the bottleneck — Google Cloud Blog / score: 65 (BigQueryドキュメントAIによるPDF処理の強化)</description>
+</item>
+<item>
+<title>Turn unstructured data into structured SQL insights with BigQuery AI.AGG (now GA)</title>
+<link>https://cloud.google.com/blog/products/data-analytics/extract-structured-insights-from-across-entire-tables-of-unstructured-data-with-bigquery-ai/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/extract-structured-insights-from-across-entire-tables-of-unstructured-data-with-bigquery-ai/</guid>
+<pubDate>Tue, 01 Dec 2026 17:00:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>Since we first introduced AI.AGG() in Preview , data teams have used it to synthesize millions of rows of unstructured text and multimodal data directly in SQL, from distilling product feedback to investigating application logs. The AI.AGG() function in BigQuery recently reached general availability (GA). Alongside the GA release, we also rolled out one of the most requested capabilities from our preview users: custom structured output support . Combined with BigQuery's new token-based cost mana — Google Cloud Blog / score: 70 (非構造化データをSQLで扱うBigQuery AI.AGGがGA)</description>
+</item>
+<item>
+<title>From borderless data to borderless context: context engineering for cross-cloud agents</title>
+<link>https://cloud.google.com/blog/products/data-analytics/from-borderless-data-to-borderless-context/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/from-borderless-data-to-borderless-context/</guid>
+<pubDate>Tue, 01 Dec 2026 17:00:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>In our previous post, Cross-cloud conversational analytics made simple with open standards , we showed how Google Cloud's borderless Lakehouse lets you query Snowflake, Databricks and AWS Glue data in place from BigQuery. Once the data is reachable, the next step is to make sure that AI agents answer questions the same way your business does. We see that in many organizations, each team or domain defines its key metrics in the tools it already uses. In our example, the finance team defines reven — Google Cloud Blog / score: 65 (クロスクラウドエージェント向けのコンテキストエンジニアリング)</description>
+</item>
+<item>
+<title>Customers cite 319% ROI with Gemini in Google Security Operations</title>
+<link>https://cloud.google.com/blog/products/identity-security/customers-cite-319-percent-roi-with-gemini-in-google-security-operations/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/customers-cite-319-percent-roi-with-gemini-in-google-security-operations/</guid>
+<pubDate>Tue, 01 Dec 2026 17:00:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>The most time-consuming part of a security investigation usually happens before anyone makes a decision. Analysts look up indicators, jump between the SIEM, EDR, and cloud consoles to piece together what happened, and then write a final report once the case closes. This work falls on teams that are already stretched thin. Two new reports look at what happens when Gemini in Google Security Operations automates that manual legwork inside the SOC — enriching alerts, summarizing cases, and running a — Google Cloud Blog / score: 45 (Geminiのセキュリティ運用での導入事例とROIの紹介)</description>
+</item>
+<item>
+<title>Accurate scientific data curation and citation verification with Google Antigravity</title>
+<link>https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/</link>
+<guid isPermaLink="true">https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/</guid>
+<pubDate>Tue, 01 Dec 2026 16:58:29 +0000</pubDate>
+<category>Google DeepMind</category>
+<description>New Scientific Literature customizations to turn papers into datasets and verified manuscripts. — Google DeepMind / score: 70 (科学データのキュレーション自動化に関するツール発表)</description>
+</item>
+<item>
+<title>Compose Multiplatform 1.13.0 Released</title>
+<link>https://blog.jetbrains.com/kotlin/2026/12/compose-multiplatform-1-13-0/</link>
+<guid isPermaLink="true">https://blog.jetbrains.com/kotlin/2026/12/compose-multiplatform-1-13-0/</guid>
+<pubDate>Tue, 01 Dec 2026 16:35:53 +0000</pubDate>
+<category>Kotlin Blog</category>
+<description>Compose Multiplatform 1.13.0 is now available, bringing improvements to the iOS, web, and desktop development experience. Read on for the highlights: Want the complete picture? Check out What’s new in Compose Multiplatform 1.13.0 or dive into the release notes on GitHub. Get Started with Compose Multiplatform Content-based sizing in SwiftUI and UIKit Compose views embedded […] — Kotlin Blog / score: 80 (Compose Multiplatform 1.13.0のリリース)</description>
+</item>
+<item>
+<title>AWS is making a higher standard of security possible</title>
+<link>https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/</link>
+<guid isPermaLink="true">https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/</guid>
+<pubDate>Tue, 01 Dec 2026 16:32:44 +0000</pubDate>
+<category>AWS News Blog</category>
+<description>At AWS re:Invent, AWS expanded AWS Continuum with new capabilities for software supply chain, threats, and agents, launched AWS Assurance, and added AWS WAF and Certificate Manager features, helping security teams use AI to set a higher standard of security. — AWS News Blog / score: 70 (AWSのセキュリティ機能拡充に関する発表まとめ)</description>
+</item>
+<item>
+<title>OpenAI and AWS expand partnership at re:Invent</title>
+<link>https://openai.com/index/openai-aws-reinvent-2026</link>
+<guid isPermaLink="true">https://openai.com/index/openai-aws-reinvent-2026</guid>
+<pubDate>Tue, 01 Dec 2026 16:30:00 +0000</pubDate>
+<category>OpenAI News</category>
+<description>OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production. — OpenAI News / score: 75 (OpenAIとAWSのパートナーシップ拡大発表)</description>
+</item>
+<item>
+<title>Announcing AWS Assurance, an AI-powered compliance service for continuous monitoring and audit readiness</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/</guid>
+<pubDate>Tue, 01 Dec 2026 16:11:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Today, AWS announces the general availability of AWS Assurance, an AI-powered compliance service that removes the manual toil of evidence collection and helps governance, risk, and compliance (GRC) teams stay audit-ready. AWS Assurance continuously discovers resources across your AWS environment, collects evidence, and maps it to 15+ regulatory frameworks, including SOC 2, PCI DSS, NIST 800-53, and FedRAMP, across 4,000+ controls. You can also bring your own custom frameworks. It natively scans  — AWS What's New / score: 75 (AWSのAI駆動型コンプライアンス監視サービス発表)</description>
+</item>
+<item>
+<title>Quoting Josh Dunsterville</title>
+<link>https://simonwillison.net/2026/Dec/1/josh-dunsterville/</link>
+<guid isPermaLink="true">https://simonwillison.net/2026/Dec/1/josh-dunsterville/</guid>
+<pubDate>Tue, 01 Dec 2026 16:10:18 +0000</pubDate>
+<category>Simon Willison</category>
+<description>Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX — Josh Dunsterville , responding to Cursor is now Grok Build Tags: grok , ai , cursor — Simon Willison / score: 30 (AI開発ツール名称に関するマニアックな話題)</description>
+</item>
+<item>
+<title>Introducing AWS Continuum for software supply chain (Preview)</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/</guid>
+<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Today, AWS announces the preview of AWS Continuum for software supply chain, a capability of AWS Continuum that helps protect developers and AI agents from supply chain attacks, so teams can build on open source with confidence. Its blocking capability is now available in public preview and checks open-source packages and MCP servers before they are installed, blocking those identified as malicious. As developers and AI coding agents adopt open source quickly, vetting each package by hand is har — AWS What's New / score: 80 (ソフトウェアサプライチェーン保護のためのAWSの新機能)</description>
+</item>
+<item>
+<title>Claude Managed Agents for Amazon Bedrock is now available in preview</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</guid>
+<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Claude Managed Agents for Amazon Bedrock as a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the model behaves. You can build long-running autonomous Claude agents that plan, write and run code, call tools, and work through long, multi-step tasks, with your agentic input and output data kept within AWS and access go — AWS What's New / score: 80 (BedrockでのClaude Managed Agentsプレビュー提供)</description>
+</item>
+<item>
+<title>AWS Agent Registry now includes fleet view for centralized agent governance</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance/</guid>
+<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>AWS Agent Registry now includes new capabilities for fleet view, which gives platform administrators one view of every agent running across their AWS organization, with risk signals, one-click quarantine and discovery policies. Registry already finds agents automatically on AgentCore runtime, as well as AgentCore gateway. Fleet view adds agents on Amazon Quick, Amazon EKS and AWS DevOps Agent. To declare an EKS agent, teams add a reserved label to its deployment. Through an integration with AWS  — AWS What's New / score: 75 (AWS Agent Registryの集中ガバナンス機能追加)</description>
+</item>
+<item>
+<title>Amazon Bedrock AgentCore runtime now supports Strands Box</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/</guid>
+<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Today, Amazon Bedrock AgentCore runtime announces support for Strands Box, the open source sandbox that confines AI agents and governs their actions with policies written in Dogwood, an open source policy language for agents. Until now, running Strands Box in the cloud meant packaging it yourself and setting up the AWS resources by hand. With the AgentCore CLI, you can create an agent project that runs in a Box from the start, test it locally under the same policy it will use in production, and  — AWS What's New / score: 75 (Bedrock AgentCoreでのサンドボックスサポート)</description>
+</item>
+<item>
+<title>Amazon Bedrock AgentCore adds cost visibility for every agent and fleet, plus lower-cost evaluations</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/</guid>
+<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Today at AWS re:Invent, AWS announced new cost visibility capabilities for Amazon Bedrock AgentCore, helping organizations monitor, allocate, and optimize AI agent spending at scale. Unlike traditional applications, AI agents dynamically select models, invoke tools, and execute multi-step workflows, making costs difficult to predict. AgentCore now provides near-real-time cost estimates across agents, sessions, and AWS accounts, helping teams manage spending as they scale from pilot to production — AWS What's New / score: 70 (Bedrock AgentCoreのコスト可視化機能の追加)</description>
+</item>
+<item>
+<title>Amazon Ergo open weight foundation model is now available on Amazon Bedrock</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</guid>
+<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon Bedrock’s enterprise-grade security and data privacy protections. Developers can use Amazon Ergo to build new features, debug and modernize code, and automate multistep workflows. Fast responses help agents spend less time waiting, while low cost per task helps customers complete more work within the — AWS What's New / score: 80 (Amazon ErgoモデルのBedrockでの利用開始)</description>
+</item>
+<item>
+<title>Daybreak Red: GPT-6 Cyber and Daybreak Blue: GPT-6 Sol &amp; GPT-6 Luna from OpenAI are now available on Amazon Bedrock</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-6-cyber-blue-6-sol-luna-on-amazon-bedrock/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-6-cyber-blue-6-sol-luna-on-amazon-bedrock/</guid>
+<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Starting today, eligible customers can access Daybreak Red: GPT-6 Cyber and Daybreak Blue: GPT-6 Sol and Daybreak Blue: GPT-6 Luna from OpenAI on Amazon Bedrock. All three models are part of Daybreak, the cyber defense initiative from OpenAI that gives defenders governed access to frontier AI for cybersecurity work. Daybreak Blue provides GPT-6 Sol and GPT-6 Luna with safeguards tailored for authorized defensive security work, supporting vulnerability discovery, secure code review, malware analy — AWS What's New / score: 65 (OpenAIの新モデルがBedrockで利用可能に)</description>
+</item>
+<item>
+<title>Amazon Bedrock AgentCore now brings third-party guardrails to AgentCore policy</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-policy-3-p-guardrails/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-policy-3-p-guardrails/</guid>
+<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Today, AWS announces third-party guardrails for Amazon Bedrock AgentCore, a new capability in AgentCore policy, in general availability. It lets organizations building AI agents apply security checks from providers they already use. AgentCore then makes consistent allow or deny decisions before selected agent actions proceed. Customers can use guardrails from Check Point Lakera Guard, Netskope AI Guardrails, Rubrik Agent Cloud, SentinelOne Prompt Security, and Zscaler AI Guard, with CrowdStrike  — AWS What's New / score: 75 (AIエージェント向けのサードパーティ製ガードレール対応)</description>
+</item>
 <item>
 <title>Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments</title>
 <link>https://huggingface.co/blog/allenai/dr-tulu2</link>
@@ -39,12 +231,20 @@
 <description>パソコンショップSEVENは、12月2日0時から23時59分まで全10商品を対象に限定セールを開催。Ryzen 7 9850X3D・RTX 5070 Ti搭載PCは7万6000円引きの税抜65万9800円。Ryzen 9 9950X3D2・RTX 5070搭載モデルも5万5000円引きとなる。紹介の3機種はいずれも送料無料。 — ASCII.jp / score: 25 (BTOパソコンショップの限定セール情報)</description>
 </item>
 <item>
+<title>Amazon Athena powered by DuckDB, now available in preview</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb</guid>
+<pubDate>Tue, 01 Dec 2026 14:59:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Amazon Athena powered by DuckDB, now in preview, brings the speed and simplicity of DuckDB, the open-source analytical database, to Athena’s serverless, fully managed query service. Queries now run up to 2x faster and cost up to 50% less on large datasets compared to Athena version 3. Athena can spread a single query across many nodes, returning results in seconds on tens of terabytes of data. AI agents often run many exploratory queries before they answer a single question. With Athena powered  — AWS What's New / score: 70 (AthenaでDuckDBが利用可能になり高速化)</description>
+</item>
+<item>
 <title>PCの半角・全角キーを不要とするべく生み出された新感覚IME「Meltype」、英語を自動認識して半角のままにしてくれるし入力中にライブ変換もしてくれる</title>
 <link>https://gigazine.net/news/20261201-meltype/</link>
 <guid isPermaLink="true">https://gigazine.net/news/20261201-meltype/</guid>
-<pubDate>Tue, 01 Dec 2026 14:38:00 +0000</pubDate>
-<category>GIGAZINE</category>
-<description>PCやスマホで日本語入力と変換を助けてくれるIMEにはGoogle日本語入力やATOK、Microsoft日本語IMEなどいろいろありますが、日本語を入力している途中に英単語が出てきた場合、登録されている単語ではない場合はうまく変換できないことがあり、いったん英数入力にしなければいけないことがあります。オープンソースIMEの「Meltype」はローマ字入力のままでも内容が日本語か英語かを自動判定してその場で切り替えてくれるということなので、実際に使ってみました。 続きを読む... — GIGAZINE / score: 50 (英日自動認識機能を持つオープンソースIMEの紹介)</description>
+<pubDate>Tue, 01 Dec 2026 14:41:29 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>PCやスマホで日本語入力と変換を助けてくれるIMEにはGoogle日本語入力やATOK、Microsoft日本語IMEなどいろいろありますが、日本語を入力している途中に英単語が出てきた場合、登録されている単語ではない場合はうまく変換できないことがあり、いったん英数入力にしなければいけないことがあります。オープンソースIMEの... — はてなブックマーク テクノロジー / score: 50 (英日自動認識機能を持つオープンソースIMEの紹介)</description>
 </item>
 <item>
 <title>楽天モバイル、｢iPhone 18 Pro/18 Pro Max｣用純正ケースを最大10％オフで販売中——契約者は更に最大1,000円オフで購入可能</title>
@@ -69,6 +269,14 @@
 <pubDate>Tue, 01 Dec 2026 14:00:00 +0000</pubDate>
 <category>GIGAZINE</category>
 <description>ウェブサイトの見え方は使用するブラウザの描画エンジンごとに異なるため、開発や検証の現場では複数のブラウザをインストールして切り替える手間がかかります。こうした確認作業を1つのタブで完結させ、WebAssembly上で3つのLinux VMを同時起動しFirefox・Chromium・Epiphanyという本物のブラウザを横並びで操作できる静的ウェブアプリ「Side by Side」が登場しています。専用のバックエンドサーバーを使わずに複数の実ブラウザがどこまで動くのか、実際に手元のFirefoxからアクセスして使ってみました。 続きを読む... — GIGAZINE / score: 65 (WASMで複数Linuxとブラウザを動かす技術)</description>
+</item>
+<item>
+<title>Amazon Redshift Serverless now lets you run SQL within seconds with no setup</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-serverless-express-configuration/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-serverless-express-configuration/</guid>
+<pubDate>Tue, 01 Dec 2026 14:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Amazon Redshift now offers a new Amazon Redshift Serverless express configuration experience that lets you start running SQL on your data in about 2 seconds, with no compute or networking setup required. Through a service-managed regional endpoint, you can query data registered in the AWS Glue Data Catalog , including Redshift Managed Storage registered through Amazon Redshift federated permissions , Amazon S3 Tables , and Amazon S3 data in open formats such as Apache Iceberg , Parquet, CSV, and — AWS What's New / score: 65 (Redshift Serverlessの高速起動設定が追加)</description>
 </item>
 <item>
 <title>かつて世界最大だった南極最古の氷山が崩壊寸前</title>
@@ -117,6 +325,14 @@
 <pubDate>Tue, 01 Dec 2026 13:09:01 +0000</pubDate>
 <category>気になる、記になる…</category>
 <description>リーカーの定焦数码（Fixed Focus Digital）氏が、「iPhone 18」と「iPhone 18e」にはA20チップと9GB RAMが搭載されると報告しています。 また、「iPhone Air 2」には「i […] — 気になる、記になる… / score: 30 (次期iPhoneのスペックに関する噂)</description>
+</item>
+<item>
+<title>Amazon Redshift extension for DuckDB brings warehouse scale to local SQL</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-redshift-duckdb-extension/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-redshift-duckdb-extension/</guid>
+<pubDate>Tue, 01 Dec 2026 13:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Amazon Redshift now offers the Redshift extension for DuckDB , an open source extension that lets you run Amazon Redshift SQL from a local DuckDB session. Query results come back as DuckDB relations, so you can join them with local Parquet and CSV files in the same statement. The extension works with Amazon Redshift provisioned clusters and Amazon Redshift Serverless. AI agents, applications, and analysts that use DuckDB can now run a query on Amazon Redshift when it outgrows a single machine, w — AWS What's New / score: 60 (DuckDB用Redshift拡張機能の提供開始)</description>
 </item>
 <item>
 <title>愛ガジェットがあの頃へタイムスリップ。ボンダイ・ブルーのケースがチョベリグ！</title>
@@ -589,222 +805,6 @@
 <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
 <category>ギズモード・ジャパン</category>
 <description>好きなドレッシングが食卓にあれば、毎日のごはんも苦手な野菜も化けるんです。 — ギズモード・ジャパン / score: 0 (技術に関連しない一般的な生活記事)</description>
-</item>
-<item>
-<title>270中国基地一人旅　AIが探し出した中国ロケット軍発射ポイント</title>
-<link>https://www.youtube.com/watch?v=zrzD8jeixdk</link>
-<guid isPermaLink="true">https://www.youtube.com/watch?v=zrzD8jeixdk</guid>
-<pubDate>Tue, 01 Dec 2026 08:56:55 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>DEEP DIVE HP https://deepdive.or.jp/ DEEP DIVEが、AIを用いた新たな挑戦のため、クラウドファンディング第2弾を開始しました。ご支援の程宜しくお願いいたします。 https://camp-fire.jp/projects/914341/preview ------------------------------------------------------------------------------------------------... — はてなブックマーク テクノロジー / score: 20 (AIを活用した中国ロケット軍発射ポイント探査の旅)</description>
-</item>
-<item>
-<title>無料OSSオフィススイートibisOffice 0.8.9をリリース　～AIアプリから文書を操作できるMCPに対応、PDF・Markdown・法令XML・医療文書も開けるように</title>
-<link>https://ascii.jp/elem/000/004/456/4456999/?rss</link>
-<guid isPermaLink="true">https://ascii.jp/elem/000/004/456/4456999/?rss</guid>
-<pubDate>Tue, 01 Dec 2026 08:52:46 +0000</pubDate>
-<category>ASCII.jp</category>
-<description>無料OSSオフィススイートibisOffice 0.8.9をリリース ～AIアプリから文書を操作できるMCPに対応、PDF・Markdown・法令XML・医療文書も開けるように — ASCII.jp / score: 65 (OSSオフィススイートの新版でMCPや多様な文書に対応)</description>
-</item>
-<item>
-<title>【ブラックフライデーセール】世界標準の音楽制作バンドル、Native Instruments「Komplete 26 Standard」50%OFF！</title>
-<link>https://computermusic.jp/2026/12/komplete-26-standard/</link>
-<guid isPermaLink="true">https://computermusic.jp/2026/12/komplete-26-standard/</guid>
-<pubDate>Tue, 01 Dec 2026 08:52:03 +0000</pubDate>
-<category>Computer Music Japan</category>
-<description>世界標準の音楽制作バンドル、Native Instruments「Komplete 26 Standard」が50%OFFとなっています。 Komplete 26の半額だけではなく、業界標準のサンプラーソフトウェア「Ko... The post 【ブラックフライデーセール】世界標準の音楽制作バンドル、Native Instruments「Komplete 26 Standard」50%OFF！ first appeared on Computer Music Japan . — Computer Music Japan / score: 20 (音楽制作バンドルのセール情報)</description>
-</item>
-<item>
-<title>Beatsのノイキャンヘッドホン「Studio Pro」が5万4800円から2万4800円に！ USB-Cで充電しながらロスレス再生も</title>
-<link>https://ascii.jp/elem/000/004/456/4456198/?rss</link>
-<guid isPermaLink="true">https://ascii.jp/elem/000/004/456/4456198/?rss</guid>
-<pubDate>Tue, 01 Dec 2026 08:50:00 +0000</pubDate>
-<category>ASCII.jp</category>
-<description>Beatsのワイヤレスノイズキャンセリングヘッドホン「Beats Studio Pro」がAmazonのブラックフライデーの対象に。参考価格54,800円から55％オフの24,800円で販売中。空間オーディオに対応するほか、対応機器とのUSB-C接続では充電しながらロスレスオーディオを楽しめる。ワイヤレスの手軽さも、有線接続での音質も重視したい人には魅力的な3万円引きだ。 — ASCII.jp / score: 15 (ヘッドホンのセール情報のため)</description>
-</item>
-<item>
-<title>日立ブランドの家電をお届けする新会社「KADENOVA(カデノヴァ)株式会社」が事業を開始</title>
-<link>https://ascii.jp/elem/000/004/457/4457000/?rss</link>
-<guid isPermaLink="true">https://ascii.jp/elem/000/004/457/4457000/?rss</guid>
-<pubDate>Tue, 01 Dec 2026 08:45:24 +0000</pubDate>
-<category>ASCII.jp</category>
-<description>日立ブランドの家電をお届けする新会社「KADENOVA(カデノヴァ)株式会社」が事業を開始 — ASCII.jp / score: 15 (家電販売の新会社設立に関するビジネスニュース)</description>
-</item>
-<item>
-<title>ありがてぇ……切らしてたんだ。キオクシアのmicroSDカードが28%オフで2000円切り【Amazonブラックフライデー】</title>
-<link>https://ascii.jp/elem/000/004/456/4456820/?rss</link>
-<guid isPermaLink="true">https://ascii.jp/elem/000/004/456/4456820/?rss</guid>
-<pubDate>Tue, 01 Dec 2026 08:45:00 +0000</pubDate>
-<category>ASCII.jp</category>
-<description>「最近、microSDカードが高くて……」「日系メーカーのmicroSDカードが欲しい」そんな人にお勧めしたい商品が、キオクシアの「microSDカード」だ。 — ASCII.jp / score: 15 (ストレージのセール情報のため)</description>
-</item>
-<item>
-<title>Relic、新規事業開発のAI基盤「INNOVATION AI」を始動。アイデア創出から顧客検証まで3製品を束ねる</title>
-<link>https://codezine.jp/article/detail/30539</link>
-<guid isPermaLink="true">https://codezine.jp/article/detail/30539</guid>
-<pubDate>Tue, 01 Dec 2026 08:30:00 +0000</pubDate>
-<category>CodeZine</category>
-<description> — CodeZine / score: 45 (新規事業開発向けAI基盤サービスの始動)</description>
-</item>
-<item>
-<title>GoogleのEmbeddingGemma 2より高性能な埋め込みモデル「Clipstral」が登場、テキスト・画像・動画を処理可能で検索システムなどに有用</title>
-<link>https://gigazine.net/news/20261201-clipstral-mistral-multimodal-embed/</link>
-<guid isPermaLink="true">https://gigazine.net/news/20261201-clipstral-mistral-multimodal-embed/</guid>
-<pubDate>Tue, 01 Dec 2026 08:23:00 +0000</pubDate>
-<category>GIGAZINE</category>
-<description>フランスに拠点を置くAI開発企業のMistralが埋め込みモデル「Mistral Multimodal Embed(別名：Clipstral)」を2026年11月30日にリリースしました。無償で使えるオープンウェイトモデルとして公開されており、強力な検索システムなどを構築できます。 続きを読む... — GIGAZINE / score: 65 (Mistralの高性能マルチモーダル埋め込みモデル)</description>
-</item>
-<item>
-<title>Introducing AWS Continuum for agents (Gated Preview)</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-agents-gated-preview/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-agents-gated-preview/</guid>
-<pubDate>Tue, 01 Dec 2026 08:19:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Today, AWS announces the gated preview of Continuum for agents, a capability of AWS Continuum that finds the AI agents running across AWS, Microsoft Azure, and Google Cloud, including the shadow agents no one registered, and flags access that goes beyond each agent's intended job. As developers build and deploy AI agents quickly, some run inside containers or serverless functions, where they look like any other application. Security teams need visibility into which agents are running in their en — AWS What's New / score: 60 (AIエージェント検出機能AWS Continuumのプレビュー)</description>
-</item>
-<item>
-<title>ITreview、音声AIで顧客の意思決定の背景を深掘る「AIデプスインタビュー」をSaaSベンダー向けに提供開始</title>
-<link>https://codezine.jp/article/detail/30538</link>
-<guid isPermaLink="true">https://codezine.jp/article/detail/30538</guid>
-<pubDate>Tue, 01 Dec 2026 08:15:00 +0000</pubDate>
-<category>CodeZine</category>
-<description> — CodeZine / score: 45 (SaaS向け音声AIデプスインタビュー機能)</description>
-</item>
-<item>
-<title>Googleがアカウント無効化措置の発生を減らすためシステム改善を決定、SMS認証を大幅拡大へ</title>
-<link>https://gigazine.net/news/20261201-google-account-sms-verification/</link>
-<guid isPermaLink="true">https://gigazine.net/news/20261201-google-account-sms-verification/</guid>
-<pubDate>Tue, 01 Dec 2026 08:15:00 +0000</pubDate>
-<category>GIGAZINE</category>
-<description>GoogleがユーザーのアカウントがBAN(無効化)される問題への対応として、システム全体の見直しと、SMS認証を拡大する方針を明らかにしました。きっかけは「Google Antigravityを使おうとしたらアカウントが凍結された」というユーザーの投稿でした。 続きを読む... — GIGAZINE / score: 55 (Googleアカウント無効化対策のシステム改善)</description>
-</item>
-<item>
-<title>Lean、Lean、形式検証の音がする - エムスリーテックブログ</title>
-<link>https://www.m3tech.blog/entry/LeanLeanLiin</link>
-<guid isPermaLink="true">https://www.m3tech.blog/entry/LeanLeanLiin</guid>
-<pubDate>Tue, 01 Dec 2026 08:14:40 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>はじめに はじめまして、エムスリー 業務執行役員 VPoEの河合(@vaaaaanquish)です。 最近我が家では、娘2人の佐渡ヶ島ブームが去り、器械体操系YouTuberブームが来ています。 寒い公園で鉄棒にトライさせられています。とても寒く鉄棒も冷たいです。 そんな寒い季節。そうです。アドベントカレンダーの季節です。 という... — はてなブックマーク テクノロジー / score: 55 (形式検証に関する技術ブログの記事)</description>
-</item>
-<item>
-<title>【12/8夕方まで延長】本物のサウンドと楽器を網羅した大規模コレクション、IK Multimedia「Total VI MAX 2」が96%OFF！</title>
-<link>https://computermusic.jp/2026/12/total-vi-max-2/</link>
-<guid isPermaLink="true">https://computermusic.jp/2026/12/total-vi-max-2/</guid>
-<pubDate>Tue, 01 Dec 2026 08:11:02 +0000</pubDate>
-<category>Computer Music Japan</category>
-<description>本物のサウンドと楽器を網羅した大規模コレクション、IK Multimedia「Total VI MAX 2」が96%OFFとなっています。 Total VI MAX 2 Total VI MAXは、IK Multimed... The post 【12/8夕方まで延長】本物のサウンドと楽器を網羅した大規模コレクション、IK Multimedia「Total VI MAX 2」が96%OFF！ first appeared on Computer Music Japan . — Computer Music Japan / score: 20 (音源コレクションのセール情報)</description>
-</item>
-<item>
-<title>Introducing High-Frequency Graviton5-based Amazon EC2 X9gdz instances</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/high-frequency-graviton5-ec2-x9gdz/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/high-frequency-graviton5-ec2-x9gdz/</guid>
-<pubDate>Tue, 01 Dec 2026 08:08:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>AWS is announcing the preview of Amazon EC2 X9gdz instances, the fastest instances in AWS for electronic design automation (EDA) workloads and the highest-frequency Graviton-based instances available. X9gdz instances are powered by a high-frequency variant of AWS Graviton5 processors and are purpose-built for workloads that demand high per-core performance, including EDA, relational databases, real-time analytics, and simulation modeling. X9gdz instances offer a 1:16 vCPU to memory ratio with up — AWS What's New / score: 55 (高周波Graviton5搭載EC2 X9gdzインスタンス発表)</description>
-</item>
-<item>
-<title>【ホリデーセール】ミックスの定番からボーカル、空間系まで。UADの名機10製品をひとつにしたバンドル、Universal Audio「UAD Save The Music Holiday Bundle」が60%OFF！</title>
-<link>https://computermusic.jp/2026/12/uad-save-the-music-holiday-bundle-2/</link>
-<guid isPermaLink="true">https://computermusic.jp/2026/12/uad-save-the-music-holiday-bundle-2/</guid>
-<pubDate>Tue, 01 Dec 2026 08:06:51 +0000</pubDate>
-<category>Computer Music Japan</category>
-<description>ミックスの定番からボーカル、空間系まで。UADの名機10製品をひとつにしたバンドル、Universal Audio「UAD Save The Music Holiday Bundle」が60%OFFとなっています。 UA... The post 【ホリデーセール】ミックスの定番からボーカル、空間系まで。UADの名機10製品をひとつにしたバンドル、Universal Audio「UAD Save The Music Holiday Bundle」が60%OFF！ first appeared on Computer Music Japan . — Computer Music Japan / score: 15 (音楽制作用プラグインのセール情報である)</description>
-</item>
-<item>
-<title>BS12 トゥエルビが名称変更。'27年4月から2ch体制</title>
-<link>https://av.watch.impress.co.jp/docs/news/2160871.html</link>
-<guid isPermaLink="true">https://av.watch.impress.co.jp/docs/news/2160871.html</guid>
-<pubDate>Tue, 01 Dec 2026 08:01:01 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>BS12 トゥエルビが名称変更。'27年4月から2ch体制 — はてなブックマーク テクノロジー / score: 15 (放送局の名称変更に関するニュース)</description>
-</item>
-<item>
-<title>ソフトウェアファクトリーのセカンドシステム症候群 - ちなみに</title>
-<link>https://blog.nishimu.land/entry/2026/11/28/140708</link>
-<guid isPermaLink="true">https://blog.nishimu.land/entry/2026/11/28/140708</guid>
-<pubDate>Tue, 01 Dec 2026 08:00:03 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>最近、各社がかっこいいソフトウェアファクトリーを作っては見せてくれるのだけれど、ソフトウェアファクトリーを作ること自体が目的になっていないか、と思っています。 本来は SDLC（開発のプロセス）を見直そうという話だったはずなのに、いつの間にかソフトウェアファクトリーという製品を作る話に置き換わっている... — はてなブックマーク テクノロジー / score: 55 (ソフトウェア開発プロセスへの警鐘と考察)</description>
-</item>
-<item>
-<title>酸味のあるいちご味とコク深いバター味をダブルで楽しめる「ダブルのサンダーひとくちサイズ いちご&amp;amp;バター」試食レビュー</title>
-<link>https://gigazine.net/news/20261201-black-thunder-strawberry-butter/</link>
-<guid isPermaLink="true">https://gigazine.net/news/20261201-black-thunder-strawberry-butter/</guid>
-<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
-<category>GIGAZINE</category>
-<description>「ブラックサンダー」の有楽製菓から、「ダブルのサンダーひとくちサイズ いちご&amp;バター」が2026年12月1日に新登場しました。「いちご」と「バター」の2種類をひと袋に詰め合わせたブラックサンダーひとくちサイズシリーズ初のアソートタイプになっているとのことなので、編集部に届いた新商品をさっそく食べてみました。 続きを読む... — GIGAZINE / score: 10 (新商品のブラックサンダーの試食レビュー)</description>
-</item>
-<item>
-<title>AWS Greenlight (Preview)</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview</guid>
-<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Today, AWS announced the preview of AWS Greenlight, a new automated reasoning service that keeps your agent within bounds and on task, so you can trust it with complex work. It's for builders who want their agents to do more without a person approving every step. The rules an agent needs are spread across regulations, procedures, and your experts' knowledge. Greenlight drafts them for you to review, infers the ones no one wrote down from your agent's traces, and starts each agent from a safe def — AWS What's New / score: 60 (AIエージェントの動作を制御するAWS Greenlight)</description>
-</item>
-<item>
-<title>AWS Context is now generally available</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/</guid>
-<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Today, AWS announces the general availability of AWS Context, a new service that gives your agents a shared understanding of how your business works, so they provide answers and actions you can validate and rely on. AWS Context connects to your data and knowledge where they already live, including AWS Glue Data Catalog, Amazon S3, Amazon Redshift, Amazon Aurora, Amazon RDS, Amazon DynamoDB, SharePoint, Google Drive, Confluence, Salesforce and more. It builds a context graph that maps your busine — AWS What's New / score: 55 (ビジネス理解をエージェントに提供するAWS Context提供)</description>
-</item>
-<item>
-<title>AWS Continuum for code vulnerabilities now integrates with OpenAI Daybreak</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-integrates-openai-daybreak/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-integrates-openai-daybreak/</guid>
-<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Today, AWS announces that AWS Continuum for code vulnerabilities integrates with OpenAI Daybreak. Continuum validates and prioritizes Daybreak findings against your AWS environment, so developers can fix the vulnerabilities that matter without leaving Codex. A vulnerability can be unreachable in one deployment while it can expose customer data in another, depending on network exposure and access permissions. Without environment context, developers can't tell which findings need a fix now and whi — AWS What's New / score: 60 (AWS脆弱性管理とOpenAI Daybreakの統合)</description>
-</item>
-<item>
-<title>​​​​Amazon EC2 M6 and Amazon EC2 M5 Pro Mac instances now in preview​​​</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-m6-m5-pro-mac-preview/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-m6-m5-pro-mac-preview/</guid>
-<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>​​​​​​​Amazon EC2 M6 and Amazon EC2 M5 Pro Mac instances are now available in preview for iOS and macOS developers. These instances, built on Apple M6 and M5 Pro chips, deliver performance improvements for application builds, testing, CI/CD pipelines, and AI coding agents.​​​​​​ ​​​​​​​​​​Amazon EC2 M6 Mac instances are powered by the Apple M6 chip with a 12-core CPU, 12-core GPU, and 32GB of unified memory, offering up to 34% better application build performance compared to Amazon EC2 M4 Mac in — AWS What's New / score: 50 (M6/M5 Pro Macインスタンスのプレビュー提供)</description>
-</item>
-<item>
-<title>Amazon Bedrock Gateway and smart routing are now available in gated preview</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/</guid>
-<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Amazon Bedrock Gateway is a fully managed capability that helps organizations control model access, enforce spending limits, and monitor inference across Amazon Bedrock and supported external model providers. Smart routing in Amazon Bedrock sends each request to the best-fit model, so you pay for the intelligence each task needs. With Amazon Bedrock Gateway, you connect your identity provider, such as Okta or Microsoft Entra ID, or use AWS Identity and Access Management (IAM), and point your app — AWS What's New / score: 65 (Amazon Bedrock Gatewayとスマートルーティング)</description>
-</item>
-<item>
-<title>​Introducing AWS Continuum for threats (Gated Preview)</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-threats-gated-preview/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-threats-gated-preview/</guid>
-<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>​Today, AWS announces the gated preview of Continuum for threats, a capability of AWS Continuum that autonomously detects, investigates, and responds to threats in your AWS environment. It combines security findings with your infrastructure context to deliver high-fidelity detections, investigate them, and recommend or take response actions within the guardrails you define. Security teams can confirm which threats are real and respond with confidence. ​Continuum for threats integrates with Amazo — AWS What's New / score: 60 (AWS環境向け脅威検出機能のプレビュー発表)</description>
-</item>
-<item>
-<title>Amazon EC2 C9gn instances powered by AWS Graviton5 now in preview</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c9gn-instances-preview/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c9gn-instances-preview/</guid>
-<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>​​Starting today, new network-optimized Amazon Elastic Compute Cloud (Amazon EC2) C9gn instances, powered by AWS Graviton5 processors, are available in preview. AWS Graviton5 processors are custom designed by AWS to provide the best price performance for workloads in Amazon EC2. C9gn instances are the first EC2 compute instances to feature AWS Nitro v7 Cards, the next generation of AWS networking technology. They offer up to 600 Gbps of network bandwidth, the highest among network-optimized EC2  — AWS What's New / score: 65 (AWS Graviton5搭載EC2のプレビュー発表)</description>
-</item>
-<item>
-<title>AWS Identity and Access Management (IAM) announces support for agent and workload identity (preview)</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/</guid>
-<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Today, AWS Identity and Access Management (IAM) announces support for verifiable AI agent and workload identities, now in preview. Each agent or workload (a non-human caller, such as an application, service, or automated workflow) gets its own identity that builds on your existing IAM roles. The role defines what it can do. The identity shows exactly which agent made each request. You can reference the identity in IAM policies and audit it in AWS CloudTrail. With this, you can define identities  — AWS What's New / score: 75 (IAMのAIエージェント・ワークロードID対応プレビュー)</description>
-</item>
-<item>
-<title>暖冬=スウェットが着たくなる。買い増ししたい「お手頃スウェット」</title>
-<link>https://www.gizmodo.jp/article/2612-cotton-sweat-1700-yen/</link>
-<guid isPermaLink="true">https://www.gizmodo.jp/article/2612-cotton-sweat-1700-yen/</guid>
-<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
-<category>ギズモード・ジャパン</category>
-<description>約1700円というお手頃価格で買える綿100%のチャンピオンなど、今欲しいおすすめのスウェットを紹介します。 — ギズモード・ジャパン / score: 5 (アパレル商品の紹介)</description>
 </item>
 </channel>
 </rss>
