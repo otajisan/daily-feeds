@@ -4,8 +4,16 @@
 <title>daily-feeds</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Wed, 02 Dec 2026 18:10:12 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 20:08:35 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>The demand for frontier intelligence</title>
+<link>https://openai.com/index/the-demand-for-frontier-intelligence</link>
+<guid isPermaLink="true">https://openai.com/index/the-demand-for-frontier-intelligence</guid>
+<pubDate>Wed, 02 Dec 2026 20:00:00 +0000</pubDate>
+<category>OpenAI News</category>
+<description>OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities. — OpenAI News / score: 75 (最先端AIモデルのビジネス利用動向に関する経済調査レポート。)</description>
+</item>
 <item>
 <title>Native Languages in Next.js</title>
 <link>https://nextjs.org/blog/native-languages-in-nextjs</link>
@@ -23,6 +31,14 @@
 <description>Next.js 16.5 brings faster Turbopack builds, cross-deployment caching, Go Route Handlers, and more. — Next.js Blog / score: 88 (主要フレームワークNext.js 16.5のリリース)</description>
 </item>
 <item>
+<title>Announcing database branching for Amazon Aurora PostgreSQL (Preview) - AWS</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/</guid>
+<pubDate>Wed, 02 Dec 2026 17:10:11 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>Announcing database branching for Amazon Aurora PostgreSQL (Preview) - AWS 88% of agent pilots stall. Learn what the rest do differently — はてなブックマーク テクノロジー / score: 80 (Aurora PostgreSQLのデータベースブランチング機能)</description>
+</item>
+<item>
 <title>Introducing Gemini 4 Live and Gemini 4 Live Translate</title>
 <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/</link>
 <guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/</guid>
@@ -31,12 +47,36 @@
 <description>Gemini 4 Live and Gemini 4 Live Translate bring faster audio and live translation, 2,000+ voices, proactive video, and intelligent eyewear. — Gemini (Google Blog) / score: 90 (Gemini 4 Liveの音声と翻訳機能の紹介)</description>
 </item>
 <item>
+<title>See what 14 builders are making with Gemini 4 models</title>
+<link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/</link>
+<guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/</guid>
+<pubDate>Wed, 02 Dec 2026 17:00:00 +0000</pubDate>
+<category>Gemini (Google Blog)</category>
+<description>Collage of a neon skyline, pixel-art switch, red butterfly, basketball shot chart, sailboat, and stained-glass block tower. — Gemini (Google Blog) / score: 55 (Gemini 4モデルを活用したビルダー事例の紹介。)</description>
+</item>
+<item>
 <title>Built for enterprise reliability: Inside Google's self-healing global network for the AI era</title>
 <link>https://cloud.google.com/blog/products/networking/inside-googles-self-healing-global-network-for-the-ai-era/</link>
 <guid isPermaLink="true">https://cloud.google.com/blog/products/networking/inside-googles-self-healing-global-network-for-the-ai-era/</guid>
 <pubDate>Wed, 02 Dec 2026 17:00:00 +0000</pubDate>
 <category>Google Cloud Blog</category>
 <description>At Google, we like to describe our network backbone as self-healing: In the event of an outage or performance degradation, there are several layers of the network stack that all contribute to righting the ship. But for enterprise architects migrating mission-critical workloads, the cloud provider's network can sometimes feel like a "black box." When planning complex failover designs or evaluating how the infrastructure handles industry outages, the question is always: How does Google's built-in  — Google Cloud Blog / score: 45 (GoogleのAI向けネットワークバックボーンの解説)</description>
+</item>
+<item>
+<title>How Google Cloud uses AI to diagnose and repair data center hardware faster</title>
+<link>https://cloud.google.com/blog/topics/ai-infrastructure/how-google-cloud-uses-ai-to-diagnose-and-repair-hardware-faster/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/topics/ai-infrastructure/how-google-cloud-uses-ai-to-diagnose-and-repair-hardware-faster/</guid>
+<pubDate>Wed, 02 Dec 2026 17:00:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>Google is expanding its machine learning (ML) compute fleet at a historic pace across Cloud TPUs and NVIDIA GPUs. Before each new cluster goes live, teams assemble thousands of machines and run every server tray through Quality Assurance (QA) stress tests.Every machine must pass QA before the cluster is handed to the customer. Quickly fixing the small fraction of complex multi-part faults accelerates how fast new capacity comes online. Fast diagnosis is equally important once a cluster of machin — Google Cloud Blog / score: 55 (AIを活用したデータセンター保守の効率化)</description>
+</item>
+<item>
+<title>Announcing Conversational Analytics for Bigtable and Firestore</title>
+<link>https://cloud.google.com/blog/products/databases/conversational-analytics-for-bigtable--firestore-on-google-cloud/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/products/databases/conversational-analytics-for-bigtable--firestore-on-google-cloud/</guid>
+<pubDate>Wed, 02 Dec 2026 17:00:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>Modern AI workflows demand instant access to operational data. Earlier this year, Google Cloud announced Conversational Analytics in Google Data Cloud , bringing autonomous data agents and natural language exploration to AlloyDB for PostgreSQL , BigQuery , Cloud SQL (MySQL and PostgreSQL), Looker, and Spanner . Today, we are expanding conversational analytics to Google's cloud-native, non-relational database services: Bigtable and Firestore . Available in preview for Bigtable and Firestore , the — Google Cloud Blog / score: 60 (Bigtable等の会話型アナリティクス機能発表)</description>
 </item>
 <item>
 <title>How Confidential Agents can help you achieve continuous compliance</title>
@@ -55,22 +95,6 @@
 <description>Technology evaluations are changing. With the speed at which AI can deliver working prototypes, sellers that demonstrate real results to customers earlier in the sales cycle have an advantage. The open-source demo generator for Gemini helps our partners deliver this, automating custom Google Cloud demo builds end to end in minutes. How partners are putting the demo generator for Gemini to work Google Cloud partners are already using the demo generator to accelerate proof of value and move custom — Google Cloud Blog / score: 40 (Geminiを活用したデモ作成のプロモーション)</description>
 </item>
 <item>
-<title>Announcing Conversational Analytics for Bigtable and Firestore</title>
-<link>https://cloud.google.com/blog/products/databases/conversational-analytics-for-bigtable--firestore-on-google-cloud/</link>
-<guid isPermaLink="true">https://cloud.google.com/blog/products/databases/conversational-analytics-for-bigtable--firestore-on-google-cloud/</guid>
-<pubDate>Wed, 02 Dec 2026 17:00:00 +0000</pubDate>
-<category>Google Cloud Blog</category>
-<description>Modern AI workflows demand instant access to operational data. Earlier this year, Google Cloud announced Conversational Analytics in Google Data Cloud , bringing autonomous data agents and natural language exploration to AlloyDB for PostgreSQL , BigQuery , Cloud SQL (MySQL and PostgreSQL), Looker, and Spanner . Today, we are expanding conversational analytics to Google's cloud-native, non-relational database services: Bigtable and Firestore . Available in preview for Bigtable and Firestore , the — Google Cloud Blog / score: 60 (Bigtable等の会話型アナリティクス機能発表)</description>
-</item>
-<item>
-<title>How Google Cloud uses AI to diagnose and repair data center hardware faster</title>
-<link>https://cloud.google.com/blog/topics/ai-infrastructure/how-google-cloud-uses-ai-to-diagnose-and-repair-hardware-faster/</link>
-<guid isPermaLink="true">https://cloud.google.com/blog/topics/ai-infrastructure/how-google-cloud-uses-ai-to-diagnose-and-repair-hardware-faster/</guid>
-<pubDate>Wed, 02 Dec 2026 17:00:00 +0000</pubDate>
-<category>Google Cloud Blog</category>
-<description>Google is expanding its machine learning (ML) compute fleet at a historic pace across Cloud TPUs and NVIDIA GPUs. Before each new cluster goes live, teams assemble thousands of machines and run every server tray through Quality Assurance (QA) stress tests.Every machine must pass QA before the cluster is handed to the customer. Quickly fixing the small fraction of complex multi-part faults accelerates how fast new capacity comes online. Fast diagnosis is equally important once a cluster of machin — Google Cloud Blog / score: 55 (AIを活用したデータセンター保守の効率化)</description>
-</item>
-<item>
 <title>AWS helps agents do more with your data</title>
 <link>https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/</link>
 <guid isPermaLink="true">https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/</guid>
@@ -85,14 +109,6 @@
 <pubDate>Wed, 02 Dec 2026 16:00:00 +0000</pubDate>
 <category>AWS What's New</category>
 <description>AWS Ops Agent (formerly DevOps Agent) code change risk analysis is now generally available. It reviews code changes for production risks before they are deployed, using the code dependencies and application topology that AWS Ops Agent learns from your connected repositories and environments. You can request an analysis through custom agents, chat, or webhooks, or turn on automatic pull request analysis for your developers' code repositories. Code change risk analysis uses production intelligence — AWS What's New / score: 75 (AWS Ops Agentのリスク分析機能が一般提供開始)</description>
-</item>
-<item>
-<title>Announcing database branching for Amazon Aurora PostgreSQL (Preview)</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/</guid>
-<pubDate>Wed, 02 Dec 2026 16:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Today, AWS announces the preview of database branching for Amazon Aurora PostgreSQL, letting developers and AI coding agents safely test database changes against production data before shipping them. With branching, every developer, agent, and pull request can get its own isolated branch of the production database to run and validate migrations in parallel, without coordinating access to a shared staging environment or queuing behind one another. As AI agents increase the pace of application and — AWS What's New / score: 80 (Aurora PostgreSQLのデータベースブランチング機能)</description>
 </item>
 <item>
 <title>Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning</title>
@@ -117,6 +133,22 @@
 <pubDate>Wed, 02 Dec 2026 15:53:35 +0000</pubDate>
 <category>Publickey</category>
 <description>Amazon Web Services（AWS）は、米ラスベガスで11月30日から開催中の年次イベント「AWS re:Invent 2026」で、マルチクラウドに対応したAIエージェントの発見機能を備える「AWS Continuum for... — Publickey / score: 70 (マルチクラウドでのAIエージェント管理機能)</description>
+</item>
+<item>
+<title>AIと、それを使う企業に勤める身と、サステナビリティと - 層の狭間で</title>
+<link>https://ymrl-dev.hateblo.jp/entry/2026/12/03/000000</link>
+<guid isPermaLink="true">https://ymrl-dev.hateblo.jp/entry/2026/12/03/000000</guid>
+<pubDate>Wed, 02 Dec 2026 15:24:39 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>これはウェブサステナビリティ Advent Calendar 2026 3日目の記事です。「サステナビリティ」というものにどう接するかの考えを書いてみます。 adventar.org AIのない世界にはもう戻れない 昨今、AIのためのデータセンターへの反対運動が起きたりしていて、AIと環境問題は相反するもの、敵対するもののように語られたり... — はてなブックマーク テクノロジー / score: 35 (AIと環境問題に関する個人の考察やエッセイであるため。)</description>
+</item>
+<item>
+<title>Microsoft Copilotへのダメ出しを、次の仕事に活かす仕組みがとてもよかった - Qiita</title>
+<link>https://qiita.com/yuyanz/items/157311f02ee40910fc22</link>
+<guid isPermaLink="true">https://qiita.com/yuyanz/items/157311f02ee40910fc22</guid>
+<pubDate>Wed, 02 Dec 2026 15:22:54 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>はじめに Copilotに日程調整メールを書いてもらう。 ⇒「あ、候補日には曜日も入れてほしい」とダメ出しをする。 ⇒その場では直る。 ⇒次に別のチャットでメールを頼んだ際、また同じことを指摘する。 ・・・面倒ですよね。 これを解決する方法の１つとして、「いいなぁ」と思った記事を検証したので紹介します。 その場の... — はてなブックマーク テクノロジー / score: 50 (AIツールのプロンプト管理の効率化に関する実用的な知見。)</description>
 </item>
 <item>
 <title>iOSアプリを作るならCloudKitは外せない - Lento con forza</title>
@@ -696,11 +728,11 @@
 </item>
 <item>
 <title>Event Report｜『今西勇仁が教える「エフェクターの知りたい知識100」』出版記念トーク・ショー</title>
-<link>https://guitarmagazine.jp/news/2026-1202-imanishi-event/</link>
-<guid isPermaLink="true">https://guitarmagazine.jp/news/2026-1202-imanishi-event/</guid>
+<link>https://guitarmagazine.jp/article/2026-1202-imanishi-event/</link>
+<guid isPermaLink="true">https://guitarmagazine.jp/article/2026-1202-imanishi-event/</guid>
 <pubDate>Wed, 02 Dec 2026 09:00:00 +0000</pubDate>
 <category>ギター・マガジンWEB</category>
-<description>2026年11月19日（木）御茶ノ水Rittor Baseにて、書籍『今西勇仁が教える エフェクターの知りたい知識100』の出版記念イベントが開催された。本記事では、トーク＆質疑応答の模様をご紹介。 — ギター・マガジンWEB / score: 10 (音楽機材のエフェクターに関するイベントレポート)</description>
+<description>2026年11月19日（木）御茶ノ水Rittor Baseにて、書籍『今西勇仁が教える エフェクターの知りたい知識100』の出版記念イベントが開催された。本記事では、トーク＆質疑応答の模様をご紹介。 — ギター・マガジンWEB / score: 10 (技術者コミュニティ向けではなく、音楽・楽器寄りのイベント記事。)</description>
 </item>
 <item>
 <title>プリンターに付属するQRコードがポルノサイトへのリンクになっていたことが判明</title>
@@ -773,38 +805,6 @@
 <pubDate>Wed, 02 Dec 2026 08:01:43 +0000</pubDate>
 <category>Computer Music Japan</category>
 <description>永久保存版！迫真のストリングス・ライブラリ、EastWest「HOLLYWOOD STRINGS 2」が77%OFFとなっています。 さらに、EastWest総帥Doug RogersとNick Phoenixによって制... The post 【Spaces IIとVoices of the Empire(通常合計87,600円相当)プレゼント】永久保存版！迫真のストリングス・ライブラリ、EastWest「HOLLYWOOD STRINGS 2」が77%OFF！ first appeared on Computer Music Japan . — Computer Music Japan / score: 20 (音楽制作ソフトのセール情報のため)</description>
-</item>
-<item>
-<title>ポン・デ・ショコラを雪のようなトッピングで飾ったミスタードーナツ「雪降るポン・デ・ショコラ」2種を食べてみた</title>
-<link>https://gigazine.net/news/20261202-misterdonut-yukifuru-pondechocolat/</link>
-<guid isPermaLink="true">https://gigazine.net/news/20261202-misterdonut-yukifuru-pondechocolat/</guid>
-<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
-<category>GIGAZINE</category>
-<description>ミスタードーナツのポン・デ・ショコラに雪をイメージしたトッピングを施した「雪降るポン・デ・ショコラ」2種が、2026年12月2日(水)に登場しました。雪をイメージした期間限定ポン・デ・ショコラがどのような味になっているのか確かめるべく、実際に買って食べてみました。 続きを読む... — GIGAZINE / score: 10 (新商品のドーナツを食べてみた食レポ記事)</description>
-</item>
-<item>
-<title>Announcing database cluster groups for Amazon Aurora MySQL (Preview)</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/</guid>
-<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Today, AWS announces the preview of database cluster groups for Amazon Aurora MySQL, a new capability to manage multiple database clusters as a group, simplifying operations and scaling while preserving the flexibility and control of independent database clusters. With database cluster group, you can coordinate operations across related database clusters, including rolling minor version upgrades, maintenance, monitoring, and backups that restore them to a consistent point in time, making it easi — AWS What's New / score: 72 (Aurora MySQLのデータベースクラスターグループ機能)</description>
-</item>
-<item>
-<title>AWS Ops Agent adds expertise for networking, AI, FinOps, and architecture</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-adds-domain-expertise/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-adds-domain-expertise/</guid>
-<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>AWS Ops Agent (formerly AWS DevOps Agent) now goes deeper into networking, AI workload operations, FinOps, and Well-Architected optimization. It applies this expertise across chat, investigations, and improvements, without separate tools or setup. For networking (preview), AWS Ops Agent uses automated reasoning to troubleshoot connectivity issues across your accounts and Regions, finds missing or misconfigured firewalls, and recommends ways to improve network resiliency and close monitoring gaps — AWS What's New / score: 75 (AWS Ops Agentの専門領域拡充とアップデート)</description>
-</item>
-<item>
-<title>AWS Ops Agent  adds constellations for cross-team incident response</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-constellations/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-constellations/</guid>
-<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>AWS Ops Agent (formerly known as AWS DevOps Agent) now supports constellations for cross-team incident management. With constellations, AWS Ops Agent coordinates investigations across your teams and applications. It learns relationships between team-specific Agent Spaces and brings the right team's Agent Spaces into cross-team incident investigations. Each team configures and manages their own agent's skills, memories, capabilities, and permissions. When incidents span multiple teams and applica — AWS What's New / score: 70 (AWS Ops Agentのインシデント対応連携機能)</description>
 </item>
 </channel>
 </rss>
