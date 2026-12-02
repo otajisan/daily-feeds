@@ -4,8 +4,16 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Wed, 02 Dec 2026 02:12:06 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 04:10:31 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>[95] 「Google Chrome 158」で“致命的”なもの21件を含む229件の脆弱性修正／Windows/Mac向けの拡張安定版にも151件のセキュリティ修正</title>
+<link>https://forest.watch.impress.co.jp/docs/news/2161111.html</link>
+<guid isPermaLink="true">https://forest.watch.impress.co.jp/docs/news/2161111.html</guid>
+<pubDate>Wed, 02 Dec 2026 03:57:00 +0000</pubDate>
+<category>窓の杜</category>
+<description>米Googleは12月1日（現地時間）、デスクトップ向け「Google Chrome」の安定（Stable）チャネルをアップデートした。Windows/Mac環境にはv158.0.8127.107/.108、Linux環境にはv158.0.8127.107が、今後数日から数週間のうちに展開される。 — 窓の杜 / score: 95 (主要ブラウザの多数の脆弱性を修正する重要アプデ)</description>
+</item>
 <item>
 <title>[95] Upcoming Next.js December Security Release</title>
 <link>https://nextjs.org/blog/upcoming-nextjs-security-release-december-2026</link>
@@ -29,6 +37,22 @@
 <pubDate>Mon, 30 Nov 2026 06:40:00 +0000</pubDate>
 <category>窓の杜</category>
 <description>「Ruby」のパッケージ（gem）を公開・配布するサービス「RubyGems.org」に、リモートコード実行（RCE）の脆弱性が見つかった。11月26日に公開されたセキュリティアドバイザリ「GHSA-7h7w-m82c-x2xg」によると、深刻度はもっとも高い「Critical」、「CVSS 4.0」の基本値は「9.0」と評価されている。 — 窓の杜 / score: 95 (RubyGems.orgに深刻度CriticalのRCE脆弱性)</description>
+</item>
+<item>
+<title>[90] Amazon、1.1兆パラメーターのオープンウェイトAIモデル「Ergo」発表　ベゾス氏も自ら紹介</title>
+<link>https://ascii.jp/elem/000/004/457/4457081/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/457/4457081/?rss</guid>
+<pubDate>Wed, 02 Dec 2026 02:20:00 +0000</pubDate>
+<category>ASCII.jp</category>
+<description>Amazonは12月1日、ソフトウェア開発や企業向けAIエージェント業務を想定した推論モデル「Ergo」を発表した。 — ASCII.jp / score: 90 (大手による大規模AIモデルの発表)</description>
+</item>
+<item>
+<title>[90] 病院Web予約システムに不正アクセス、患者の氏名や予約内容1万2428件漏えいか　富山赤十字病院など</title>
+<link>https://www.itmedia.co.jp/news/article/2612/02/2000003619/</link>
+<guid isPermaLink="true">https://www.itmedia.co.jp/news/article/2612/02/2000003619/</guid>
+<pubDate>Wed, 02 Dec 2026 01:40:41 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>厚木市立病院も、最大のべ2800件の患者の氏名、生年月日、性別、住所、電話番号、メールアドレス、予約希望日時、問診や追加質問への回答、健康状態の登録内容、診察券などの画像が漏えいした可能性があるとしている。 両病院とも、病院の担当職員3人程度の氏名、メールアドレス、ログインIDなども漏えいした可能性があ... — はてなブックマーク テクノロジー / score: 90 (病院Web予約システムの深刻な個人情報漏えい)</description>
 </item>
 <item>
 <title>[90] 「OpenSSL」の修正版が公開、最大16件の脆弱性に対処／12月1日に公表した4件と、11月に公表済みの12件に対応</title>
@@ -119,6 +143,22 @@
 <description>Today, we’re introducing Gemini 4 Neon — Gemini (Google Blog) / score: 88 (Googleの新型モデルGemini 4 Neonの発表)</description>
 </item>
 <item>
+<title>[85] NVIDIAがSpaceXと共同で宇宙データセンター向けのAIコンピューティング基盤「Kyber Galaxy」を発表</title>
+<link>https://gigazine.net/news/20261202-nvidia-space-computing-kyber-galaxy/</link>
+<guid isPermaLink="true">https://gigazine.net/news/20261202-nvidia-space-computing-kyber-galaxy/</guid>
+<pubDate>Wed, 02 Dec 2026 03:23:00 +0000</pubDate>
+<category>GIGAZINE</category>
+<description>NVIDIAが宇宙空間でAIの演算処理を行うためのプラットフォーム「NVIDIA Space Computing」を2026年12月1日に発表しました。プラットフォームの中核となる「NVIDIA Kyber Galaxy」はSpaceXと共同で設計されたもので、AIコンピューティングシステム「Vera Rubin NVL72」を宇宙空間で運用できるようにしたものです。 続きを読む... — GIGAZINE / score: 85 (NVIDIAとSpaceXによる宇宙用AIデータセンター)</description>
+</item>
+<item>
+<title>[85] Amazonが1兆1000億パラメーターのオープンウェイトAIモデル「Ergo」を発表、毎秒2200トークンの高速生成も可能</title>
+<link>https://gigazine.net/news/20261202-amazon-ergo/</link>
+<guid isPermaLink="true">https://gigazine.net/news/20261202-amazon-ergo/</guid>
+<pubDate>Wed, 02 Dec 2026 03:15:00 +0000</pubDate>
+<category>GIGAZINE</category>
+<description>日本時間の2026年12月2日にAmazonがソフトウェア開発やAIエージェントによる業務の自動化に特化したAIモデル「Amazon Ergo」を発表しました。Ergoは1兆1000億個のパラメーターを備えたオープンウェイトモデルで、処理速度とコストパフォーマンスに優れているとのことです。 続きを読む... — GIGAZINE / score: 85 (Amazonの1兆パラメータ超オープンウェイトAIモデル)</description>
+</item>
+<item>
 <title>[85] マイナアプリに脆弱性見つかる。お早めにアプデを！</title>
 <link>https://www.gizmodo.jp/article/2612-mynaportal-app-vulnerability/</link>
 <guid isPermaLink="true">https://www.gizmodo.jp/article/2612-mynaportal-app-vulnerability/</guid>
@@ -146,9 +186,9 @@
 <title>[85] AIコーディングツール「Cursor」が「Grok Build」に、エージェント画面を刷新／ターミナル版はサードパーティーのモデルに対応、「Claude Code」の設定も取り込める</title>
 <link>https://forest.watch.impress.co.jp/docs/news/2160915.html</link>
 <guid isPermaLink="true">https://forest.watch.impress.co.jp/docs/news/2160915.html</guid>
-<pubDate>Tue, 01 Dec 2026 10:29:38 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>AIコーディングツール「Cursor」が「Grok Build」に、エージェント画面を刷新／ターミナル版はサードパーティーのモデルに対応、「Claude Code」の設定も取り込める — はてなブックマーク テクノロジー / score: 85 (Cursorの名称変更と大型アップデート)</description>
+<pubDate>Tue, 01 Dec 2026 09:01:00 +0000</pubDate>
+<category>窓の杜</category>
+<description>米SpaceXSI（SpaceX Super Intelligence）は11月30日（現地時間）、AIコーディングツール「Cursor」の名称を「Grok Build」へ変更すると発表した。同社と「Cursor」のAIコーディング製品を、「Grok Build」という1つの名前にまとめる。 — 窓の杜 / score: 85 (Cursorの名称変更と大型アップデート)</description>
 </item>
 <item>
 <title>[85] ［速報］AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証</title>
@@ -165,14 +205,6 @@
 <pubDate>Tue, 01 Dec 2026 03:19:00 +0000</pubDate>
 <category>GIGAZINE</category>
 <description>Anthropicは2026年11月30日、将来の量子コンピューターによる攻撃にも耐えられると期待されている「格子暗号」に関する複数の理論的な研究成果を公開しました。著名な暗号学者らによって結成された独立検証組織「Cryptography Incident Review Group(CIRG)」も声明を発表し、現時点では実用化されている耐量子計算機暗号の安全性を脅かすものではないとの見解を示しています。 続きを読む... — GIGAZINE / score: 85 (次世代暗号技術の安全性に関する研究成果)</description>
-</item>
-<item>
-<title>[85] iPhoneの公式App Storeで監視用スパイウェアが約半年間も配布されていたことが判明</title>
-<link>https://gigazine.net/news/20261201-malware-in-apple-app-store/</link>
-<guid isPermaLink="true">https://gigazine.net/news/20261201-malware-in-apple-app-store/</guid>
-<pubDate>Tue, 01 Dec 2026 02:30:00 +0000</pubDate>
-<category>GIGAZINE</category>
-<description>AppleはiPhone向けの公式アプリストア「App Store」で配布するアプリを審査し、マルウェアなどからユーザーを保護しています。しかし、イタリアの企業が政府向けに開発したスパイウェアがAppleの審査をすり抜け、約半年間にわたってApp Storeで配布されていたことが判明しました。 続きを読む... — GIGAZINE / score: 85 (公式ストアでのスパイウェア配布は重大なセキュリティ問題)</description>
 </item>
 <item>
 <title>[85] 「Apache OpenOffice 4.1.17」で修正された脆弱性がさらに2件判明／同バージョンでの対処は計15件に、v4.1.16以前を使っているなら早めの更新を</title>
@@ -279,6 +311,14 @@
 <description>Amazon Web Services（AWS）は、米ラスベガスで11月30日から開催中の年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートにおいて、同社CEOのMatt ... — Publickey / score: 82 (AWS主要データ分析基盤の共通クエリ言語採用)</description>
 </item>
 <item>
+<title>[80] AWSがAIエージェントの不正を自動で阻止する「AWS Greenlight」のプレビュー版をリリース</title>
+<link>https://gigazine.net/news/20261202-aws-greenlight/</link>
+<guid isPermaLink="true">https://gigazine.net/news/20261202-aws-greenlight/</guid>
+<pubDate>Wed, 02 Dec 2026 03:42:00 +0000</pubDate>
+<category>GIGAZINE</category>
+<description>Amazonのクラウドコンピューティングサービス「AWS」が、AIエージェントの行動を全て監視して規範を逸脱した動作を抑制するサービス「AWS Greenlight」を発表しました。 続きを読む... — GIGAZINE / score: 80 (AWSによるAIエージェントの不正監視プレビュー版)</description>
+</item>
+<item>
 <title>[80] ［速報］AWS、多数のDuckDBによる大規模分散処理を可能にする「DuckDB Scales」発表</title>
 <link>https://www.publickey1.jp/blog/26/awsduckdbduckdb_scales.html</link>
 <guid isPermaLink="true">https://www.publickey1.jp/blog/26/awsduckdbduckdb_scales.html</guid>
@@ -383,6 +423,22 @@
 <description>Microsoftは2026年11月17日、次期Windows[1]からPowerShell 7を標準搭載すると発表した。同日、Windows PowerShell 5.1を非推奨とした。 — gihyo.jp / score: 80 (PowerShell 7の標準搭載と旧版非推奨化)</description>
 </item>
 <item>
+<title>[75] GitHub、フラグメントを含むリダイレクトURIを2027年2月1日から拒否へ</title>
+<link>https://codezine.jp/article/detail/30543</link>
+<guid isPermaLink="true">https://codezine.jp/article/detail/30543</guid>
+<pubDate>Wed, 02 Dec 2026 02:30:00 +0000</pubDate>
+<category>CodeZine</category>
+<description> — CodeZine / score: 75 (GitHubのリダイレクトURI仕様変更のセキュリティ対応)</description>
+</item>
+<item>
+<title>[75] 情報漏洩の楽天証券、顧客が億円単位の他社移管　新事業延期で成長に影 - 日本経済新聞</title>
+<link>https://www.nikkei.com/article/DGXZQOUB013WW0R01C26A2000000/</link>
+<guid isPermaLink="true">https://www.nikkei.com/article/DGXZQOUB013WW0R01C26A2000000/</guid>
+<pubDate>Tue, 01 Dec 2026 22:16:27 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>不正アクセスによる情報漏洩問題で、楽天証券の事業に影響が出始めた。顧客がライバルのネット証券に資産を移管する動きが相次いでいるほか、新規顧客獲得に向けた「実店舗」の開店も延期した。長期化すれば成長戦略に影を落としかねない。「楽天証券から1件数億円単位の資産移管があった」。あるSBI証券の幹部は明かす... — はてなブックマーク テクノロジー / score: 75 (大手金融系ITでの情報漏洩とビジネスへの深刻な影響)</description>
+</item>
+<item>
 <title>[75] Introducing Laravel Rust | Laravel Blog</title>
 <link>https://laravel.com/blog/introducing-laravel-for-rust</link>
 <guid isPermaLink="true">https://laravel.com/blog/introducing-laravel-for-rust</guid>
@@ -471,22 +527,6 @@
 <description> — CodeZine / score: 75 (シスコとOpenAIによるeBPF基盤OSSの開始)</description>
 </item>
 <item>
-<title>[75] Amazon EBS announces Adaptive Volumes that charge for the storage you use, not the volume size you provision - AWS</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes/</guid>
-<pubDate>Tue, 01 Dec 2026 06:22:06 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>Amazon EBS announces Adaptive Volumes that charge for the storage you use, not the volume size you provision - AWS 88% of agent pilots stall. Learn what the rest do differently — はてなブックマーク テクノロジー / score: 75 (AWS EBSの従量課金制ストレージの新機能提供)</description>
-</item>
-<item>
-<title>[75] Amazon EBS now supports multi-Availability Zone volumes - AWS</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes/</guid>
-<pubDate>Tue, 01 Dec 2026 05:54:41 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>Amazon EBS now supports multi-Availability Zone volumes - AWS 88% of agent pilots stall. Learn what the rest do differently — はてなブックマーク テクノロジー / score: 75 (AWS EBSのマルチAZ対応による可用性向上)</description>
-</item>
-<item>
 <title>[75] OpenAIが超知能の能力に見直し可能な上限を提案、Anthropic CEOは再帰的自己改善の待機期間を法律で定める案を示す</title>
 <link>https://gihyo.jp/article/2026/11/openai-anthropic-ai-development-limits?utm_source=feed</link>
 <guid isPermaLink="true">https://gihyo.jp/article/2026/11/openai-anthropic-ai-development-limits?utm_source=feed</guid>
@@ -511,20 +551,28 @@
 <description> — CodeZine / score: 75 (LINEプラットフォームのネットワーク障害)</description>
 </item>
 <item>
-<title>[75] OpenAIのサム・アルトマンCEOが「人類は高性能AIがどれだけ賢くなれるか決める必要がある」「AI開発に共通の制限基準を設ける必要がある」とする声明を発表</title>
-<link>https://gigazine.net/news/20261201-openai-ai-control/</link>
-<guid isPermaLink="true">https://gigazine.net/news/20261201-openai-ai-control/</guid>
-<pubDate>Tue, 01 Dec 2026 02:25:00 +0000</pubDate>
-<category>GIGAZINE</category>
-<description>OpenAIのサム・アルトマンCEOとグレッグ・ブロックマン社長が連名で「People must remain in control of the future(人類は未来をコントロールし続けるべきだ)」と題した声明を発表しました。 続きを読む... — GIGAZINE / score: 75 (OpenAIトップによるAI開発の統制に関する重要声明)</description>
-</item>
-<item>
 <title>[75] Java Next - From Valhalla to Leyden, from Babylon to Panama, from Amber to Detroit</title>
 <link>https://inside.java/2026/12/01/devoxxbelgium-java-next/</link>
 <guid isPermaLink="true">https://inside.java/2026/12/01/devoxxbelgium-java-next/</guid>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <category>Inside Java</category>
 <description>Explore how Valhalla, Leyden, Babylon, Panama, Amber, Loom, and Detroit are shaping Java's future through language, runtime, and interoperability improvements. — Inside Java / score: 75 (Javaの将来を担う各プロジェクトの動向)</description>
+</item>
+<item>
+<title>[75] Amazon EBS announces Adaptive Volumes that charge for the storage you use, not the volume size you provision</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes</guid>
+<pubDate>Mon, 30 Nov 2026 17:01:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Amazon EBS announces Adaptive Volumes, the only cloud block storage that charges for the data stored on each volume, not the size you provision. Now you can size an Adaptive Volume for future growth without paying for unused storage and spend less time resizing volumes and moving data to lower-cost storage. When you migrate from on-premises you can keep your existing volume sizes without paying for unused storage. Adaptive Volumes are available for both the General Purpose and Provisioned IOPS v — AWS What's New / score: 75 (AWS EBSの従量課金制ストレージの新機能提供)</description>
+</item>
+<item>
+<title>[75] Amazon EBS now supports multi-Availability Zone volumes</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes</guid>
+<pubDate>Mon, 30 Nov 2026 16:45:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Amazon EBS now supports multi-Availability Zone volumes for increased resilience within a Region. EBS has always replicated your data within a single-Availability Zone (AZ) and now with multi-AZ volumes your data is synchronously written across two independent Availability Zones, increasing availability and durability. For gp3 and io2, your data stays available through planned application downtime and unexpected events without you having to build and manage your own cross-AZ replication. You can — AWS What's New / score: 75 (AWS EBSのマルチAZ対応による可用性向上)</description>
 </item>
 <item>
 <title>[75] 本番環境に入れるAWSセキュリティ対策6選と、導入前にチームで決めておくこと</title>
@@ -597,14 +645,6 @@
 <pubDate>Fri, 27 Nov 2026 05:29:00 +0000</pubDate>
 <category>窓の杜</category>
 <description>米Microsoftは11月24日（現地時間）、「.NET」向けの新しいドキュメント抽出ライブラリ「DocumentExtractionClient」をプレビュー公開した（「Microsoft.Extensions.DocumentExtraction」パッケージ）。PDFファイル、画像ファイル、スキャンしたドキュメント、「Microsoft Office」ドキュメントなどから、“構造化コンテンツ”（structured content）を取り出すための共通APIだ。 — 窓の杜 / score: 75 (Microsoftによる.NET向けAIドキュメント抽出APIのプレビュー公開)</description>
-</item>
-<item>
-<title>[75] 「Telnet Client」（telnet.exe）が非推奨に ～将来のWindowsリリースで削除へ／リモートコンピューターと通信するOSのオプション機能</title>
-<link>https://forest.watch.impress.co.jp/docs/news/2159560.html</link>
-<guid isPermaLink="true">https://forest.watch.impress.co.jp/docs/news/2159560.html</guid>
-<pubDate>Thu, 26 Nov 2026 09:11:00 +0000</pubDate>
-<category>窓の杜</category>
-<description>Windowsに付属するコマンドラインツール「Telnet Client」（telnet.exe）が非推奨になるとのこと。米Microsoftが11月25日（現地時間）、自社のドキュメントサイト「Microsoft Learn」で明らかにした。 — 窓の杜 / score: 75 (WindowsのTelnetクライアントが非推奨に)</description>
 </item>
 <item>
 <title>[75] MCPに新機能「Skills over MCP」登場。ツールとの接続だけでなく使い方のスキルもMCP経由で提供</title>
@@ -765,46 +805,6 @@
 <pubDate>Tue, 01 Dec 2026 17:01:46 +0000</pubDate>
 <category>Google DeepMind</category>
 <description> — Google DeepMind / score: 70 (がん研究を加速する細胞応答予測AIモデルの発表)</description>
-</item>
-<item>
-<title>[70] Turn unstructured data into structured SQL insights with BigQuery AI.AGG (now GA)</title>
-<link>https://cloud.google.com/blog/products/data-analytics/extract-structured-insights-from-across-entire-tables-of-unstructured-data-with-bigquery-ai/</link>
-<guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/extract-structured-insights-from-across-entire-tables-of-unstructured-data-with-bigquery-ai/</guid>
-<pubDate>Tue, 01 Dec 2026 17:00:00 +0000</pubDate>
-<category>Google Cloud Blog</category>
-<description>Since we first introduced AI.AGG() in Preview , data teams have used it to synthesize millions of rows of unstructured text and multimodal data directly in SQL, from distilling product feedback to investigating application logs. The AI.AGG() function in BigQuery recently reached general availability (GA). Alongside the GA release, we also rolled out one of the most requested capabilities from our preview users: custom structured output support . Combined with BigQuery's new token-based cost mana — Google Cloud Blog / score: 70 (非構造化データをSQLで扱うBigQuery AI.AGGがGA)</description>
-</item>
-<item>
-<title>[70] Accurate scientific data curation and citation verification with Google Antigravity</title>
-<link>https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/</link>
-<guid isPermaLink="true">https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/</guid>
-<pubDate>Tue, 01 Dec 2026 16:58:29 +0000</pubDate>
-<category>Google DeepMind</category>
-<description>New Scientific Literature customizations to turn papers into datasets and verified manuscripts. — Google DeepMind / score: 70 (科学データのキュレーション自動化に関するツール発表)</description>
-</item>
-<item>
-<title>[70] AWS is making a higher standard of security possible</title>
-<link>https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/</link>
-<guid isPermaLink="true">https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/</guid>
-<pubDate>Tue, 01 Dec 2026 16:32:44 +0000</pubDate>
-<category>AWS News Blog</category>
-<description>At AWS re:Invent, AWS expanded AWS Continuum with new capabilities for software supply chain, threats, and agents, launched AWS Assurance, and added AWS WAF and Certificate Manager features, helping security teams use AI to set a higher standard of security. — AWS News Blog / score: 70 (AWSのセキュリティ機能拡充に関する発表まとめ)</description>
-</item>
-<item>
-<title>[70] Amazon Bedrock AgentCore adds cost visibility for every agent and fleet, plus lower-cost evaluations</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/</guid>
-<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Today at AWS re:Invent, AWS announced new cost visibility capabilities for Amazon Bedrock AgentCore, helping organizations monitor, allocate, and optimize AI agent spending at scale. Unlike traditional applications, AI agents dynamically select models, invoke tools, and execute multi-step workflows, making costs difficult to predict. AgentCore now provides near-real-time cost estimates across agents, sessions, and AWS accounts, helping teams manage spending as they scale from pilot to production — AWS What's New / score: 70 (Bedrock AgentCoreのコスト可視化機能の追加)</description>
-</item>
-<item>
-<title>[70] Amazon Athena powered by DuckDB, now available in preview</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb</guid>
-<pubDate>Tue, 01 Dec 2026 14:59:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Amazon Athena powered by DuckDB, now in preview, brings the speed and simplicity of DuckDB, the open-source analytical database, to Athena’s serverless, fully managed query service. Queries now run up to 2x faster and cost up to 50% less on large datasets compared to Athena version 3. Athena can spread a single query across many nodes, returning results in seconds on tens of terabytes of data. AI agents often run many exploratory queries before they answer a single question. With Athena powered  — AWS What's New / score: 70 (AthenaでDuckDBが利用可能になり高速化)</description>
 </item>
 </channel>
 </rss>
