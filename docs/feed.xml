@@ -4,8 +4,96 @@
 <title>daily-feeds</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Wed, 02 Dec 2026 16:08:46 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 18:10:12 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Native Languages in Next.js</title>
+<link>https://nextjs.org/blog/native-languages-in-nextjs</link>
+<guid isPermaLink="true">https://nextjs.org/blog/native-languages-in-nextjs</guid>
+<pubDate>Wed, 02 Dec 2026 18:00:01 +0000</pubDate>
+<category>Next.js Blog</category>
+<description>Next.js 16.5 introduces experimental Go support with route.go, alongside the first phase of rewriting the next start server in Go. — Next.js Blog / score: 85 (Next.js 16.5でのGo言語サポート実験)</description>
+</item>
+<item>
+<title>Next.js 16.5</title>
+<link>https://nextjs.org/blog/next-16-5</link>
+<guid isPermaLink="true">https://nextjs.org/blog/next-16-5</guid>
+<pubDate>Wed, 02 Dec 2026 18:00:00 +0000</pubDate>
+<category>Next.js Blog</category>
+<description>Next.js 16.5 brings faster Turbopack builds, cross-deployment caching, Go Route Handlers, and more. — Next.js Blog / score: 88 (主要フレームワークNext.js 16.5のリリース)</description>
+</item>
+<item>
+<title>Introducing Gemini 4 Live and Gemini 4 Live Translate</title>
+<link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/</link>
+<guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/</guid>
+<pubDate>Wed, 02 Dec 2026 17:00:00 +0000</pubDate>
+<category>Gemini (Google Blog)</category>
+<description>Gemini 4 Live and Gemini 4 Live Translate bring faster audio and live translation, 2,000+ voices, proactive video, and intelligent eyewear. — Gemini (Google Blog) / score: 90 (Gemini 4 Liveの音声と翻訳機能の紹介)</description>
+</item>
+<item>
+<title>Built for enterprise reliability: Inside Google's self-healing global network for the AI era</title>
+<link>https://cloud.google.com/blog/products/networking/inside-googles-self-healing-global-network-for-the-ai-era/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/products/networking/inside-googles-self-healing-global-network-for-the-ai-era/</guid>
+<pubDate>Wed, 02 Dec 2026 17:00:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>At Google, we like to describe our network backbone as self-healing: In the event of an outage or performance degradation, there are several layers of the network stack that all contribute to righting the ship. But for enterprise architects migrating mission-critical workloads, the cloud provider's network can sometimes feel like a "black box." When planning complex failover designs or evaluating how the infrastructure handles industry outages, the question is always: How does Google's built-in  — Google Cloud Blog / score: 45 (GoogleのAI向けネットワークバックボーンの解説)</description>
+</item>
+<item>
+<title>How Confidential Agents can help you achieve continuous compliance</title>
+<link>https://cloud.google.com/blog/products/identity-security/how-confidential-agents-can-help-you-achieve-continuous-compliance/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/how-confidential-agents-can-help-you-achieve-continuous-compliance/</guid>
+<pubDate>Wed, 02 Dec 2026 17:00:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>Agents can help turn compliance regulation reviews and background checks into operational reality. They can help slash auditing costs and accelerate time-to-market, but they also introduce a security paradox: How do you trust an agent with sensitive data without exposing it to the host infrastructure, the model provider, or a malicious actor? To defend data against compromise, at Google Cloud we believe that security boundaries should be rooted in silicon. We combine hardware-enforced trusted ex — Google Cloud Blog / score: 50 (コンプライアンス自動化とセキュリティの紹介)</description>
+</item>
+<item>
+<title>How Google Cloud partners build live Gemini demos in under 15 minutes</title>
+<link>https://cloud.google.com/blog/topics/partners/how-google-cloud-partners-cut-demo-prep-to-minutes/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/topics/partners/how-google-cloud-partners-cut-demo-prep-to-minutes/</guid>
+<pubDate>Wed, 02 Dec 2026 17:00:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>Technology evaluations are changing. With the speed at which AI can deliver working prototypes, sellers that demonstrate real results to customers earlier in the sales cycle have an advantage. The open-source demo generator for Gemini helps our partners deliver this, automating custom Google Cloud demo builds end to end in minutes. How partners are putting the demo generator for Gemini to work Google Cloud partners are already using the demo generator to accelerate proof of value and move custom — Google Cloud Blog / score: 40 (Geminiを活用したデモ作成のプロモーション)</description>
+</item>
+<item>
+<title>Announcing Conversational Analytics for Bigtable and Firestore</title>
+<link>https://cloud.google.com/blog/products/databases/conversational-analytics-for-bigtable--firestore-on-google-cloud/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/products/databases/conversational-analytics-for-bigtable--firestore-on-google-cloud/</guid>
+<pubDate>Wed, 02 Dec 2026 17:00:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>Modern AI workflows demand instant access to operational data. Earlier this year, Google Cloud announced Conversational Analytics in Google Data Cloud , bringing autonomous data agents and natural language exploration to AlloyDB for PostgreSQL , BigQuery , Cloud SQL (MySQL and PostgreSQL), Looker, and Spanner . Today, we are expanding conversational analytics to Google's cloud-native, non-relational database services: Bigtable and Firestore . Available in preview for Bigtable and Firestore , the — Google Cloud Blog / score: 60 (Bigtable等の会話型アナリティクス機能発表)</description>
+</item>
+<item>
+<title>How Google Cloud uses AI to diagnose and repair data center hardware faster</title>
+<link>https://cloud.google.com/blog/topics/ai-infrastructure/how-google-cloud-uses-ai-to-diagnose-and-repair-hardware-faster/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/topics/ai-infrastructure/how-google-cloud-uses-ai-to-diagnose-and-repair-hardware-faster/</guid>
+<pubDate>Wed, 02 Dec 2026 17:00:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>Google is expanding its machine learning (ML) compute fleet at a historic pace across Cloud TPUs and NVIDIA GPUs. Before each new cluster goes live, teams assemble thousands of machines and run every server tray through Quality Assurance (QA) stress tests.Every machine must pass QA before the cluster is handed to the customer. Quickly fixing the small fraction of complex multi-part faults accelerates how fast new capacity comes online. Fast diagnosis is equally important once a cluster of machin — Google Cloud Blog / score: 55 (AIを活用したデータセンター保守の効率化)</description>
+</item>
+<item>
+<title>AWS helps agents do more with your data</title>
+<link>https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/</link>
+<guid isPermaLink="true">https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/</guid>
+<pubDate>Wed, 02 Dec 2026 16:31:02 +0000</pubDate>
+<category>AWS News Blog</category>
+<description>New AWS innovations, including Amazon Athena powered by DuckDB, Aurora PostgreSQL integration with S3 Tables, new Aurora capabilities and AWS Context, help AI agents explore business data economically, accurately and at scale. — AWS News Blog / score: 80 (AIエージェントのデータ活用を支援する新機能群)</description>
+</item>
+<item>
+<title>AWS Ops Agent code change risk analysis is now generally available</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/</guid>
+<pubDate>Wed, 02 Dec 2026 16:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>AWS Ops Agent (formerly DevOps Agent) code change risk analysis is now generally available. It reviews code changes for production risks before they are deployed, using the code dependencies and application topology that AWS Ops Agent learns from your connected repositories and environments. You can request an analysis through custom agents, chat, or webhooks, or turn on automatic pull request analysis for your developers' code repositories. Code change risk analysis uses production intelligence — AWS What's New / score: 75 (AWS Ops Agentのリスク分析機能が一般提供開始)</description>
+</item>
+<item>
+<title>Announcing database branching for Amazon Aurora PostgreSQL (Preview)</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/</guid>
+<pubDate>Wed, 02 Dec 2026 16:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Today, AWS announces the preview of database branching for Amazon Aurora PostgreSQL, letting developers and AI coding agents safely test database changes against production data before shipping them. With branching, every developer, agent, and pull request can get its own isolated branch of the production database to run and validate migrations in parallel, without coordinating access to a shared staging environment or queuing behind one another. As AI agents increase the pace of application and — AWS What's New / score: 80 (Aurora PostgreSQLのデータベースブランチング機能)</description>
+</item>
 <item>
 <title>Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning</title>
 <link>https://huggingface.co/blog/allenai/molmoweb2</link>
@@ -29,6 +117,14 @@
 <pubDate>Wed, 02 Dec 2026 15:53:35 +0000</pubDate>
 <category>Publickey</category>
 <description>Amazon Web Services（AWS）は、米ラスベガスで11月30日から開催中の年次イベント「AWS re:Invent 2026」で、マルチクラウドに対応したAIエージェントの発見機能を備える「AWS Continuum for... — Publickey / score: 70 (マルチクラウドでのAIエージェント管理機能)</description>
+</item>
+<item>
+<title>iOSアプリを作るならCloudKitは外せない - Lento con forza</title>
+<link>https://kouki.hatenadiary.com/entry/2026/12/03/001136</link>
+<guid isPermaLink="true">https://kouki.hatenadiary.com/entry/2026/12/03/001136</guid>
+<pubDate>Wed, 02 Dec 2026 15:18:14 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>これはkouki_dan ひとりアドベントカレンダー3日目の記事です。 p.hatena.ne.jp 僕はAppleファンエンジニアとして、よくiOSアプリを作っています。今年はたくさんリリースすることを目標にやってきていて、1日目に紹介した今年リリースしてきたサービスのうち、2/3はiOSアプリでした。 そんなiOSアプリ開発ですが、デベ... — はてなブックマーク テクノロジー / score: 35 (個人開発のCloudKit活用体験記)</description>
 </item>
 <item>
 <title>EVA-Bench Goes Multilingual: What English Scores Don't Tell You</title>
@@ -207,6 +303,14 @@
 <description>二要素認証に必要なワンタイムパスワードを生成するアプリにはさまざまなものがありますが、無料かつアカウント登録不要で利用できるiOS対応アプリは限られています。オープンソースの二要素認証アプリ「Ente Auth」はアカウントを作成せずに利用できるほか、Face IDやパスワードによるアプリのロック、認証データの暗号化バックアップ、他の認証アプリからのデータ移行にも対応しているとのことなので、実際にiPhoneで使ってみました。 続きを読む... — GIGAZINE / score: 60 (高機能な無料認証アプリEnte Authの紹介)</description>
 </item>
 <item>
+<title>Simplify your network operations with AWS Ops Agent for networking, now available in preview</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-AWS-ops-agent-for-networking-preview/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-AWS-ops-agent-for-networking-preview/</guid>
+<pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Today, AWS announces the preview of AWS Ops Agent for networking, an AWS networking specialist in AWS Ops Agent that helps you troubleshoot connectivity, strengthen network security, and improve network resiliency across all your accounts and Regions. It quickly gives you accurate, verified answers to networking questions, at the scale of your entire network, so they can resolve issues faster and prevent future ones. Until now, AWS Ops Agent answered networking questions by gathering resource co — AWS What's New / score: 70 (ネットワーク運用向けAWS Ops Agentのプレビュー)</description>
+</item>
+<item>
 <title>発売1週間前「レイトン教授と蒸気の新世界」Switch 2版が14％オフ！ 再起動する英国紳士のナゾ解きアドベンチャー</title>
 <link>https://ascii.jp/elem/000/004/457/4457363/?rss</link>
 <guid isPermaLink="true">https://ascii.jp/elem/000/004/457/4457363/?rss</guid>
@@ -253,6 +357,14 @@
 <pubDate>Wed, 02 Dec 2026 11:30:00 +0000</pubDate>
 <category>ギズモード・ジャパン</category>
 <description>2021年に休止したナイキとアンダーカバーのコラボブランドGYAKUSOUが再始動し、2026年12月3日から順次発売される。 — ギズモード・ジャパン / score: 10 (アパレルブランドの再始動であり技術的要素がないため)</description>
+</item>
+<item>
+<title>SAAに合格してからAWS SimuLearnをやったら、資格勉強の前にやっておけばよかったと後悔した話 - Qiita</title>
+<link>https://qiita.com/keikeigo/items/82c5ee9c9235c9d85b0a?utm_campaign=post_article&amp;utm_medium=twitter&amp;utm_source=twitter_share</link>
+<guid isPermaLink="true">https://qiita.com/keikeigo/items/82c5ee9c9235c9d85b0a?utm_campaign=post_article&amp;utm_medium=twitter&amp;utm_source=twitter_share</guid>
+<pubDate>Wed, 02 Dec 2026 11:28:11 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>Deleted articles cannot be recovered. Draft of this article would be also deleted. Are you sure you want to delete this article? はじめに 先日、AWS Certified Solutions Architect - Associate（SAA）に合格しました。 その後、AWSの学習教材である「AWS SimuLearn」に取り組み始め、クラウドプラクティショナ... — はてなブックマーク テクノロジー / score: 30 (AWS資格試験の体験談と学習の振り返り)</description>
 </item>
 <item>
 <title>au「つながる大感謝祭」iPhone Duo最大2.75万円引き</title>
@@ -615,6 +727,14 @@
 <description>人気フレームワーク「Laravel」にRust版が登場、PHP版の18倍のスループット／型システムを生かした安全な設計。AI時代の開発も見据える — はてなブックマーク テクノロジー / score: 85 (LaravelのRust版登場という重大な技術トピック)</description>
 </item>
 <item>
+<title>AWS Ops Agent for FinOps (Preview. Formerly known as AWS FinOps Agent) now works across your AWS Organization</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-finops/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-finops/</guid>
+<pubDate>Wed, 02 Dec 2026 08:24:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>AWS Ops Agent for FinOps (preview) investigates cost anomalies, answers cost questions and runs recurring cost reports for FinOps and finance teams. You can now set up one agent for your whole AWS Organization from your management account or a delegated administrator account. It gets read-only access to cost and usage data across your member accounts, plus Amazon CloudWatch metrics and AWS CloudTrail activity for investigations. The agent can also answer questions in natural language from your A — AWS What's New / score: 70 (FinOps向けAWS Ops Agentの機能拡張プレビュー)</description>
+</item>
+<item>
 <title>iCloud+は家族共有で安くなる？4人でも高くなる契約を試算</title>
 <link>https://iphone-mania.jp/apple-609479/</link>
 <guid isPermaLink="true">https://iphone-mania.jp/apple-609479/</guid>
@@ -663,148 +783,28 @@
 <description>ミスタードーナツのポン・デ・ショコラに雪をイメージしたトッピングを施した「雪降るポン・デ・ショコラ」2種が、2026年12月2日(水)に登場しました。雪をイメージした期間限定ポン・デ・ショコラがどのような味になっているのか確かめるべく、実際に買って食べてみました。 続きを読む... — GIGAZINE / score: 10 (新商品のドーナツを食べてみた食レポ記事)</description>
 </item>
 <item>
-<title>December 02, 2026</title>
-<link>https://docs.cloud.google.com/release-notes#December_02_2026</link>
-<guid isPermaLink="true">https://docs.cloud.google.com/release-notes#December_02_2026</guid>
+<title>Announcing database cluster groups for Amazon Aurora MySQL (Preview)</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/</guid>
 <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
-<category>Google Cloud リリースノート</category>
-<description>API Gateway Feature API Gateway agent skills API Gateway agent skills are available in the public google/skills repository: api-gateway-openapi-spec-authoring , api-gateway-backend-security-and-rate-limiting , api-gateway-mcp-server , and api-gateway-troubleshooting . AI coding agents that use these skills can help you write OpenAPI documents for API Gateway, require API keys or JSON Web Tokens (JWTs), set quotas, expose your REST APIs as Model Context Protocol (MCP) tools (Preview), and trouble — Google Cloud リリースノート / score: 35 (Google Cloud CLIの定例バグ修正)</description>
+<category>AWS What's New</category>
+<description>Today, AWS announces the preview of database cluster groups for Amazon Aurora MySQL, a new capability to manage multiple database clusters as a group, simplifying operations and scaling while preserving the flexibility and control of independent database clusters. With database cluster group, you can coordinate operations across related database clusters, including rolling minor version upgrades, maintenance, monitoring, and backups that restore them to a consistent point in time, making it easi — AWS What's New / score: 72 (Aurora MySQLのデータベースクラスターグループ機能)</description>
 </item>
 <item>
-<title>編集部員はどう使う？ 多機能ワークチェアが、散らかったデスクと腰を救う</title>
-<link>https://www.gizmodo.jp/article/2612-pro-w930-work-chair-review_editor/</link>
-<guid isPermaLink="true">https://www.gizmodo.jp/article/2612-pro-w930-work-chair-review_editor/</guid>
+<title>AWS Ops Agent adds expertise for networking, AI, FinOps, and architecture</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-adds-domain-expertise/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-adds-domain-expertise/</guid>
 <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
-<category>ギズモード・ジャパン</category>
-<description>GIZMARTで発売中の多機能ワークチェアPro-W930をギズモード編集部員4名が体験。高さや角度が調整できるアームレストやランバーサポート、最大145度のリクライニングを活用し、それぞれの作業環境に合わせてデスク周りを整理する方法を語ります。 — ギズモード・ジャパン / score: 20 (一般的なワークチェアの紹介記事のため)</description>
+<category>AWS What's New</category>
+<description>AWS Ops Agent (formerly AWS DevOps Agent) now goes deeper into networking, AI workload operations, FinOps, and Well-Architected optimization. It applies this expertise across chat, investigations, and improvements, without separate tools or setup. For networking (preview), AWS Ops Agent uses automated reasoning to troubleshoot connectivity issues across your accounts and Regions, finds missing or misconfigured firewalls, and recommends ways to improve network resiliency and close monitoring gaps — AWS What's New / score: 75 (AWS Ops Agentの専門領域拡充とアップデート)</description>
 </item>
 <item>
-<title>アプリがすべて生成されるOS。AIはついにOSそのものを変えてしまった</title>
-<link>https://wirelesswire.jp/2026/12/95023/</link>
-<guid isPermaLink="true">https://wirelesswire.jp/2026/12/95023/</guid>
-<pubDate>Wed, 02 Dec 2026 07:37:22 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>コンピュータを買ったら、まず何をするか。 必要なアプリケーションをインストールする。 考えてみれば、筆者がコンピュータを使い始めてから何十年もの間、この行為はほとんど変わっていない。フロッピーディスクがCD-ROMになり、DVDになり、インターネットからのダウンロードになり、やがてApp Storeになった。 しかし... — はてなブックマーク テクノロジー / score: 65 (AIがOS構造に与える影響についての考察)</description>
-</item>
-<item>
-<title>Laravel、Rust向けWebフレームワーク「Laravel Rust」のベータ版を公開 | gihyo.jp</title>
-<link>https://gihyo.jp/article/2026/12/laravel-rust</link>
-<guid isPermaLink="true">https://gihyo.jp/article/2026/12/laravel-rust</guid>
-<pubDate>Wed, 02 Dec 2026 07:14:09 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>Laravel⁠⁠、Rust向けWebフレームワーク「Laravel Rust」のベータ版を公開 Laravelは2026年12月1日、Rust向けのWebフレームワーク「Laravel Rust」のベータ版を公開した。ルーティングや認証、データベース操作、バックグラウンド処理用のキューなど、PHP版の機能の大半を備える。APIはRustの書き方にあわせて設計されて... — はてなブックマーク テクノロジー / score: 80 (Rust向けWebフレームワークのベータ版公開)</description>
-</item>
-<item>
-<title>「GitHub」への非公開脆弱性報告が急増、トリアージが追いつかず／2026年は8月までで前年の8.4倍に、未対応は4万件超で全体の37.6％に</title>
-<link>https://forest.watch.impress.co.jp/docs/news/2161158.html</link>
-<guid isPermaLink="true">https://forest.watch.impress.co.jp/docs/news/2161158.html</guid>
-<pubDate>Wed, 02 Dec 2026 07:13:00 +0000</pubDate>
-<category>窓の杜</category>
-<description>米GitHubは11月30日（現地時間）、非公開で脆弱性を報告できる機能「Private vulnerability reporting」（PVR）の利用状況を公式ブログで明らかにした。寄せられる報告が急増しており、メンテナー側の対応が追いついていない現状が浮き彫りになっている。 — 窓の杜 / score: 90 (GitHubへの脆弱性報告急増とトリアージ遅延)</description>
-</item>
-<item>
-<title>Waymoが車載自動運転システムとしてAMDの組み込みx86プロセッサを採用、センサーデータ処理支援で複数年契約を締​​結</title>
-<link>https://gigazine.net/news/20261202-waymo-amd-power-autonomous-driving-compute-scale/</link>
-<guid isPermaLink="true">https://gigazine.net/news/20261202-waymo-amd-power-autonomous-driving-compute-scale/</guid>
-<pubDate>Wed, 02 Dec 2026 07:06:00 +0000</pubDate>
-<category>GIGAZINE</category>
-<description>現地時間の2026年12月1日、Waymoが自動運転配車サービスをより多くの利用者・都市・走行環境に広げるため、自動運転車両プラットフォームの主要機能を担うプロセッサとして、AMDの高性能で電力効率に優れた組み込み向けx86プロセッサを採用したことを発表しました。 続きを読む... — GIGAZINE / score: 65 (Waymoが自動運転用にAMDプロセッサを採用)</description>
-</item>
-<item>
-<title>Azure Developer CLI、Microsoft Foundry拡張機能が一般提供に</title>
-<link>https://codezine.jp/article/detail/30546</link>
-<guid isPermaLink="true">https://codezine.jp/article/detail/30546</guid>
-<pubDate>Wed, 02 Dec 2026 07:00:00 +0000</pubDate>
-<category>CodeZine</category>
-<description> — CodeZine / score: 40 (Azure Developer CLI拡張機能の一般提供)</description>
-</item>
-<item>
-<title>候補となる治療法に対する細胞の反応を予測するオープンウェイトAIモデル「CellGemma」をGoogle DeepMindがリリース、甲状腺がん細胞の除去に成功</title>
-<link>https://gigazine.net/news/20261202-google-deepmind-cellgemma/</link>
-<guid isPermaLink="true">https://gigazine.net/news/20261202-google-deepmind-cellgemma/</guid>
-<pubDate>Wed, 02 Dec 2026 06:51:00 +0000</pubDate>
-<category>GIGAZINE</category>
-<description>Google DeepMindが、AIによって細胞の反応を予測する「CellGemma」を発表しました。Hugging Faceからダウンロードできます。 続きを読む... — GIGAZINE / score: 75 (Google DeepMindの細胞反応予測AIモデル)</description>
-</item>
-<item>
-<title>【12/2まで】最強のインテリジェントオートEQ、Soundtheory「Gullfoss」が50％OFF！</title>
-<link>https://computermusic.jp/2026/12/soundtheory-gullfoss/</link>
-<guid isPermaLink="true">https://computermusic.jp/2026/12/soundtheory-gullfoss/</guid>
-<pubDate>Wed, 02 Dec 2026 06:50:21 +0000</pubDate>
-<category>Computer Music Japan</category>
-<description>最強のインテリジェントオートEQ、Soundtheory「Gullfoss」が50％OFFとなっています。 Gullfoss 参考記事 : 元祖オートEQ！使い方・機能を徹底深掘り！Soundtheory Gullfos... The post 【12/2まで】最強のインテリジェントオートEQ、Soundtheory「Gullfoss」が50％OFF！ first appeared on Computer Music Japan . — Computer Music Japan / score: 20 (プラグイン製品のセール情報のため)</description>
-</item>
-<item>
-<title>ビューカード会員の個人情報4838件漏えい　会員サイト「VIEW's NET」に不正アクセス、サービス停止</title>
-<link>https://www.itmedia.co.jp/news/article/2612/02/2000003639/</link>
-<guid isPermaLink="true">https://www.itmedia.co.jp/news/article/2612/02/2000003639/</guid>
-<pubDate>Wed, 02 Dec 2026 06:45:23 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>JR東日本グループのクレジットカード「ビューカード」を発行するビューカードは12月2日、会員サイト「VIEW's NET」が外部から不正アクセスを受け、顧客の氏名など個人情報4838件が漏えいしたと発表した。 VIEW's NETとビューカードアプリのサービスは一時停止しており、利用者からは「引き落とし額が分からなくて困って... — はてなブックマーク テクノロジー / score: 85 (クレジットカード会員サイトの不正アクセスと個人情報漏えい)</description>
-</item>
-<item>
-<title>iPhone17 Pro Maxの新品がAmazonブラックフライデーで販売中</title>
-<link>https://iphone-mania.jp/sale-609474/</link>
-<guid isPermaLink="true">https://iphone-mania.jp/sale-609474/</guid>
-<pubDate>Wed, 02 Dec 2026 06:35:07 +0000</pubDate>
-<category>iPhone Mania</category>
-<description>Amazonが2026年12月7日まで開催しているブラックフライデーで、iPhone17 Pro Maxの新品が割引価格で販売されています。iPhone17シリーズのApple認定整備済製品はまだ販売されていませんので、 […] — iPhone Mania / score: 15 (ECサイトのセールにおける端末の販売情報)</description>
-</item>
-<item>
-<title>スマホだってぐっすり寝たい。着せ替えが楽しめるお布団型MagSafeモバイルバッテリー</title>
-<link>https://www.gizmodo.jp/article/2612-hobonichi-pocke-magsafe-battery/</link>
-<guid isPermaLink="true">https://www.gizmodo.jp/article/2612-hobonichi-pocke-magsafe-battery/</guid>
-<pubDate>Wed, 02 Dec 2026 06:30:00 +0000</pubDate>
-<category>ギズモード・ジャパン</category>
-<description>ほぼ日が12月1日に発売したMagSafeモバイルバッテリー「POCKé」は、準固体電池採用のタフなヤツ。だけど着せ替えもできるかわいいところも。 — ギズモード・ジャパン / score: 25 (モバイルバッテリーの新製品紹介のため)</description>
-</item>
-<item>
-<title>“過去”を遡れるタスクマネージャー「AppControl」がv2.0に、ネットワーク監視を追加／有償の「Pro」「Pro+」プランを新設も、個人・非商用なら無償提供を継続</title>
-<link>https://forest.watch.impress.co.jp/docs/news/2161131.html</link>
-<guid isPermaLink="true">https://forest.watch.impress.co.jp/docs/news/2161131.html</guid>
-<pubDate>Wed, 02 Dec 2026 06:19:00 +0000</pubDate>
-<category>窓の杜</category>
-<description>米AppControl Labsは12月1日（現地時間）、「AppControl 2.0」をリリースした。初のメジャーバージョンアップで、同社は「これまでで最大のアップデート」としている。 — 窓の杜 / score: 45 (タスクマネージャーアプリのメジャーアップデート)</description>
-</item>
-<item>
-<title>Megaspeedが輸出規制対象のNVIDIA製ハードウェアに関する110件の契約承認で約2兆円を計上していたことが内部文書から判明、Alibabaも関与か</title>
-<link>https://gigazine.net/news/20261202-megaspeed-internal-documents/</link>
-<guid isPermaLink="true">https://gigazine.net/news/20261202-megaspeed-internal-documents/</guid>
-<pubDate>Wed, 02 Dec 2026 06:10:00 +0000</pubDate>
-<category>GIGAZINE</category>
-<description>NVIDIAのジェンスン・フアンCEOの不倫相手で、アメリカ当局に中国のスパイだと断定されたアリス・フアン氏の所属先とみられるシンガポールのデータセンター企業・Megaspeedが、NVIDIA製チップ関連の契約・取引・その他の合意で約133億ドル(約2兆円)を計上していたことが内部文書から明らかになりました。 続きを読む... — GIGAZINE / score: 70 (半導体輸出規制に関する大規模な取引の暴露)</description>
-</item>
-<item>
-<title>Google、AI検索からのクリック数やクリック率を「Search Console」で確認可能に</title>
-<link>https://www.itmedia.co.jp/news/article/2612/02/2000003635/</link>
-<guid isPermaLink="true">https://www.itmedia.co.jp/news/article/2612/02/2000003635/</guid>
-<pubDate>Wed, 02 Dec 2026 06:00:26 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>米Googleは12月1日（現地時間）、Webサイト運営者やコンテンツ制作者に向け、検索経由の読者獲得を支援する新機能と、検索での表示状況や流入を分析するための無料ツール「Google Search Console」の機能拡充を発表した。 Search Consoleでは6月から、検索の生成AI機能「AIモード」や「AI Overviews」などで、登録したWe... — はてなブックマーク テクノロジー / score: 75 (Google Search ConsoleのAI検索分析機能追加)</description>
-</item>
-<item>
-<title>今日はBOSEを回収する日。フラッグシップすら9,000円引きで手に入ります</title>
-<link>https://www.gizmodo.jp/article/2612-bose-sale-amazon-black-friday/</link>
-<guid isPermaLink="true">https://www.gizmodo.jp/article/2612-bose-sale-amazon-black-friday/</guid>
-<pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-<category>ギズモード・ジャパン</category>
-<description>ブラックフライデーで、BOSEのオーディオ製品が軒並みセール中。ハイエンドワイヤレスイヤホンはなんと9,000円オフです — ギズモード・ジャパン / score: 15 (オーディオ製品のセール情報)</description>
-</item>
-<item>
-<title>ClaudeがApple Watchに初対応、手首から音声で会話</title>
-<link>https://iphone-mania.jp/iwatch-609469/</link>
-<guid isPermaLink="true">https://iphone-mania.jp/iwatch-609469/</guid>
-<pubDate>Wed, 02 Dec 2026 05:59:44 +0000</pubDate>
-<category>iPhone Mania</category>
-<description>AnthropicのAIアプリ「Claude」がApple Watchに初対応し、日本のApp Storeでも配信されています。手首から音声で質問したり、過去の会話を再開したりできるアプリで、利用にはwatchOS26以 […] — iPhone Mania / score: 40 (AIアプリのApple Watch対応に関するニュース)</description>
-</item>
-<item>
-<title>GoogleがFavorites(お気に入り)機能を発表、検索の優先ソースとDiscoverのフォローを統合＆Google Search ConsoleでAI検索経由のクリック数も確認可能に</title>
-<link>https://gigazine.net/news/20261202-google-search-favorite/</link>
-<guid isPermaLink="true">https://gigazine.net/news/20261202-google-search-favorite/</guid>
-<pubDate>Wed, 02 Dec 2026 05:55:00 +0000</pubDate>
-<category>GIGAZINE</category>
-<description>GoogleがGoogle検索における新機能「Favorites(お気に入り)」を2026年12月1日に発表しました。ユーザーが好みのウェブサイトやクリエイターを登録することで、通常の検索結果やAIによる回答などで登録したサイトのコンテンツが表示されやすくなります。また、ウェブサイト運営者向けの分析ツール「Google Search Console」にも、AI検索経由のクリック数やクリック率を確認する機能が追加されました。 続きを読む... — GIGAZINE / score: 65 (Google検索およびSearch Consoleの新機能発表)</description>
+<title>AWS Ops Agent  adds constellations for cross-team incident response</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-constellations/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-constellations/</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>AWS Ops Agent (formerly known as AWS DevOps Agent) now supports constellations for cross-team incident management. With constellations, AWS Ops Agent coordinates investigations across your teams and applications. It learns relationships between team-specific Agent Spaces and brings the right team's Agent Spaces into cross-team incident investigations. Each team configures and manages their own agent's skills, memories, capabilities, and permissions. When incidents span multiple teams and applica — AWS What's New / score: 70 (AWS Ops Agentのインシデント対応連携機能)</description>
 </item>
 </channel>
 </rss>
