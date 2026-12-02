@@ -4,7 +4,7 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Wed, 02 Dec 2026 20:08:35 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 22:07:58 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>[95] 「Google Chrome 158」で“致命的”なもの21件を含む229件の脆弱性修正／Windows/Mac向けの拡張安定版にも151件のセキュリティ修正</title>
@@ -103,14 +103,6 @@
 <description>NGINXの開発チームは2026年11月18日、オープンソース版NGINXの複数の脆弱性を修正し、メインライン版1.31.9と安定版1.30.7を公開した。修正対象には、複数の研究チームが独立に発見したHTTP/2処理の脆弱性2件が含まれる。 — gihyo.jp / score: 90 (NGINXのHTTP/2に関する重要脆弱性修正)</description>
 </item>
 <item>
-<title>[90] Introducing Gemini 4 Live &amp; Gemini 4 Live Translate</title>
-<link>https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/</link>
-<guid isPermaLink="true">https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/</guid>
-<pubDate>Wed, 18 Nov 2026 21:35:43 +0000</pubDate>
-<category>Google DeepMind</category>
-<description> — Google DeepMind / score: 90 (Googleの新しいAIモデルと翻訳機能の発表)</description>
-</item>
-<item>
 <title>[88] Next.js 16.5</title>
 <link>https://nextjs.org/blog/next-16-5</link>
 <guid isPermaLink="true">https://nextjs.org/blog/next-16-5</guid>
@@ -124,7 +116,7 @@
 <guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/</guid>
 <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
 <category>AWS What's New</category>
-<description>AWS AI Factories now offer Anthropic Claude and OpenAI models through Amazon Bedrock, with inference running in customers’ own data centers. AWS AI Factories provide dedicated, fully managed AI infrastructure and AWS services in customers’ data centers. With this launch, customers can use Claude and OpenAI models for workloads with strict security, regulatory, and data sovereignty requirements. Each AWS AI Factory combines AI accelerators, high-performance networking, compute, storage, and a bro — AWS What's New / score: 88 (AWS AI FactoriesによるオンプレミスAIモデル提供)</description>
+<description>AWS AI Factories now offer Claude models from Anthropic and models from OpenAI through Amazon Bedrock, with inference running in customers’ own data centers. AWS AI Factories provide dedicated, fully managed AI infrastructure and AWS services in customers’ data centers. With this launch, customers can use Claude and OpenAI models for workloads with strict security, regulatory, and data sovereignty requirements. Each AWS AI Factory combines AI accelerators, high-performance networking, compute, s — AWS What's New / score: 88 (AWS AI FactoriesによるオンプレミスAIモデル提供)</description>
 </item>
 <item>
 <title>[88] NVIDIA GPU用のRust製Linuxカーネルドライバー「nvdriver」</title>
@@ -133,22 +125,6 @@
 <pubDate>Tue, 01 Dec 2026 21:00:00 +0000</pubDate>
 <category>GIGAZINE</category>
 <description>「nvdriver」はNVIDIA製GPU向けにクリーンルームで開発されたオープンソースのLinuxカーネルドライバーです。NVIDIAのプロプライエタリなドライバーに代わる完全互換品として機能し、ユーザーが所有するNVIDIA製GPUを完全に制御することを目的としています。 続きを読む... — GIGAZINE / score: 88 (NVIDIA GPU用のRust製OSSドライバー登場)</description>
-</item>
-<item>
-<title>[88] Introducing Gemini 4 Neon</title>
-<link>https://deepmind.google/blog/introducing-gemini-4-neon/</link>
-<guid isPermaLink="true">https://deepmind.google/blog/introducing-gemini-4-neon/</guid>
-<pubDate>Wed, 18 Nov 2026 21:35:43 +0000</pubDate>
-<category>Google DeepMind</category>
-<description> — Google DeepMind / score: 88 (Googleの新型モデルGemini 4 Neonの発表)</description>
-</item>
-<item>
-<title>[88] Introducing Gemini 4 Neon</title>
-<link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/</link>
-<guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/</guid>
-<pubDate>Wed, 18 Nov 2026 21:00:00 +0000</pubDate>
-<category>Gemini (Google Blog)</category>
-<description>Today, we’re introducing Gemini 4 Neon — Gemini (Google Blog) / score: 88 (Googleの新型モデルGemini 4 Neonの発表)</description>
 </item>
 <item>
 <title>[85] Native Languages in Next.js</title>
@@ -229,6 +205,14 @@
 <pubDate>Tue, 01 Dec 2026 20:43:56 +0000</pubDate>
 <category>Publickey</category>
 <description>Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートにおいて、ソフトウェア開発やAIエージェ... — Publickey / score: 85 (AWS独自のAIモデル公開で業界に大きな影響を与える)</description>
+</item>
+<item>
+<title>[85] 【速報】AWSが1.1兆パラメータの怪物「Amazon Ergo」を投下！発表直後に日本語で競合7モデルとガチバトルさせたら、まさかの弱点が見えた</title>
+<link>https://qiita.com/s3kzk/items/13c482f46ff4cadeff6e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
+<guid isPermaLink="true">https://qiita.com/s3kzk/items/13c482f46ff4cadeff6e?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
+<pubDate>Tue, 01 Dec 2026 18:45:11 +0000</pubDate>
+<category>Qiita 人気記事</category>
+<description>こんにちは、はしもと（仮名）です。 はじめに 日本時間の 12 月 2 日未明（現地時間 12 月 1 日）、AWS re:Invent 2026 の基調講演で、Amazon がオープンウェイトモデル Amazon Ergo を発表しました（Amazon の発表）。総パラ... — Qiita 人気記事 / score: 85 (AWSによる大規模LLM「Amazon Ergo」の発表)</description>
 </item>
 <item>
 <title>[85] AIコーディングツール「Cursor」が「Grok Build」に、エージェント画面を刷新／ターミナル版はサードパーティーのモデルに対応、「Claude Code」の設定も取り込める</title>
@@ -351,12 +335,12 @@
 <description> — Yahoo!ニュース IT / score: 80 (大規模な個人情報漏えいインシデント)</description>
 </item>
 <item>
-<title>[80] Laravel、Rust向けWebフレームワーク「Laravel Rust」のベータ版を公開 | gihyo.jp</title>
-<link>https://gihyo.jp/article/2026/12/laravel-rust</link>
-<guid isPermaLink="true">https://gihyo.jp/article/2026/12/laravel-rust</guid>
-<pubDate>Wed, 02 Dec 2026 07:14:09 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>Laravel⁠⁠、Rust向けWebフレームワーク「Laravel Rust」のベータ版を公開 Laravelは2026年12月1日、Rust向けのWebフレームワーク「Laravel Rust」のベータ版を公開した。ルーティングや認証、データベース操作、バックグラウンド処理用のキューなど、PHP版の機能の大半を備える。APIはRustの書き方にあわせて設計されて... — はてなブックマーク テクノロジー / score: 80 (Rust向けWebフレームワークのベータ版公開)</description>
+<title>[80] Laravel、Rust向けWebフレームワーク「Laravel Rust」のベータ版を公開</title>
+<link>https://gihyo.jp/article/2026/12/laravel-rust?utm_source=feed</link>
+<guid isPermaLink="true">https://gihyo.jp/article/2026/12/laravel-rust?utm_source=feed</guid>
+<pubDate>Wed, 02 Dec 2026 06:51:22 +0000</pubDate>
+<category>gihyo.jp</category>
+<description>Laravelは2026年12月1日、Rust向けのWebフレームワーク「Laravel Rust」のベータ版を公開した。ルーティングや認証、データベース操作、バックグラウンド処理用のキューなど、PHP版の機能の大半を備える。 — gihyo.jp / score: 80 (Rust向けWebフレームワークのベータ版公開)</description>
 </item>
 <item>
 <title>[80] NVIDIAが処理速度5倍の次世代オープンウェイトAIモデル「Nemotron 4 Super」発表、さらに初の意思決定モデル「Nemotron 3.5 Decision」や表形式データの予測を行う「NVIDIA Kumo」などローカルAIモデルを続々発表</title>
@@ -399,20 +383,20 @@
 <description>Today, AWS announces the preview of AWS Continuum for software supply chain, a capability of AWS Continuum that helps protect developers and AI agents from supply chain attacks, so teams can build on open source with confidence. Its blocking capability is now available in public preview and checks open-source packages and MCP servers before they are installed, blocking those identified as malicious. As developers and AI coding agents adopt open source quickly, vetting each package by hand is har — AWS What's New / score: 80 (ソフトウェアサプライチェーン保護のためのAWSの新機能)</description>
 </item>
 <item>
-<title>[80] Amazon Ergo open weight foundation model is now available on Amazon Bedrock</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</guid>
-<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon Bedrock’s enterprise-grade security and data privacy protections. Developers can use Amazon Ergo to build new features, debug and modernize code, and automate multistep workflows. Fast responses help agents spend less time waiting, while low cost per task helps customers complete more work within the — AWS What's New / score: 80 (Amazon ErgoモデルのBedrockでの利用開始)</description>
-</item>
-<item>
 <title>[80] Claude Managed Agents for Amazon Bedrock is now available in preview</title>
 <link>https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</link>
 <guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</guid>
 <pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
 <category>AWS What's New</category>
 <description>Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the model behaves. You can build long-running autonomous Claude agents that plan, write and run code, call tools, and work through long, multi-step tasks, with your agentic input and output data kept within AWS and access go — AWS What's New / score: 80 (BedrockでのClaude Managed Agentsプレビュー提供)</description>
+</item>
+<item>
+<title>[80] Amazon Ergo open weight foundation model is now available on Amazon Bedrock</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</guid>
+<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon Bedrock’s enterprise-grade security and data privacy protections. Developers can use Amazon Ergo to build new features, debug and modernize code, and automate multistep workflows. Fast responses help agents spend less time waiting, while low cost per task helps customers complete more work within the — AWS What's New / score: 80 (Amazon ErgoモデルのBedrockでの利用開始)</description>
 </item>
 <item>
 <title>[80] 2026-11-30, Version 26.14.0 'Lithium' (LTS), @aduh95</title>
@@ -511,6 +495,14 @@
 <description>Amazon Aurora PostgreSQL integration with Amazon S3 Tables is now available in preview. The integration is fully managed and continuously replicates operational data from Aurora PostgreSQL into S3 Tables as Apache Iceberg tables within minutes. You simply select an Aurora PostgreSQL cluster, a target S3 Tables bucket, and the tables to replicate, and Aurora handles the rest, with no pipelines to build or maintain. With this integration, you and your AI agents can analyze operational data within  — AWS What's New / score: 75 (Aurora PostgreSQLとS3 Tablesの統合機能)</description>
 </item>
 <item>
+<title>[75] Epic Gamesのバージョン管理システム「Lore」、デスクトップクライアントがオープンソース化。VS Code向けの拡張機能も登場した｜ゲームメーカーズ</title>
+<link>https://gamemakers.jp/article/2026_12_02_152596/</link>
+<guid isPermaLink="true">https://gamemakers.jp/article/2026_12_02_152596/</guid>
+<pubDate>Wed, 02 Dec 2026 07:38:01 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>「Lore Desktop」は、手元のLoreリポジトリを閲覧・管理するためのデスクトップクライアントです。リポジトリのクローンや変更のコミット、ブランチの操作、競合の解決などがアプリ上で可能。Windows（x64）、macOS（Apple Silicon）、Linuxに対応し、インストーラーはGitHubのリリースページから入手できます。 プラグ... — はてなブックマーク テクノロジー / score: 75 (Epic GamesのVCS「Lore」のOSS化)</description>
+</item>
+<item>
 <title>[75] 候補となる治療法に対する細胞の反応を予測するオープンウェイトAIモデル「CellGemma」をGoogle DeepMindがリリース、甲状腺がん細胞の除去に成功</title>
 <link>https://gigazine.net/news/20261202-google-deepmind-cellgemma/</link>
 <guid isPermaLink="true">https://gigazine.net/news/20261202-google-deepmind-cellgemma/</guid>
@@ -607,14 +599,6 @@
 <description>Today, AWS announces third-party guardrails for Amazon Bedrock AgentCore, a new capability in AgentCore policy, in general availability. It lets organizations building AI agents apply security checks from providers they already use. AgentCore then makes consistent allow or deny decisions before selected agent actions proceed. Customers can use guardrails from Check Point Lakera Guard, Netskope AI Guardrails, Rubrik Agent Cloud, SentinelOne Prompt Security, and Zscaler AI Guard, with CrowdStrike  — AWS What's New / score: 75 (AIエージェント向けのサードパーティ製ガードレール対応)</description>
 </item>
 <item>
-<title>[75] 【AWS】図解 新しいAmplifyは何が変わったのか 仕組み・ユーザー管理・エージェント対応から整理する【Amplify Gen 3】</title>
-<link>https://qiita.com/Nana_777/items/2086674f35546f313153?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-<guid isPermaLink="true">https://qiita.com/Nana_777/items/2086674f35546f313153?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-<pubDate>Tue, 01 Dec 2026 12:49:26 +0000</pubDate>
-<category>Qiita 人気記事</category>
-<description>はじめに 2026年11月30日、AWS Amplify が作り直されて発表されました。ホスティング、PostgreSQL のデータベース、認証、自動で作られる Data API を1つにまとめ、コーディングエージェントから使うことを前提にしたサービスです。開発者ガイドで... — Qiita 人気記事 / score: 75 (AWS Amplifyのメジャーリニューアル解説)</description>
-</item>
-<item>
 <title>[75] Amazon EC2 P7-VeraRubin UltraServers and P7-Rubin instances are now generally available</title>
 <link>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/</link>
 <guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/</guid>
@@ -677,14 +661,6 @@
 <pubDate>Mon, 30 Nov 2026 16:45:00 +0000</pubDate>
 <category>AWS What's New</category>
 <description>Amazon EBS now supports multi-Availability Zone volumes for increased resilience within a Region. EBS has always replicated your data within a single-Availability Zone (AZ) and now with multi-AZ volumes your data is synchronously written across two independent Availability Zones, increasing availability and durability. For gp3 and io2, your data stays available through planned application downtime and unexpected events without you having to build and manage your own cross-AZ replication. You can — AWS What's New / score: 75 (AWS EBSのマルチAZ対応による可用性向上)</description>
-</item>
-<item>
-<title>[75] 本番環境に入れるAWSセキュリティ対策6選と、導入前にチームで決めておくこと</title>
-<link>https://qiita.com/Nao52/items/a9903fbbd26af6fba1b4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-<guid isPermaLink="true">https://qiita.com/Nao52/items/a9903fbbd26af6fba1b4?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-<pubDate>Mon, 30 Nov 2026 11:18:06 +0000</pubDate>
-<category>Qiita 人気記事</category>
-<description>■ この記事はこんな人におすすめ 本番環境のAWSセキュリティ対策を、これから導入・見直ししたい人 RDS暗号化、WAF、GuardDutyなどの名前は知っているが、何を防いで何を防がないのかを整理できていない人 対策ごとの月額コストの目安を把握して、チームで合意を取り... — Qiita 人気記事 / score: 75 (実用的なAWS本番環境セキュリティ対策のまとめ)</description>
 </item>
 <item>
 <title>[75] AIガバナンスの運用モデルを見直す［前編］  ―IT部門が把握できないAI活用が生むリスク</title>
@@ -805,6 +781,30 @@
 <pubDate>Sat, 21 Nov 2026 07:57:36 +0000</pubDate>
 <category>gihyo.jp</category>
 <description>Cloudflareは2026年11月20日、Cloudflare Radarの脆弱性情報サイト「Zero Wire」に、公開済みのCVEすべての個別ページを追加した。11月3日の公開当初は、インターネットに公開するサービスやそれを支えるソフトウェアの重大な脆弱性をCloudflareが選び、解説記事で取り上げていた。 — gihyo.jp / score: 75 (CVE情報の詳細公開はセキュリティ上重要)</description>
+</item>
+<item>
+<title>[75] [AINews] Riemann Hypothesis proved...twice independently</title>
+<link>https://latent.space/p/ainews-riemann-hypothesis-proved-twice-independently/</link>
+<guid isPermaLink="true">https://latent.space/p/ainews-riemann-hypothesis-proved-twice-independently/</guid>
+<pubDate>Sat, 21 Nov 2026 05:02:13 +0000</pubDate>
+<category>Latent Space</category>
+<description>Within a few hours of each other ( timeline ), two mathematicians claimed independent proofs of the Riemann Hypothesis, the most famous open problem in mathematics ( Scientific American ). Levent Alpöge of Anthropic first made his Claude-driven proof in a note released with Lean code (1.3GB worth, ~250,000 page equivalent) rather than a full paper. Elliot Glazer confirms that the formalized statement is GRH and puts the chance of a Lean bug well under 1%. So if it finishes compiling with no extr — Latent Space / score: 75 (リーマン予想の独立した二重証明の話題)</description>
+</item>
+<item>
+<title>[75] JavaOne 2027 &amp; Java 28 Value Objects - Inside Java Newsletter</title>
+<link>https://inside.java/2026/11/21/inside-java-newsletter/</link>
+<guid isPermaLink="true">https://inside.java/2026/11/21/inside-java-newsletter/</guid>
+<pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
+<category>Inside Java</category>
+<description>In this edition, we share content highlights from recent events featuring the Java team and take a look at Value Objects in JDK 28. With technical articles, videos, and podcasts, there’s something for everyone. But nothing beats an in-person conversation, and JavaOne 2027 is the perfect opportunity to connect with the people shaping Java’s future. — Inside Java / score: 75 (Java 28のValue Objects等に関する最新情報)</description>
+</item>
+<item>
+<title>[75] Hebbia sees improvements in financial research with GPT-6 Astra</title>
+<link>https://openai.com/business/customer-stories/hebbia</link>
+<guid isPermaLink="true">https://openai.com/business/customer-stories/hebbia</guid>
+<pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+<category>OpenAI News</category>
+<description>Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality. — OpenAI News / score: 75 (金融リサーチにおけるGPT-6 Astraの評価と改善事例)</description>
 </item>
 </channel>
 </rss>
