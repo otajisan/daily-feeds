@@ -4,7 +4,7 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Thu, 03 Dec 2026 08:10:50 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 10:07:50 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>[95] PythonのWebフレームワーク「Django」に「Django4Shell」、リモートコード実行のおそれ／修正版のv6.1.4/v6.0.11/v5.2.20が公開。ほかにも6件の脆弱性に対処</title>
@@ -79,14 +79,6 @@
 <description>The NSA has just published an advisory recommending an “immediate transition to post-quantum cryptography.” Frustratingly, the implications are somewhat hard to interpret, especially without background on what the NSA’s standing recommendations are. In this (hastily drafted, sorry) post I will tr... — はてなブックマーク テクノロジー / score: 90 (NSAによる耐量子暗号への移行勧告の解説)</description>
 </item>
 <item>
-<title>[90] NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security</title>
-<link>https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</link>
-<guid isPermaLink="true">https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</guid>
-<pubDate>Wed, 02 Dec 2026 17:38:22 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>FORT MEADE, Md. — NSA advises National Security Systems (NSS) owners, operators, and vendors to immediately accelerate the transition to post-quantum cryptography (PQC). Delaying modernization exposes sensitive information, increases costs, and disrupts critical mission systems. Frontier SI compa... — はてなブックマーク テクノロジー / score: 90 (国家安全保障に関わる耐量子暗号への即時移行勧告)</description>
-</item>
-<item>
 <title>[90] Introducing Gemini 4 Live and Gemini 4 Live Translate</title>
 <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/</link>
 <guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/</guid>
@@ -127,14 +119,6 @@
 <description>ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now "recommend it for production use". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x speedup and 73% reduction in peak memory usage . It has built-in support for Django provided the django-types package is also installed. Via Hacker News Tags: django , python , openai , astral , ty — Simon Willison / score: 90 (高速Python型チェッカーtyがv1.0に到達)</description>
 </item>
 <item>
-<title>[90] スマホの「マイナアプリ」に脆弱性、不正リンクからマイナンバーカード情報窃取のおそれ【12月1日追記】／iOS版/Android版ともに最新バージョンへのアップデートを</title>
-<link>https://forest.watch.impress.co.jp/docs/news/2160150.html</link>
-<guid isPermaLink="true">https://forest.watch.impress.co.jp/docs/news/2160150.html</guid>
-<pubDate>Fri, 27 Nov 2026 11:40:59 +0000</pubDate>
-<category>窓の杜</category>
-<description>脆弱性対策情報ポータルサイト「JVN」は11月27日、脆弱性レポート「JVN#19729125」を公開した。デジタル庁が提供するスマートフォンアプリ「マイナアプリ」（旧：マイナポータルアプリ）に、複数の脆弱性が存在するという。 — 窓の杜 / score: 90 (マイナアプリにおける情報窃取の恐れがある脆弱性)</description>
-</item>
-<item>
 <title>[90] OpenAIとCisco、AIエージェントがeBPFを制御してLinuxを防御する自己防衛基盤「Shirudo」を公開 ―パッチ適用までの猶予時間を確保</title>
 <link>https://gihyo.jp/article/2026/11/shirudo?utm_source=feed</link>
 <guid isPermaLink="true">https://gihyo.jp/article/2026/11/shirudo?utm_source=feed</guid>
@@ -165,6 +149,22 @@
 <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
 <category>AWS What's New</category>
 <description>AWS AI Factories now offer Claude models from Anthropic and models from OpenAI through Amazon Bedrock, with inference running in customers’ own data centers. AWS AI Factories provide dedicated, fully managed AI infrastructure and AWS services in customers’ data centers. With this launch, customers can use Claude and OpenAI models for workloads with strict security, regulatory, and data sovereignty requirements. Each AWS AI Factory combines AI accelerators, high-performance networking, compute, s — AWS What's New / score: 88 (AWS AI FactoriesによるオンプレミスAIモデル提供)</description>
+</item>
+<item>
+<title>[85] タイムズカーの漏えい、見舞金3000円の受け取りが始まる 対象はマイページで確認</title>
+<link>https://ascii.jp/elem/000/004/457/4457755/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/457/4457755/?rss</guid>
+<pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+<category>ASCII.jp</category>
+<description>タイムズカーは、不正アクセスにより運転免許証などの画像が漏えいした可能性のある約146万件を対象に、3000円の見舞金の案内を開始した。受け取り方法や、カーシェア事業者の本人確認を巡る課題を解説する。 — ASCII.jp / score: 85 (情報漏洩と見舞金対応に関するセキュリティニュース)</description>
+</item>
+<item>
+<title>[85] 「耐量子暗号へ移行を」米政府勧告、Anthropic・OpenAIなど米大手8社が「強く支持」　CloudflareのCEO「軽く見ないで」</title>
+<link>https://www.itmedia.co.jp/news/article/2612/03/2000003702/</link>
+<guid isPermaLink="true">https://www.itmedia.co.jp/news/article/2612/03/2000003702/</guid>
+<pubDate>Thu, 03 Dec 2026 08:37:10 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>8社が支持を示した勧告は、米国家サイバー長官室（ONCD）、米国家安全保障局（NSA）、米サイバーセキュリティ・インフラセキュリティ庁（CISA）の3機関が共同声明として出したもの。 米企業が開発した最先端AIモデルにより、未解決だった高度な数学問題の一部が解かれ、現在使われている一部の暗号技術の安全性に影響を... — はてなブックマーク テクノロジー / score: 85 (耐量子暗号移行に関する重要政府勧告と大手支持)</description>
 </item>
 <item>
 <title>[85] 「AIヌード化アプリ」に対するEUの新禁止措置が発効される</title>
@@ -213,14 +213,6 @@
 <pubDate>Wed, 02 Dec 2026 23:05:00 +0000</pubDate>
 <category>窓の杜</category>
 <description>米OpenAIは12月2日（現地時間）、常時稼働エージェント「dots」を「ChatGPT Plus」プランに順次展開すると発表した。あわせて欧州経済領域（EEA）、英国、スイスにも提供地域を拡大。「ChatGPT Enterprise」ではデフォルトで有効化される。 — 窓の杜 / score: 85 (OpenAIの常時稼働エージェント機能の一般展開)</description>
-</item>
-<item>
-<title>[85] Laravel Go: the full-stack Go framework | Laravel</title>
-<link>https://laravel.com/go</link>
-<guid isPermaLink="true">https://laravel.com/go</guid>
-<pubDate>Wed, 02 Dec 2026 21:17:54 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>Laravel, let's f******###### Go.A full-stack Go framework for the most ambitious applications of tomorrow. Massive throughput, fast compile times, and simple, idiomatic Go syntax, with typed models, queues, durable workflows, and Inertia built in. Ship it on Laravel Cloud. — はてなブックマーク テクノロジー / score: 85 (Go言語によるフルスタックフレームワークの話題)</description>
 </item>
 <item>
 <title>[85] Native Languages in Next.js</title>
@@ -359,12 +351,20 @@
 <description>Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートにおいて、同社CEOのMatt Garm... — Publickey / score: 82 (AWS主要データ分析基盤の共通クエリ言語採用)</description>
 </item>
 <item>
+<title>[80] 「Wireshark 5.0」が正式版に、配色テーマや「Lua」デバッガーを搭載／Windows版は「Windows 10 バージョン 21H2」「Windows Server 2022」以降が必要に</title>
+<link>https://forest.watch.impress.co.jp/docs/news/2161698.html</link>
+<guid isPermaLink="true">https://forest.watch.impress.co.jp/docs/news/2161698.html</guid>
+<pubDate>Thu, 03 Dec 2026 08:54:17 +0000</pubDate>
+<category>窓の杜</category>
+<description>フリーのパケットキャプチャーツール「Wireshark 5.0.0」が、12月2日（協定世界時）に公開された。2025年10月リリースの「Wireshark 4.6」に続くメジャーアップデートで、「Wireshark 5.2」のリリースまで、少なくとも18カ月間サポートされる。 — 窓の杜 / score: 80 (定番パケットキャプチャーツールのメジャーリリース)</description>
+</item>
+<item>
 <title>[80] AWSがAnthropicやOpenAIのAIモデルをオンプレミスで提供開始、自社のデータセンター内で最先端AIを実行可能に</title>
 <link>https://gigazine.net/news/20261203-anthropic-openai-aws-ai-factories/</link>
 <guid isPermaLink="true">https://gigazine.net/news/20261203-anthropic-openai-aws-ai-factories/</guid>
-<pubDate>Thu, 03 Dec 2026 03:31:00 +0000</pubDate>
-<category>GIGAZINE</category>
-<description>Amazon Web Services(AWS)が2026年12月2日、AnthropicとOpenAIのAIモデルを顧客自身のデータセンター内で実行できるようになったと発表しました。AWSがAI向けの専用インフラを構築・運用するサービス「AWS AI Factories」を通じて提供されるもので、厳しい法規制やセキュリティ要件を抱える企業や政府機関でも、機密情報を外部に送信することなく最先端のAIモデルを活用できます。 続きを読む... — GIGAZINE / score: 80 (AWSがオンプレミスでの最先端AI実行環境を提供)</description>
+<pubDate>Thu, 03 Dec 2026 03:34:46 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>Amazon Web Services(AWS)が2026年12月2日、AnthropicとOpenAIのAIモデルを顧客自身のデータセンター内で実行できるようになったと発表しました。AWSがAI向けの専用インフラを構築・運用するサービス「AWS AI Factories」を通じて提供されるもので、厳しい法規制やセキュリティ要件を抱える企業や政府機関でも、機密情報... — はてなブックマーク テクノロジー / score: 80 (AWSがオンプレミスでの最先端AI実行環境を提供)</description>
 </item>
 <item>
 <title>[80] Google、リアルタイムの音声対話、音声翻訳の品質と速度を大幅に向上させた新モデル「Gemini 4 Live」「Gemini 4 Live Translate」を発表</title>
@@ -455,20 +455,20 @@
 <description>Today, AWS announces the preview of AWS Continuum for software supply chain, a capability of AWS Continuum that helps protect developers and AI agents from supply chain attacks, so teams can build on open source with confidence. Its blocking capability is now available in public preview and checks open-source packages and MCP servers before they are installed, blocking those identified as malicious. As developers and AI coding agents adopt open source quickly, vetting each package by hand is har — AWS What's New / score: 80 (ソフトウェアサプライチェーン保護のためのAWSの新機能)</description>
 </item>
 <item>
-<title>[80] Claude Managed Agents for Amazon Bedrock is now available in preview</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</guid>
-<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the model behaves. You can build long-running autonomous Claude agents that plan, write and run code, call tools, and work through long, multi-step tasks, with your agentic input and output data kept within AWS and access go — AWS What's New / score: 80 (BedrockでのClaude Managed Agentsプレビュー提供)</description>
-</item>
-<item>
 <title>[80] Amazon Ergo open weight foundation model is now available on Amazon Bedrock</title>
 <link>https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</link>
 <guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</guid>
 <pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
 <category>AWS What's New</category>
 <description>Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon Bedrock’s enterprise-grade security and data privacy protections. Developers can use Amazon Ergo to build new features, debug and modernize code, and automate multistep workflows. Fast responses help agents spend less time waiting, while low cost per task helps customers complete more work within the — AWS What's New / score: 80 (Amazon ErgoモデルのBedrockでの利用開始)</description>
+</item>
+<item>
+<title>[80] Claude Managed Agents for Amazon Bedrock is now available in preview</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</guid>
+<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the model behaves. You can build long-running autonomous Claude agents that plan, write and run code, call tools, and work through long, multi-step tasks, with your agentic input and output data kept within AWS and access go — AWS What's New / score: 80 (BedrockでのClaude Managed Agentsプレビュー提供)</description>
 </item>
 <item>
 <title>[80] 2026-11-30, Version 26.14.0 'Lithium' (LTS), @aduh95</title>
@@ -493,6 +493,22 @@
 <pubDate>Thu, 26 Nov 2026 07:53:00 +0000</pubDate>
 <category>gihyo.jp</category>
 <description>Anthropicは2026年11月24日、ClaudeおよびClaude Codeにおいて、MCPサーバーがスキルを配信できる「Skills over MCP」などの新機能の提供開始を発表した。 — gihyo.jp / score: 80 (AnthropicによるMCPの新機能とパブリックベータ公開)</description>
+</item>
+<item>
+<title>[75] ウェブサイトを人間のように見て操作するオープンなAIエージェント「MolmoWeb 2」が登場、複雑なブラウザ操作でClaude Opus 4.6を上回る</title>
+<link>https://gigazine.net/news/20261203-ai2-molmoweb-2/</link>
+<guid isPermaLink="true">https://gigazine.net/news/20261203-ai2-molmoweb-2/</guid>
+<pubDate>Thu, 03 Dec 2026 08:40:00 +0000</pubDate>
+<category>GIGAZINE</category>
+<description>アメリカのアレン人工知能研究所(Ai2)が、ウェブサイトの画面を読み取って人間と同じようにブラウザを操作するAIエージェント「MolmoWeb 2」を発表しました。実際のウェブサイトを操作しながら学習することで従来よりも複雑なタスクをこなせるようになったほか、モデルの重みや学習データ、学習用のコードなども公開されています。 続きを読む... — GIGAZINE / score: 75 (高度なブラウザ操作を行うオープンAIエージェント)</description>
+</item>
+<item>
+<title>[75] Aikido Security、評価額40億ドルで3億7,000万ドルのシリーズC資金調達を実施　自律型サイバーセキュリティ防御を加速</title>
+<link>https://ascii.jp/elem/000/004/457/4457762/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/457/4457762/?rss</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+<category>ASCII.jp</category>
+<description>Aikido Security、評価額40億ドルで3億7,000万ドルのシリーズC資金調達を実施 自律型サイバーセキュリティ防御を加速 — ASCII.jp / score: 75 (セキュリティ企業の大型資金調達ニュース)</description>
 </item>
 <item>
 <title>[75] Laravel、Go向けWebフレームワーク「Laravel Go」のベータ版を公開</title>
@@ -543,12 +559,28 @@
 <description> — CodeZine / score: 75 (OpenAIとAWSの提携拡大とBedrock提供)</description>
 </item>
 <item>
+<title>[75] ChatGPTの常駐型AIエージェント「dots」、月額20ドルのPlusでも利用可能に　モバイルアプリも刷新</title>
+<link>https://www.itmedia.co.jp/news/article/2612/03/2000003674/</link>
+<guid isPermaLink="true">https://www.itmedia.co.jp/news/article/2612/03/2000003674/</guid>
+<pubDate>Thu, 03 Dec 2026 02:12:38 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>米OpenAIは12月2日（現地時間）、AIアシスタント「ChatGPT」の常駐型AIエージェント「dots」の提供対象を、日本を含む世界の「Plus」（月額20ドル）ユーザーに拡大すると発表した。対象は18歳以上で、同日から順次提供する。併せて、各プランの提供地域を欧州経済領域（EEA）、英国、スイスにも広げる。 dotsは、同社が9... — はてなブックマーク テクノロジー / score: 75 (OpenAIの常駐型AIエージェント機能拡充)</description>
+</item>
+<item>
 <title>[75] Node.js 24.23.0(LTS)がリリース、BufferやHTTPにAPIを追加</title>
 <link>https://codezine.jp/article/detail/30554</link>
 <guid isPermaLink="true">https://codezine.jp/article/detail/30554</guid>
 <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
 <category>CodeZine</category>
 <description> — CodeZine / score: 75 (Node.jsのLTS版バージョンアップと機能追加)</description>
+</item>
+<item>
+<title>[75] Introducing Spring AI Agent: Type-Safe Agentic Foundations for Java and Kotlin</title>
+<link>https://spring.io/blog/2026/12/03/spring-ai-agent-announcement</link>
+<guid isPermaLink="true">https://spring.io/blog/2026/12/03/spring-ai-agent-announcement</guid>
+<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+<category>Spring Blog</category>
+<description>On behalf of the Spring AI team, I'm excited to introduce Spring AI Agent, a new project that brings type-safe agentic foundations to Java and Kotlin. An agent is a model plus a harness, and Spring AI already lets you build one with ChatClient . The recently released Spring AI 2.1 added session memory with compaction, tool call confirmation, and reasoning that survives round trips to the model. Spring AI Agent is a set of modules built on Spring AI 2.1 that adds: foundations designed for any kin — Spring Blog / score: 75 (Java/Kotlin向けSpring AIエージェント発表)</description>
 </item>
 <item>
 <title>[75] OpenAI、常時稼働AIエージェント「dots」をChatGPT Plusに開放　機能も強化</title>
@@ -773,38 +805,6 @@
 <pubDate>Fri, 27 Nov 2026 07:37:00 +0000</pubDate>
 <category>gihyo.jp</category>
 <description>NVIDIA所属のエンジニアで、LinuxカーネルのStableおよびLTSブランチの共同メンテナーでもあるSasha Levinは11月26日、2027年2月以降のリリースが予定されている「Linux 7.5」に向けて、AIエージェントに特定のカーネル開発作業を行わせるための手順をまとめた「Skills」に関連する一連のパッチをLinus Torvaldsに送る意向を示した。 — gihyo.jp / score: 75 (Linuxカーネル開発へのAI活用動向)</description>
-</item>
-<item>
-<title>[75] MCPに新機能「Skills over MCP」登場。ツールとの接続だけでなく使い方のスキルもMCP経由で提供</title>
-<link>https://www.publickey1.jp/blog/26/mcpskills_over_mcpmcp.html</link>
-<guid isPermaLink="true">https://www.publickey1.jp/blog/26/mcpskills_over_mcpmcp.html</guid>
-<pubDate>Wed, 25 Nov 2026 15:29:05 +0000</pubDate>
-<category>Publickey</category>
-<description>AIエージェントと外部ツールを接続する業界標準となっているMCP（Model Context Protocol）に、新機能として「Skills over MCP」がβ版として追加されました。 Skills over MCPを利用することで、... — Publickey / score: 75 (MCPの新機能ベータ版に関する注目の技術動向)</description>
-</item>
-<item>
-<title>[75] v4.2.0</title>
-<link>https://github.com/spring-projects/spring-boot/releases/tag/v4.2.0</link>
-<guid isPermaLink="true">https://github.com/spring-projects/spring-boot/releases/tag/v4.2.0</guid>
-<pubDate>Wed, 25 Nov 2026 07:37:06 +0000</pubDate>
-<category>Spring Boot リリース</category>
-<description>⭐ New Features Refine forwarded header support #52800 Deprecate Apache Pulsar support #52752 🐞 Bug Fixes Properties migrator does not migrate some properties renamed in 4.0 #52809 Reactive web servers no longer use forwarded headers on a cloud platform after #52800 #52806 Class loading fails with 'Zip file closed' can still be thrown under concurrent access #52803 Auto-configured PulsarTransactionManager is not customized by TransactionManagerCustomizers #52783 InspectedContent records the wrong — Spring Boot リリース / score: 75 (人気フレームワークSpring Boot v4.2.0のリリース)</description>
-</item>
-<item>
-<title>[75] AWS Weekly Roundup: Local Zone in Bogotá, 30-minute Lambda timeout, and more (November 24, 2026)</title>
-<link>https://aws.amazon.com/blogs/aws/aws-weekly-roundup-local-zone-in-bogota-30-minute-lambda-timeout-and-more-november-24-2026/</link>
-<guid isPermaLink="true">https://aws.amazon.com/blogs/aws/aws-weekly-roundup-local-zone-in-bogota-30-minute-lambda-timeout-and-more-november-24-2026/</guid>
-<pubDate>Tue, 24 Nov 2026 15:39:59 +0000</pubDate>
-<category>AWS News Blog</category>
-<description>Some limits shape architecture more than any feature does. AWS Lambda launched in 2014 with a 60-second timeout, moved to 5 minutes in 2015 and to 15 minutes in 2018, and then stayed there for eight years. Last week the limit doubled, and in the same week Lambda learned to run on GPUs and gave […] — AWS News Blog / score: 75 (AWS Lambdaのタイムアウト延長など重要アプデ)</description>
-</item>
-<item>
-<title>[75] Anthropic、Claude Shipのベータ版を発表 ——GitHubのPR修正を支援し、チームのルールに沿って承認も</title>
-<link>https://gihyo.jp/article/2026/11/claude-ship?utm_source=feed</link>
-<guid isPermaLink="true">https://gihyo.jp/article/2026/11/claude-ship?utm_source=feed</guid>
-<pubDate>Tue, 24 Nov 2026 09:33:43 +0000</pubDate>
-<category>gihyo.jp</category>
-<description>Anthropicは2026年11月23日、GitHubのプルリクエスト（PR）をマージするまでの作業を支援するClaude Shipのベータ版を発表した。一般提供済みのCode Reviewに、レビューの指摘を受けて修正を試みるPR Stewardと、変更内容に応じて必要な承認者を判定するClaude Approvalsを加えた。 — gihyo.jp / score: 75 (AnthropicによるPR修正支援Claude Ship発表)</description>
 </item>
 </channel>
 </rss>
