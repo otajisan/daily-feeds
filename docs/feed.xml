@@ -4,8 +4,72 @@
 <title>daily-feeds</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Fri, 04 Dec 2026 16:07:11 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 18:08:04 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Add a knowledge and context layer to Gemini with the Neo4j Agent</title>
+<link>https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/</guid>
+<pubDate>Fri, 04 Dec 2026 17:00:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>With Gemini , you can bring third-party agents from leading enterprise applications into one place and use them together to answer complex questions. But those agents don't know how the entities in one system relate to the entities in another. In this post, we show how adding the Neo4j Agent gives Gemini a knowledge and context layer: a graph of your accounts, people and systems that helps multi-agent workflows resolve cross-system questions accurately. The Google Cloud Marketplace lists many AI — Google Cloud Blog / score: 50 ()</description>
+</item>
+<item>
+<title>A guide to improve your brand safety</title>
+<link>https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/</guid>
+<pubDate>Fri, 04 Dec 2026 17:00:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>As part of Google Cloud's forward deployed engineering (FDE) team, we build and launch consumer-facing AI agents with our enterprise customers. Across these deployments, we consistently see customers face hurdles across industries. That’s why we’ve compiled this guide to help you identify ways to get ahead of potential issues. Ultimately, it comes down to: Defining brand guidelines early: Agree on priority risks early, not at the end of the project. Acknowledging system limits: Deterministic con — Google Cloud Blog / score: 50 ()</description>
+</item>
+<item>
+<title>How GKE customers use Managed Lustre to keep accelerators busy during AI training and inference</title>
+<link>https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/</guid>
+<pubDate>Fri, 04 Dec 2026 17:00:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>As enterprise AI usage evolves from isolated model experiments to massive multi-node training runs and long-context agentic inference, the primary bottleneck shifts from raw compute to intensive data movement. GPUs and TPUs process data at extraordinary speeds but frequently sit idle when loading datasets for distributed training. Furthermore, their processing pipelines face severe external network bottlenecks during burst checkpoint writes, and internal memory-bandwidth bottlenecks when forced  — Google Cloud Blog / score: 50 ()</description>
+</item>
+<item>
+<title>Modernizing cross-border payment settlement with Google Cloud Universal Ledger</title>
+<link>https://cloud.google.com/blog/topics/financial-services/modernizing-cross-border-payment-settlement-with-google-cloud-universal-ledger/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/topics/financial-services/modernizing-cross-border-payment-settlement-with-google-cloud-universal-ledger/</guid>
+<pubDate>Fri, 04 Dec 2026 17:00:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>As one of the Middle East’s leaders in crafting cryptocurrency policy and the first country in the region to mandate open banking, it’s natural that the Kingdom of Bahrain now has a vision of becoming an architect of next-generation payments infrastructure. That ambition is driven by strong government backing and a national digital transformation agenda. And it’s the catalyst behind the recent growth of Bahrain's fintech ecosystem growth and an acceleration of initiatives aimed at attracting sig — Google Cloud Blog / score: 50 ()</description>
+</item>
+<item>
+<title>What’s new with Google Cloud</title>
+<link>https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/</guid>
+<pubDate>Fri, 04 Dec 2026 17:00:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of topics, links, and resources . aside_block &lt;ListValue: []&gt; Nov 30 - Dec 4 Dynamic LLM Routing on Gemini platform: Cut Inference Costs Without Retraining Route prompts dynamically ac — Google Cloud Blog / score: 40 (Google Cloudの一般的な最新情報まとめ)</description>
+</item>
+<item>
+<title>Threads、投稿の自動翻訳機能をテスト中——ただ、オプション化を求める声多数</title>
+<link>https://taisy0.com/2026/12/05/231323.html</link>
+<guid isPermaLink="true">https://taisy0.com/2026/12/05/231323.html</guid>
+<pubDate>Fri, 04 Dec 2026 16:36:32 +0000</pubDate>
+<category>気になる、記になる…</category>
+<description>Threadsが、投稿の内容を自動で翻訳する自動翻訳機能のテストを行っています。 テストでは、中国語、日本語、韓国の投稿が、米国のユーザーのために自動的に英語で表示されるとのことで、逆に英語の投稿も日本語に自動翻訳されて […] — 気になる、記になる… / score: 50 ()</description>
+</item>
+<item>
+<title>Samsungが次期三つ折りスマホ｢Galaxy Z TriFold2｣を開発していることを示す証拠が明らかに</title>
+<link>https://taisy0.com/2026/12/05/231320.html</link>
+<guid isPermaLink="true">https://taisy0.com/2026/12/05/231320.html</guid>
+<pubDate>Fri, 04 Dec 2026 16:23:44 +0000</pubDate>
+<category>気になる、記になる…</category>
+<description>Samsungは三つ折りスマートフォン「Galaxy Z TriFold」の後継モデルとなる「Galaxy Z TriFold2」を開発していると言われていますが、海外メディアのSammyGuruによると、貿易データベー […] — 気になる、記になる… / score: 50 ()</description>
+</item>
+<item>
+<title>Expanding AI access for California’s public servants</title>
+<link>https://openai.com/index/expanding-ai-access-california-government</link>
+<guid isPermaLink="true">https://openai.com/index/expanding-ai-access-california-government</guid>
+<pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
+<category>OpenAI News</category>
+<description>Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote. — OpenAI News / score: 50 ()</description>
+</item>
 <item>
 <title>Appleが選ぶ2026年のベストアプリ17本が発表！講談社のゲームも受賞</title>
 <link>https://iphone-mania.jp/app-609577/</link>
@@ -87,6 +151,14 @@
 <description>Macworldによると、Appleが2027年9月に正式にリリースする見込みの次期iOSこと「iOS 28」のテストを開始していることが分かりました。 これは同サイトへのアクセス解析から明らかになったもので、「iOS […] — 気になる、記になる… / score: 50 ()</description>
 </item>
 <item>
+<title>aws-vaultからAWS Credential Daemonへ移行してみた | DevelopersIO</title>
+<link>https://dev.classmethod.jp/articles/migrate-aws-vault-to-aws-credential-daemon/</link>
+<guid isPermaLink="true">https://dev.classmethod.jp/articles/migrate-aws-vault-to-aws-credential-daemon/</guid>
+<pubDate>Fri, 04 Dec 2026 13:47:07 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>aws loginの平文キャッシュが気になりaws-vaultを使い続けていた方へ。re:Invent 2026で登場したAWS Credential Daemon(aws-loginプロバイダー)なら、長期キー廃止とセキュアな保管を両立できます。設定比較や誤アカウント防止の検証結果を紹介します データ事業本部の大谷(おおや)です。 これまでローカル開発の AWS 認... — はてなブックマーク テクノロジー / score: 50 ()</description>
+</item>
+<item>
 <title>iOS27.3でiPhoneのカスタマイズが4つ追加〜スタンバイやSafariが進化</title>
 <link>https://iphone-mania.jp/ios-609569/</link>
 <guid isPermaLink="true">https://iphone-mania.jp/ios-609569/</guid>
@@ -109,6 +181,14 @@
 <pubDate>Fri, 04 Dec 2026 13:30:00 +0000</pubDate>
 <category>GIGAZINE</category>
 <description>これまでの記事ではGPUを搭載したWindows PCに「Ollama」と「Open WebUI」をインストールし、外部のPCからもローカルAIを利用できるように設定したほか、複数人でローカルAIを利用できるようにユーザーアカウントを追加しました。今回は複数人で利用する際のセキュリティを高めるために多要素認証やユーザーごとの権限管理を設定するほか、Open WebUI上でローカルAIにウェブ検索を行わせるための設定も試してみます。 続きを読む... — GIGAZINE / score: 50 ()</description>
+</item>
+<item>
+<title>独立モデルとミューテーション検証で仕様を守る TanStack Oracles 入門</title>
+<link>https://azukiazusa.dev/blog/tanstack-oracles/</link>
+<guid isPermaLink="true">https://azukiazusa.dev/blog/tanstack-oracles/</guid>
+<pubDate>Fri, 04 Dec 2026 13:29:28 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>ソフトウェアテストにおける「テストオラクル（test oracle）」とは、任意の入力に対して本来の正しい期待結果を教えてくれる判断基準や仕組みを指す専門用語です。語源は「神託（正しい答えを授ける存在）」を意味するラテン語の oraculum にあり、アラン・チューリングの計算理論（神託機械）を経て、1970〜80 年代の... — はてなブックマーク テクノロジー / score: 50 ()</description>
 </item>
 <item>
 <title>スーパーエルニーニョが燃料を投下した｢大気の川｣がカリフォルニアを襲う。でも本番はまだ先</title>
@@ -213,14 +293,6 @@
 <pubDate>Fri, 04 Dec 2026 12:15:00 +0000</pubDate>
 <category>ギズモード・ジャパン</category>
 <description>TAKANAWA GATEWAY CITYで開催されたMUTEK.JP 2026。30組以上のアーティストの中からMax CooperやPLASTIKMANなど、特に感銘を受けた4つのベストアクトを振り返る。 — ギズモード・ジャパン / score: 50 ()</description>
-</item>
-<item>
-<title>1on1を受ける時に意識していること</title>
-<link>https://guri3.dev/blog/2026/1on1-with-soudai</link>
-<guid isPermaLink="true">https://guri3.dev/blog/2026/1on1-with-soudai</guid>
-<pubDate>Fri, 04 Dec 2026 12:14:46 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>この記事はそーだいなる Advent Calendar 2026 の 12/4 の記事です。 また、所属企業の社内ブログとして投稿したものの一部をリライトして公開しています。 リライトの際には、一文字一文字職人が精査しタイピングしています。 2025年1月から、そーだいさんと大体隔週30分の1on1を続けています。 期間にしておよそ2年、... — はてなブックマーク テクノロジー / score: 50 ()</description>
 </item>
 <item>
 <title>ゴジラのシルエットがかっこいいノートPCが、FMV直販サイトで10%オフ！</title>
@@ -333,6 +405,14 @@
 <pubDate>Fri, 04 Dec 2026 11:15:00 +0000</pubDate>
 <category>ギズモード・ジャパン</category>
 <description>国際メディアの立ち入りが制限される中、AFP通信のガザ支局に所属する4人のジャーナリストが200日近くにわたって命がけで撮影した映像をもとに制作されたドキュメンタリー映画『インサイド・ガザ 封鎖の内側から』が全国で公開されている。 — ギズモード・ジャパン / score: 50 ()</description>
+</item>
+<item>
+<title>当社サービスへの不正アクセスに関するご報告 | ジョーシス - アイデンティティセキュリティ基盤</title>
+<link>https://www.josys.com/jp/news/notice-unauthorized-access-20261204</link>
+<guid isPermaLink="true">https://www.josys.com/jp/news/notice-unauthorized-access-20261204</guid>
+<pubDate>Fri, 04 Dec 2026 11:10:58 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>このたび、当社が提供する「Josys」において第三者による不正アクセスが発生し、お客様にご登録いただいていた外部アプリケーション連携用のアクセスキーが窃取された可能性があることが判明いたしました。 ご利用企業の皆様、ならびに関係する皆様に多大なるご迷惑とご心配をおかけしておりますことを、深くお詫び申し... — はてなブックマーク テクノロジー / score: 50 ()</description>
 </item>
 <item>
 <title>ワイヤレスイヤホンのおすすめ教えて「今年はSONYのM6が最強」「Xiaomiが3000円以下で高コスパ」</title>
@@ -615,14 +695,6 @@
 <description>CNNは十数人のアーティストを取材し、AIが創作活動にもたらす影響について話を聞いた/Ekaterina Goncharova/Moment RF/Getty Images via CNN Newsource （CNN） 英国の水彩画家マティ・バーナムさんが、自身のイラストに見せかけた作品を宣伝しているピンタレストのアカウントを発見したのは2024年だった。バーナムさん... — はてなブックマーク テクノロジー / score: 50 ()</description>
 </item>
 <item>
-<title>EUのAI開発プロジェクト「OpenEuroLLM」が初のオープンモデル「Prelude 9B」を発表</title>
-<link>https://gigazine.net/news/20261204-openeurollm-prelude-9b/</link>
-<guid isPermaLink="true">https://gigazine.net/news/20261204-openeurollm-prelude-9b/</guid>
-<pubDate>Fri, 04 Dec 2026 09:47:01 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>EUのデジタル・ヨーロッパ計画の支援を受けて2025年に発足した、全公用語および社会・経済的に重要な言語に対応した完全オープンソースの基盤大規模言語モデル(LLM)群を開発するヨーロッパの官民共同プロジェクトが「OpenEuroLLM」です。そんなOpenEuroLLMが、初のオープンモデルとなる「Prelude 9B」を発表しました。 P... — はてなブックマーク テクノロジー / score: 70 (EU支援のオープンLLMプロジェクトのモデル発表)</description>
-</item>
-<item>
 <title>2026年12月4日のヘッドラインニュース</title>
 <link>https://gigazine.net/news/20261204-headline/</link>
 <guid isPermaLink="true">https://gigazine.net/news/20261204-headline/</guid>
@@ -671,6 +743,14 @@
 <description>HSPプログラムコンテスト事務局は12月1日、「HSPプログラムコンテスト2026」の入賞作品を発表した。同コンテストは、フリーのプログラミング言語「Hot Soup Processor」で作成した作品を募集し表彰するイベント。2003年から毎年開催され、24回目となる今回のコンテストでは38作品が入賞作品として選出された。 — 窓の杜 / score: 50 ()</description>
 </item>
 <item>
+<title>勢いに乗るゲームエンジン「Godot」、コンソール向け移植機能を無償化へ。最低でも“年間約13万円”の利用料がタダに - AUTOMATON</title>
+<link>https://automaton-media.com/articles/newsjp/20261204-482805/</link>
+<guid isPermaLink="true">https://automaton-media.com/articles/newsjp/20261204-482805/</guid>
+<pubDate>Fri, 04 Dec 2026 09:05:50 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>ゲームエンジン「Godot Engine」に携わるGodot FoundationとW4 Gamesは12月4日、W4 Gamesが手がけたミドルウェア「W4 Consoles」を、Godot Foundationに寄贈したと発表した。Godot Engineユーザーは2027年より、コンソールへの移植を可能にする同ミドルウェアを、無償で利用できるようになるとのこと。 Godot Foundation... — はてなブックマーク テクノロジー / score: 50 ()</description>
+</item>
+<item>
 <title>NTTデータ漏えいで8金融機関がローン申し込みシステム停止　京都銀行はローン申込者情報1万人分漏えい</title>
 <link>https://www.itmedia.co.jp/news/article/2612/04/2000003730/</link>
 <guid isPermaLink="true">https://www.itmedia.co.jp/news/article/2612/04/2000003730/</guid>
@@ -711,100 +791,20 @@
 <description>企業に健康管理システムを提供している「バリューHR」は、健康診断の予約システムが不正アクセスを受け、予約者の保険証の番号など12万8000人分あまりが漏えいしたと発表しました。 会社によりますと、… — はてなブックマーク テクノロジー / score: 50 ()</description>
 </item>
 <item>
+<title>当社システムへの不正アクセスによる情報漏えいに関するお詫びとお知らせ（第二報） - 株式会社ZOZO</title>
+<link>https://corp.zozo.com/information/20261204-742162/</link>
+<guid isPermaLink="true">https://corp.zozo.com/information/20261204-742162/</guid>
+<pubDate>Fri, 04 Dec 2026 08:39:59 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>2026年11月27日にお知らせいたしました、「当社システムへの不正アクセスによる情報漏えいに関するお詫びとお知らせ」（以下、第一報）につきまして、当社では、その後も影響範囲などの調査を継続してまいりました。 その結果、第一報でお知らせした一部のお客様の情報に加え、お取引先様および従業員の情報についても、... — はてなブックマーク テクノロジー / score: 50 ()</description>
+</item>
+<item>
 <title>一部アプリによる情報の外部送信に関するお知らせとお詫び｜LINEヤフー株式会社</title>
 <link>https://www.lycorp.co.jp/ja/privacy-security/announcement/021037/</link>
 <guid isPermaLink="true">https://www.lycorp.co.jp/ja/privacy-security/announcement/021037/</guid>
 <pubDate>Fri, 04 Dec 2026 08:33:09 +0000</pubDate>
 <category>はてなブックマーク テクノロジー</category>
 <description>このたび、LINEヤフーが運営するアプリを利用したユーザーの端末から、外部の広告効果測定サービスに対し、下記のとおり一部の不要な情報が送信されていたことが判明しました。すでに設定の変更や修正版アプリのリリースを行い、送信を停止する処理を実施済みです。 ユーザーの皆さまには、ご迷惑をおかけしましたことを... — はてなブックマーク テクノロジー / score: 50 ()</description>
-</item>
-<item>
-<title>Kotlin Ecosystem Security Digest #1</title>
-<link>https://blog.jetbrains.com/kotlin/2026/12/kotlin-ecosystem-security-digest-1-copy/</link>
-<guid isPermaLink="true">https://blog.jetbrains.com/kotlin/2026/12/kotlin-ecosystem-security-digest-1-copy/</guid>
-<pubDate>Fri, 04 Dec 2026 08:31:16 +0000</pubDate>
-<category>Kotlin Blog</category>
-<description>Welcome to the first Kotlin Ecosystem Security Digest. This issue covers security fixes in Kotlin 2.5.0, Ktor, kotlinx.serialization, and kotlinx-io. We’ve also included a critical SQL injection fix in Exposed and other earlier disclosures. Check the versions and features your projects use against the advisories below. The fixed versions show where each patch shipped. When […] — Kotlin Blog / score: 50 ()</description>
-</item>
-<item>
-<title>『VIVANT』とコラボしたCoCo壱番屋の「トムヤムクンスープカレー」レトルト版はタイ料理らしさ満点で癖になる味わい</title>
-<link>https://gigazine.net/news/20261204-coco-ichibanya-vivant-tomyamkung/</link>
-<guid isPermaLink="true">https://gigazine.net/news/20261204-coco-ichibanya-vivant-tomyamkung/</guid>
-<pubDate>Fri, 04 Dec 2026 08:30:00 +0000</pubDate>
-<category>GIGAZINE</category>
-<description>カレーハウスCoCo壱番屋が映画『VIVANT』の公開にあわせ、レトルトの「トムヤムクンスープカレー」の販売を2026年12月4日(金)に開始しました。VIVANTコラボのレトルトスープカレーがどんな味になっているのか気になったので購入し、購入特典の限定オリジナルカードもゲットしました。 続きを読む... — GIGAZINE / score: 50 ()</description>
-</item>
-<item>
-<title>在庫確保急いで！ UGREENのQi2対応ワイヤレス充電ステーション、驚愕の1,000円台</title>
-<link>https://www.gizmodo.jp/article/2612-ugreen-qi2-wireless-charger-sale/</link>
-<guid isPermaLink="true">https://www.gizmodo.jp/article/2612-ugreen-qi2-wireless-charger-sale/</guid>
-<pubDate>Fri, 04 Dec 2026 08:30:00 +0000</pubDate>
-<category>ギズモード・ジャパン</category>
-<description>UGREENのQi2対応2in1ワイヤレス充電ステーションがAmazonのセールで56％OFFの1,999円に値下がり。この値段でほんとにいいの？ — ギズモード・ジャパン / score: 50 ()</description>
-</item>
-<item>
-<title>お客様情報漏えいに関する経緯と今後の対応について（第3報）:楽天証券</title>
-<link>https://www.rakuten-sec.co.jp/web/info/info20261204-02.html</link>
-<guid isPermaLink="true">https://www.rakuten-sec.co.jp/web/info/info20261204-02.html</guid>
-<pubDate>Fri, 04 Dec 2026 08:16:36 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>2026年11月17日（火）にお知らせした楽天証券株式会社（本社：東京都港区、代表取締役社長：楠 雄治、以下「当社」）で発生したお客様情報の漏えい事案について、引き続き、お客様ならびに関係者の皆様に多大なるご心配とご迷惑をおかけしておりますことを、心より深くお詫び申し上げます。 お客様の大切な情報をお預か... — はてなブックマーク テクノロジー / score: 50 ()</description>
-</item>
-<item>
-<title>楽天証券の情報漏えい、原因は検証環境に置いた未加工の本番データ　WAFの設定漏れを突かれSQLインジェクションで侵入 | テクノエッジ TechnoEdge</title>
-<link>https://www.techno-edge.net/article/2026/12/04/5908.html</link>
-<guid isPermaLink="true">https://www.techno-edge.net/article/2026/12/04/5908.html</guid>
-<pubDate>Fri, 04 Dec 2026 08:12:27 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>楽天証券は12月4日、11月17日に公表した顧客情報の漏えいについて、経緯と原因をまとめた第3報を公表しました。公開前の最終確認に使うステージング環境に外部から不正アクセスがあり、基幹データベースの更新試験のために保存していた本番データの一部を攻撃者が持ち出したと説明しています。 漏えいした情報は11月24日... — はてなブックマーク テクノロジー / score: 50 ()</description>
-</item>
-<item>
-<title>新しい炊飯器を買ったら子どもが “捨てられるのがかわいそう” と古い炊飯器の前で泣いているので魂抜きの儀式を行った話</title>
-<link>https://togetter.com/li/2778552</link>
-<guid isPermaLink="true">https://togetter.com/li/2778552</guid>
-<pubDate>Fri, 04 Dec 2026 08:12:27 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>なんかの菌 10/5水族館本増補新版発売 @washoking 新しい炊飯器を買ったら子どもたちは喜んでいたのもつかの間、長男が、捨てられるのがかわいそうだといって古い炊飯器の前で手を合わせてさめざめと泣いている。 教えてもいないアニミズムの根幹を垣間見て感動した。 これから魂抜き／魂入れの儀式を行います 2026-12-... — はてなブックマーク テクノロジー / score: 50 ()</description>
-</item>
-<item>
-<title>【ブラックフライデーセール】曲作りのプロセスを加速させ制作のアイディアを得ることができる最新のエレキギター音源、Native Instruments「SESSION GUITARIST – ELECTRIC MINT」が50%OFF！</title>
-<link>https://computermusic.jp/2026/12/session-guitarist-electric-mint-2/</link>
-<guid isPermaLink="true">https://computermusic.jp/2026/12/session-guitarist-electric-mint-2/</guid>
-<pubDate>Fri, 04 Dec 2026 08:09:25 +0000</pubDate>
-<category>Computer Music Japan</category>
-<description>曲作りのプロセスを加速させ制作のアイディアを得ることができる最新のエレキギター音源、Native Instruments「SESSION GUITARIST – ELECTRIC MINT」が50%OFFとな... The post 【ブラックフライデーセール】曲作りのプロセスを加速させ制作のアイディアを得ることができる最新のエレキギター音源、Native Instruments「SESSION GUITARIST – ELECTRIC MINT」が50%OFF！ first appeared on Computer Music Japan . — Computer Music Japan / score: 50 ()</description>
-</item>
-<item>
-<title>2種類のApple PencilやiPad miniなど入荷〜iPad整備済製品【12/4】</title>
-<link>https://iphone-mania.jp/sale-609555/</link>
-<guid isPermaLink="true">https://iphone-mania.jp/sale-609555/</guid>
-<pubDate>Fri, 04 Dec 2026 08:07:11 +0000</pubDate>
-<category>iPhone Mania</category>
-<description>Appleオンラインストアで販売されているiPad整備済製品として、Apple Pencil ProやApple Pencil（USB-C）に加え、iPad mini（A17 Pro）、iPad Proが販売されています […] — iPhone Mania / score: 50 ()</description>
-</item>
-<item>
-<title>【ブラックフライデーセール】圧倒的な表現力を持つハーモニカ音源、BEST SERVICE「CHRIS HEIN CHROMATIC HARMONICA」が50%OFF！</title>
-<link>https://computermusic.jp/2026/12/chris-hein-chromatic-harmonica/</link>
-<guid isPermaLink="true">https://computermusic.jp/2026/12/chris-hein-chromatic-harmonica/</guid>
-<pubDate>Fri, 04 Dec 2026 08:05:37 +0000</pubDate>
-<category>Computer Music Japan</category>
-<description>圧倒的な表現力を持つハーモニカ音源、BEST SERVICE「CHRIS HEIN CHROMATIC HARMONICAが50%OFFとなっています。 Best Serviceではサイバーシーズンセールを開催中です。合... The post 【ブラックフライデーセール】圧倒的な表現力を持つハーモニカ音源、BEST SERVICE「CHRIS HEIN CHROMATIC HARMONICA」が50%OFF！ first appeared on Computer Music Japan . — Computer Music Japan / score: 50 ()</description>
-</item>
-<item>
-<title>375作品から選ばれた11本 ～国際AIクリエイターアワード2026の受賞作を一挙紹介！【生成AIストリーム】</title>
-<link>https://forest.watch.impress.co.jp/docs/serial/aistream/2162078.html</link>
-<guid isPermaLink="true">https://forest.watch.impress.co.jp/docs/serial/aistream/2162078.html</guid>
-<pubDate>Fri, 04 Dec 2026 08:04:07 +0000</pubDate>
-<category>窓の杜</category>
-<description>こんにちは、しらいはかせです。前回は、応募作品を24時間流し続けるテレビ「AiCuTV」のお話をしました。今回はその続き、結果のご報告です。 — 窓の杜 / score: 50 ()</description>
-</item>
-<item>
-<title>モグワイ（Mogwai）が、2027年3月26日（金）にSGC HALL ARIAKEにて一夜限りの来日公演を開催！</title>
-<link>https://guitarmagazine.jp/news/2026-1204-mogwai/</link>
-<guid isPermaLink="true">https://guitarmagazine.jp/news/2026-1204-mogwai/</guid>
-<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
-<category>ギター・マガジンWEB</category>
-<description>スコットランド発のポスト・ロック・バンド、モグワイ（Mogwai）が、2027年3月26日（金）にSGC HALL ARIAKEにて、結成30周年を記念した来日公演を開催する。 — ギター・マガジンWEB / score: 50 ()</description>
 </item>
 </channel>
 </rss>
