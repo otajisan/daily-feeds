@@ -4,7 +4,7 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Fri, 04 Dec 2026 02:09:41 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 04:06:48 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>[95] PythonのWebフレームワーク「Django」に「Django4Shell」、リモートコード実行のおそれ／修正版のv6.1.4/v6.0.11/v5.2.20が公開。ほかにも6件の脆弱性に対処</title>
@@ -37,14 +37,6 @@
 <pubDate>Tue, 01 Dec 2026 04:05:00 +0000</pubDate>
 <category>窓の杜</category>
 <description>シックス・アパート（株）は12月1日、「Movable Type」「Movable Type Premium」のセキュリティアップデートを発表した。インストールウィザード（mt-wizard.cgi）で、認証を経ずに任意のOSコマンドを実行されるおそれがある脆弱性（CVE-2026-125615）が発見されたという。 — 窓の杜 / score: 95 (Movable Typeの緊急かつ深刻なOSコマンドインジェクション)</description>
-</item>
-<item>
-<title>[95] 「Ruby」パッケージを配布する「RubyGems.org」にリモートコード実行の脆弱性／深刻度は「Critical」、「CVSS 4.0」の基本値は「9.0」</title>
-<link>https://forest.watch.impress.co.jp/docs/news/2160301.html</link>
-<guid isPermaLink="true">https://forest.watch.impress.co.jp/docs/news/2160301.html</guid>
-<pubDate>Mon, 30 Nov 2026 06:40:00 +0000</pubDate>
-<category>窓の杜</category>
-<description>「Ruby」のパッケージ（gem）を公開・配布するサービス「RubyGems.org」に、リモートコード実行（RCE）の脆弱性が見つかった。11月26日に公開されたセキュリティアドバイザリ「GHSA-7h7w-m82c-x2xg」によると、深刻度はもっとも高い「Critical」、「CVSS 4.0」の基本値は「9.0」と評価されている。 — 窓の杜 / score: 95 (RubyGems.orgに深刻度CriticalのRCE脆弱性)</description>
 </item>
 <item>
 <title>[90] [AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now</title>
@@ -127,12 +119,20 @@
 <description>AWS AI Factories now offer Claude models from Anthropic and models from OpenAI through Amazon Bedrock, with inference running in customers’ own data centers. AWS AI Factories provide dedicated, fully managed AI infrastructure and AWS services in customers’ data centers. With this launch, customers can use Claude and OpenAI models for workloads with strict security, regulatory, and data sovereignty requirements. Each AWS AI Factory combines AI accelerators, high-performance networking, compute, s — AWS What's New / score: 88 (AWS AI FactoriesによるオンプレミスAIモデル提供)</description>
 </item>
 <item>
-<title>[85] NSA、ポスト量子暗号への移行を急ぐよう警告　AIによる新発見で既存の暗号技術に懸念か</title>
-<link>https://ascii.jp/elem/000/004/457/4457836/?rss</link>
-<guid isPermaLink="true">https://ascii.jp/elem/000/004/457/4457836/?rss</guid>
-<pubDate>Fri, 04 Dec 2026 01:00:00 +0000</pubDate>
-<category>ASCII.jp</category>
-<description>米国家安全保障局（NSA）は12月2日、国家安全保障関連システムの運用者やベンダーに、ポスト量子暗号（PQC）への移行を直ちに加速するよう求める声明を発表した。 — ASCII.jp / score: 85 (NSAによるポスト量子暗号への移行急増要請)</description>
+<title>[85] Moving to post-quantum cryptography: How enterprises can prepare now</title>
+<link>https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/</guid>
+<pubDate>Fri, 04 Dec 2026 03:30:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>On December 2, the National Security Agency (NSA) issued new cybersecurity guidance urging organizations to speed up their transition to post-quantum cryptography (PQC). While there is no immediate crisis, recent progress in human and agentic cryptanalysis underscores that organizations need practical, proven defenses to protect enterprise systems — like hybrid PQC deployments, cryptographic agility, and key rotation. Google has long championed this work. In fact, since 2015, Google has been tak — Google Cloud Blog / score: 85 (耐量子暗号への移行に関する重要なセキュリティ指針)</description>
+</item>
+<item>
+<title>[85] LLMに攻撃方法を選ばせるRAT「Neural Override」についてまとめてみた - piyolog</title>
+<link>https://piyolog.hatenadiary.jp/entry/2026/12/04/085906</link>
+<guid isPermaLink="true">https://piyolog.hatenadiary.jp/entry/2026/12/04/085906</guid>
+<pubDate>Fri, 04 Dec 2026 00:38:32 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>2026年12月2日、Unit 42が、実行する攻撃をLLMに選ばせるWindows向けのリモートアクセス型マルウェア「Neural Override」の解析結果を公表しました。ここでは関連する情報をまとめます。 Neural Overrideとは何か Unit 42の解析によれば、Neural OverrideはPythonで書かれたWindows向けのRAT。Telegramのbotで操作され、... — はてなブックマーク テクノロジー / score: 85 (LLMを悪用する新種マルウェアのセキュリティ解析)</description>
 </item>
 <item>
 <title>[85] WireGuardがAIによる暗号解読の進展に対応しポスト量子暗号や「WireGuard v2」について公表</title>
@@ -159,30 +159,6 @@
 <description>Microsoftが、10月下旬以降にリリースされた「Windows 11」のアップデートにより、一部のPCが起動できなくなる可能性があることを認めました。 同社は現地時間12月2日、この既知の問題の情報を「Window […] — 気になる、記になる… / score: 85 (Windows 11のアップデートによる起動不良の重大な問題)</description>
 </item>
 <item>
-<title>[85] 【随時更新】不正アクセス 情報漏えい 公表した企業や団体一覧 | NHKニュース</title>
-<link>https://news.web.nhk/newsweb/na/nd-20261203de85590</link>
-<guid isPermaLink="true">https://news.web.nhk/newsweb/na/nd-20261203de85590</guid>
-<pubDate>Thu, 03 Dec 2026 10:23:30 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>企業などへの不正アクセスによる個人情報の漏えいが相次いでいます。情報の漏えいを公表した企業や団体を一覧にまとめました。 【対策】個人情報が漏えいしたら何に注意？ 情報ごとのリスクと対策 【対策】… — はてなブックマーク テクノロジー / score: 85 (情報漏えいと不正アクセスの動向をまとめた重要な記事)</description>
-</item>
-<item>
-<title>[85] Why the NSA wants you to hurry</title>
-<link>https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/</link>
-<guid isPermaLink="true">https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/</guid>
-<pubDate>Thu, 03 Dec 2026 08:42:16 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>Yesterday I wrote about what it would take to make cryptography boring. Today the NSA urged the people who own, operate, and supply National Security Systems to speed up their move to post-quantum cryptography. That audience matters. Think about the people responsible for an intelligence agency’s... — はてなブックマーク テクノロジー / score: 85 (NSAによるポスト量子暗号移行の急ぎの要請)</description>
-</item>
-<item>
-<title>[85] 「耐量子暗号へ移行を」米政府勧告、Anthropic・OpenAIなど米大手8社が「強く支持」　CloudflareのCEO「軽く見ないで」</title>
-<link>https://www.itmedia.co.jp/news/article/2612/03/2000003702/</link>
-<guid isPermaLink="true">https://www.itmedia.co.jp/news/article/2612/03/2000003702/</guid>
-<pubDate>Thu, 03 Dec 2026 08:37:10 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>8社が支持を示した勧告は、米国家サイバー長官室（ONCD）、米国家安全保障局（NSA）、米サイバーセキュリティ・インフラセキュリティ庁（CISA）の3機関が共同声明として出したもの。 米企業が開発した最先端AIモデルにより、未解決だった高度な数学問題の一部が解かれ、現在使われている一部の暗号技術の安全性に影響を... — はてなブックマーク テクノロジー / score: 85 (耐量子暗号移行に関する重要政府勧告と大手支持)</description>
-</item>
-<item>
 <title>[85] アマゾン、グーグル、OpenAIなど8社がそろって米政府の耐量子暗号移行指針を支持（ビジネス＋IT） - Yahoo!ニュース</title>
 <link>https://news.yahoo.co.jp/articles/1ce6137c01cf91e0c823563c6381d3a3ce6bb966</link>
 <guid isPermaLink="true">https://news.yahoo.co.jp/articles/1ce6137c01cf91e0c823563c6381d3a3ce6bb966</guid>
@@ -191,28 +167,12 @@
 <description>耐量子暗号に関する8社の共同声明を公開したアンソロピック（出典：アンソロピック）（ビジネス+IT） アマゾンやグーグル、マイクロソフト、OpenAIなど8社は12月2日（米国時間）、耐量子暗号（PQC）への移行加速を促す米政府の指針を支持する共同声明を発表した。米国立標準技術研究所（NIST）の標準アルゴリズムへの早... — はてなブックマーク テクノロジー / score: 85 (米政府の耐量子暗号移行指針を大手8社が支持)</description>
 </item>
 <item>
-<title>[85] 「AIヌード化アプリ」に対するEUの新禁止措置が発効される</title>
-<link>https://gigazine.net/news/20261203-ai-nudification-app-ban-eu/</link>
-<guid isPermaLink="true">https://gigazine.net/news/20261203-ai-nudification-app-ban-eu/</guid>
-<pubDate>Thu, 03 Dec 2026 05:16:00 +0000</pubDate>
-<category>GIGAZINE</category>
-<description>本人の同意なく服を脱がせたり児童ポルノを生成したりするAIツールを禁止する法案が、2026年12月2日よりEUで発効されました。ヌード化に特化したツールでなくとも「ヌード化が技術的に可能」というだけで規制の対象になります。 続きを読む... — GIGAZINE / score: 85 (EUにおけるAIヌード化アプリの厳格な法的禁止措置)</description>
-</item>
-<item>
 <title>[85] Quoting Matthew Prince</title>
 <link>https://simonwillison.net/2026/Dec/3/matthew-prince/</link>
 <guid isPermaLink="true">https://simonwillison.net/2026/Dec/3/matthew-prince/</guid>
 <pubDate>Thu, 03 Dec 2026 05:06:41 +0000</pubDate>
 <category>Simon Willison</category>
 <description>Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. — Matthew Prince , Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography Tags: apple , anthropic , encryption , openai , oracle , micr — Simon Willison / score: 85 (ポスト量子暗号への早急な移行に関する重要警告)</description>
-</item>
-<item>
-<title>[85] 「109シネマズ」に不正アクセス、個人情報9万件漏えいか　チケットWeb販売いまだ停止、窓口か券売機のみに</title>
-<link>https://www.itmedia.co.jp/news/article/2612/03/2000003669/</link>
-<guid isPermaLink="true">https://www.itmedia.co.jp/news/article/2612/03/2000003669/</guid>
-<pubDate>Thu, 03 Dec 2026 00:59:58 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>漏えいした可能性があるのは、2014年8月3日～24年2月22日の間に、 同社が実施していた各種Webキャンペーンの一部に応募した顧客の氏名、メールアドレス、電話番号、住所、職業、年齢、シネマポイント会員番号。 クレジットカード情報は含まない。調査の進展によって、対象の内容や件数は変わる可能性がある。 109シネマ... — はてなブックマーク テクノロジー / score: 85 (映画館での大規模な不正アクセスと個人情報漏えい。)</description>
 </item>
 <item>
 <title>[85] OpenAIの賢い秘書エージェント「dots」が「ChatGPT Plus」でも利用可能に／単に質問へ答えるだけでなく、先回りでお助け。Slackや通話でも呼び出せる</title>
@@ -375,14 +335,6 @@
 <description>Do you have a workload that needs a lot of nodes, stat ? Good news! You can now scale a Google Kubernetes Engine (GKE) cluster to 5,000 nodes without putting in a support ticket, and scale to that level in under five minutes. Historically, achieving this kind of elite scale has been hard: You need to open support tickets, engage with GKE engineering teams, and wait for them to override default configurations and adjust hidden flags. When managing dozens of clusters across an enterprise, this can — Google Cloud Blog / score: 80 (GKEの大規模スケーリング性能の大幅向上)</description>
 </item>
 <item>
-<title>[80] Cloudflare will be fully post-quantum in 2027</title>
-<link>https://blog.cloudflare.com/project-quantum-leap/</link>
-<guid isPermaLink="true">https://blog.cloudflare.com/project-quantum-leap/</guid>
-<pubDate>Thu, 03 Dec 2026 13:24:29 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>December 3, 2026Project Quantum Leap: Cloudflare will be fully post-quantum in 2027 Ten years ago, and just two years after having dramatically improved security on the Internet by rolling out Universal SSL, Cloudflare decided that the future was post-quantum and that, given our scale, we had a r... — はてなブックマーク テクノロジー / score: 80 (耐量子暗号への完全移行のロードマップ。)</description>
-</item>
-<item>
 <title>[80] NSAによる耐量子暗号への移行勧告は一体何を意味するのか？</title>
 <link>https://gigazine.net/news/20261203-nsa-post-quantum-cryptography-summary/</link>
 <guid isPermaLink="true">https://gigazine.net/news/20261203-nsa-post-quantum-cryptography-summary/</guid>
@@ -399,28 +351,12 @@
 <description>フリーのパケットキャプチャーツール「Wireshark 5.0.0」が、12月2日（協定世界時）に公開された。2025年10月リリースの「Wireshark 4.6」に続くメジャーアップデートで、「Wireshark 5.2」のリリースまで、少なくとも18カ月間サポートされる。 — 窓の杜 / score: 80 (定番パケットキャプチャーツールのメジャーリリース)</description>
 </item>
 <item>
-<title>[80] AWSがAnthropicやOpenAIのAIモデルをオンプレミスで提供開始、自社のデータセンター内で最先端AIを実行可能に</title>
-<link>https://gigazine.net/news/20261203-anthropic-openai-aws-ai-factories/</link>
-<guid isPermaLink="true">https://gigazine.net/news/20261203-anthropic-openai-aws-ai-factories/</guid>
-<pubDate>Thu, 03 Dec 2026 03:31:00 +0000</pubDate>
-<category>GIGAZINE</category>
-<description>Amazon Web Services(AWS)が2026年12月2日、AnthropicとOpenAIのAIモデルを顧客自身のデータセンター内で実行できるようになったと発表しました。AWSがAI向けの専用インフラを構築・運用するサービス「AWS AI Factories」を通じて提供されるもので、厳しい法規制やセキュリティ要件を抱える企業や政府機関でも、機密情報を外部に送信することなく最先端のAIモデルを活用できます。 続きを読む... — GIGAZINE / score: 80 (AWSがオンプレミスでの最先端AI実行環境を提供)</description>
-</item>
-<item>
 <title>[80] Google、リアルタイムの音声対話、音声翻訳の品質と速度を大幅に向上させた新モデル「Gemini 4 Live」「Gemini 4 Live Translate」を発表</title>
 <link>https://gihyo.jp/article/2026/12/gemini-4-live-gemini-4-live-translate?utm_source=feed</link>
 <guid isPermaLink="true">https://gihyo.jp/article/2026/12/gemini-4-live-gemini-4-live-translate?utm_source=feed</guid>
 <pubDate>Thu, 03 Dec 2026 03:08:00 +0000</pubDate>
 <category>gihyo.jp</category>
 <description>Googleは2026年12月2日、リアルタイムの音声対話向けモデル「Gemini 4 Live」と音声翻訳モデル「Gemini 4 Live Translate」を発表した。 — gihyo.jp / score: 80 (Googleによるリアルタイム音声対話の新モデル発表)</description>
-</item>
-<item>
-<title>[80] NVIDIAのAIチップが中国に横流しされたことをジェンスン・フアンCEOが認める、公聴会では「覚えていない」「知らなかった」を連発</title>
-<link>https://gigazine.net/news/20261203-nvidia-jensen-huang-diverted-ai-chip-china/</link>
-<guid isPermaLink="true">https://gigazine.net/news/20261203-nvidia-jensen-huang-diverted-ai-chip-china/</guid>
-<pubDate>Thu, 03 Dec 2026 02:58:29 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>by Open Grid Scheduler / Grid Engine NVIDIAのジェンスン・フアンCEOが、これまで長らく否定してきた「NVIDIA製のAIチップが中国に横流しされた件」を、ついに認めました。 Top Five Takeaways From Jensen Huang's Transcribed Interview With The House Foreign Affairs Committee | Republican Foreign Affairs Com... — はてなブックマーク テクノロジー / score: 80 (NVIDIA CEOがAIチップの中国横流しを認める)</description>
 </item>
 <item>
 <title>[80] Google、リアルタイム音声モデル「Gemini 4 Live」「Gemini 4 Live Translate」を発表／応答・翻訳までの待ち時間を大幅に短縮、2,000種類以上のボイスも追加</title>
@@ -495,20 +431,20 @@
 <description>Today, AWS announces the preview of AWS Continuum for software supply chain, a capability of AWS Continuum that helps protect developers and AI agents from supply chain attacks, so teams can build on open source with confidence. Its blocking capability is now available in public preview and checks open-source packages and MCP servers before they are installed, blocking those identified as malicious. As developers and AI coding agents adopt open source quickly, vetting each package by hand is har — AWS What's New / score: 80 (ソフトウェアサプライチェーン保護のためのAWSの新機能)</description>
 </item>
 <item>
-<title>[80] Amazon Ergo open weight foundation model is now available on Amazon Bedrock</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</guid>
-<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon Bedrock’s enterprise-grade security and data privacy protections. Developers can use Amazon Ergo to build new features, debug and modernize code, and automate multistep workflows. Fast responses help agents spend less time waiting, while low cost per task helps customers complete more work within the — AWS What's New / score: 80 (Amazon ErgoモデルのBedrockでの利用開始)</description>
-</item>
-<item>
 <title>[80] Claude Managed Agents for Amazon Bedrock is now available in preview</title>
 <link>https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</link>
 <guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</guid>
 <pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
 <category>AWS What's New</category>
 <description>Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the model behaves. You can build long-running autonomous Claude agents that plan, write and run code, call tools, and work through long, multi-step tasks, with your agentic input and output data kept within AWS and access go — AWS What's New / score: 80 (BedrockでのClaude Managed Agentsプレビュー提供)</description>
+</item>
+<item>
+<title>[80] Amazon Ergo open weight foundation model is now available on Amazon Bedrock</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</guid>
+<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon Bedrock’s enterprise-grade security and data privacy protections. Developers can use Amazon Ergo to build new features, debug and modernize code, and automate multistep workflows. Fast responses help agents spend less time waiting, while low cost per task helps customers complete more work within the — AWS What's New / score: 80 (Amazon ErgoモデルのBedrockでの利用開始)</description>
 </item>
 <item>
 <title>[80] 2026-11-30, Version 26.14.0 'Lithium' (LTS), @aduh95</title>
@@ -535,12 +471,28 @@
 <description>Anthropicは2026年11月24日、ClaudeおよびClaude Codeにおいて、MCPサーバーがスキルを配信できる「Skills over MCP」などの新機能の提供開始を発表した。 — gihyo.jp / score: 80 (AnthropicによるMCPの新機能とパブリックベータ公開)</description>
 </item>
 <item>
-<title>[75] Web通信技術の枠を超えて ―QUIC、Linux 7.5でカーネルに実装へ</title>
-<link>https://gihyo.jp/article/2026/12/daily-linux-261204?utm_source=feed</link>
-<guid isPermaLink="true">https://gihyo.jp/article/2026/12/daily-linux-261204?utm_source=feed</guid>
-<pubDate>Fri, 04 Dec 2026 00:01:00 +0000</pubDate>
-<category>gihyo.jp</category>
-<description>現在、2026年最後のLinuxカーネルとなる「Linux 7.4」のリリースに向けて順調にRC（リリース候補版）が展開されているが、その次のバージョンであり、2027年最初のリリースとなる予定の「Linux 7.5」に関しても新しい機能の追加が進められている。 — gihyo.jp / score: 75 (LinuxカーネルへのQUIC実装に関する重要情報)</description>
+<title>[75] Googleが医療特化型AI「MedGemma 2」を公開、電子カルテの参照や医学的な計算が可能でスマートフォンでもオフライン動作可能</title>
+<link>https://gigazine.net/news/20261204-google-deepmind-medgemma-2/</link>
+<guid isPermaLink="true">https://gigazine.net/news/20261204-google-deepmind-medgemma-2/</guid>
+<pubDate>Fri, 04 Dec 2026 03:55:00 +0000</pubDate>
+<category>GIGAZINE</category>
+<description>Googleが2026年12月3日に、医療分野に特化したオープンモデル「MedGemma 2」を公開しました。MedGemma 2は医療に関する質問への回答や医療画像の分析に加え、電子カルテからの患者情報の取得や診療ガイドラインに基づく計算など、外部ツールを活用した複雑な処理に対応しています。また、スマートフォンやタブレットで完全にオフラインで動作する軽量モデルも用意されています。 続きを読む... — GIGAZINE / score: 75 (Googleの医療特化型オープンAIモデル公開)</description>
+</item>
+<item>
+<title>[75] Microsoft、音声認識モデル「MAI Transcribe 2.5」を発表 ～1時間の音声を6秒未満で書き起こし／対応言語は65に拡大、キーワードは最大1万語まで指定可能</title>
+<link>https://forest.watch.impress.co.jp/docs/news/2161831.html</link>
+<guid isPermaLink="true">https://forest.watch.impress.co.jp/docs/news/2161831.html</guid>
+<pubDate>Fri, 04 Dec 2026 02:05:00 +0000</pubDate>
+<category>窓の杜</category>
+<description>米Microsoftは12月3日（現地時間）、音声認識AIモデル「MAI Transcribe 2.5」をリリースした。9月に発表された「MAI-Transcribe-2」の後継で、処理速度や認識精度、話者分離の精度など、あらゆる面で前モデルを上回るという。価格は音声1時間あたり0.10米ドル。 — 窓の杜 / score: 75 (Microsoftの高速な新型音声認識AIモデル発表)</description>
+</item>
+<item>
+<title>[75] Web通信技術の枠を超えて ―QUIC、Linux 7.5でカーネルに実装へ | gihyo.jp</title>
+<link>https://gihyo.jp/article/2026/12/daily-linux-261204</link>
+<guid isPermaLink="true">https://gihyo.jp/article/2026/12/daily-linux-261204</guid>
+<pubDate>Fri, 04 Dec 2026 01:42:36 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>Linux Daily Topics Web通信技術の枠を超えて ―QUIC⁠⁠、Linux 7.5でカーネルに実装へ 現在、2026年最後のLinuxカーネルとなる「Linux 7.4」のリリースに向けて順調にRC（リリース候補版）が展開されているが、その次のバージョンであり、2027年最初のリリースとなる予定の「Linux 7.5」に関しても新しい機能の追加が進め... — はてなブックマーク テクノロジー / score: 75 (LinuxカーネルへのQUIC実装に関する重要情報)</description>
 </item>
 <item>
 <title>[75] ルネサス、シャープの亀山第2工場を買収へ　液晶からAI半導体に転換 - 日本経済新聞</title>
@@ -549,6 +501,14 @@
 <pubDate>Thu, 03 Dec 2026 23:06:36 +0000</pubDate>
 <category>はてなブックマーク テクノロジー</category>
 <description>ルネサスエレクトロニクスはシャープの液晶パネル生産を担った亀山第2工場（三重県亀山市）を買収する方針を固めた。買収額は700億円前後とみられる。人工知能（AI）向けに需要が伸びる幅広い半導体の供給拠点へと転換する。シャープ亀山工場は「世界の亀山モデル」と呼ばれた液晶テレビを生産していた。10月末に操業を... — はてなブックマーク テクノロジー / score: 75 (ルネサスによる工場買収とAI半導体への転換。)</description>
+</item>
+<item>
+<title>[75] ビットコイン15%急落、5万ドル割れ迫る　AIの暗号解読リスク浮上 - 日本経済新聞</title>
+<link>https://www.nikkei.com/article/DGXZQOGN03CVL0T01C26A2000000/</link>
+<guid isPermaLink="true">https://www.nikkei.com/article/DGXZQOGN03CVL0T01C26A2000000/</guid>
+<pubDate>Thu, 03 Dec 2026 22:36:08 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>【ニューヨーク=佐藤璃子】代表的な暗号資産（仮想通貨）ビットコイン価格が3日に急落し、一時5万ドル台と2024年8月以来、約2年4カ月ぶりの安値をつけた。人工知能（AI）の進化で暗号技術が解読されるリスクが浮上。将来的に仮想通貨を支える暗号技術の安全性が脅かされるとの懸念が広がった。英LSEGによると、ビットコ... — はてなブックマーク テクノロジー / score: 75 (AIの暗号解読リスクによるビットコイン急落のニュース)</description>
 </item>
 <item>
 <title>[75] 「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ</title>
@@ -597,30 +557,6 @@
 <pubDate>Thu, 03 Dec 2026 05:30:00 +0000</pubDate>
 <category>CodeZine</category>
 <description> — CodeZine / score: 75 (AWSによる新しいオープンウェイトモデルの発表)</description>
-</item>
-<item>
-<title>[75] わずか40億パラメーターで100倍規模の大型AIモデルに匹敵する調査能力を備えた「DR Tulu 2」が登場</title>
-<link>https://gigazine.net/news/20261203-ai2-dr-tulu-2/</link>
-<guid isPermaLink="true">https://gigazine.net/news/20261203-ai2-dr-tulu-2/</guid>
-<pubDate>Thu, 03 Dec 2026 05:30:00 +0000</pubDate>
-<category>GIGAZINE</category>
-<description>アメリカの非営利AI研究機関であるアレン人工知能研究所(Ai2)が2026年12月1日にディープリサーチ向けのオープンなAIモデル「DR Tulu 2」を発表しました。わずか40億パラメーターながら約100倍のパラメーターを備えた大型AIモデルに匹敵する調査能力を有しており、学習時の検索コストも大幅に削減されています。 続きを読む... — GIGAZINE / score: 75 (高効率かつ高能力な小型オープンAIモデルの登場)</description>
-</item>
-<item>
-<title>[75] Appleの審査を通過した偽アプリがApp Storeの広告で公式アプリよりも上位に表示されていたことが判明</title>
-<link>https://gigazine.net/news/20261203-app-store-fake/</link>
-<guid isPermaLink="true">https://gigazine.net/news/20261203-app-store-fake/</guid>
-<pubDate>Thu, 03 Dec 2026 04:30:00 +0000</pubDate>
-<category>GIGAZINE</category>
-<description>Appleが運営するApp Storeで、Metaの広告管理アプリ「Meta Ads Manager」を装った19個の偽アプリが審査を通過していたことが明らかになりました。さらに、19個のうち2個はAppleの広告サービスを利用して公式アプリよりも上位に表示されていたことも判明しています。 続きを読む... — GIGAZINE / score: 75 (App Storeの審査と広告のセキュリティ課題)</description>
-</item>
-<item>
-<title>[75] Googleが音声会話AI「Gemini 4 Live」とリアルタイム通訳AI「Gemini 4 Live Translate」をリリース、GeminiアプリやGoogle翻訳で使える</title>
-<link>https://gigazine.net/news/20261203-gemini-4-live-translate/</link>
-<guid isPermaLink="true">https://gigazine.net/news/20261203-gemini-4-live-translate/</guid>
-<pubDate>Thu, 03 Dec 2026 03:46:00 +0000</pubDate>
-<category>GIGAZINE</category>
-<description>Googleがリアルタイムでユーザーと会話できる音声会話AI「Gemini 4 Live」と、リアルタイムで音声を翻訳可能な通訳AI「Gemini 4 Live Translate」をリリースしました。 続きを読む... — GIGAZINE / score: 75 (リアルタイム音声会話・通訳AIのリリース)</description>
 </item>
 <item>
 <title>[75] OpenAI、AWSとの提携を拡大　Amazon BedrockでCyberモデルを提供</title>
@@ -805,6 +741,70 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <category>Inside Java</category>
 <description>Explore how Valhalla, Leyden, Babylon, Panama, Amber, Loom, and Detroit are shaping Java's future through language, runtime, and interoperability improvements. — Inside Java / score: 75 (Javaの将来を担う各プロジェクトの動向)</description>
+</item>
+<item>
+<title>[75] Amazon EBS announces Adaptive Volumes that charge for the storage you use, not the volume size you provision</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes</guid>
+<pubDate>Mon, 30 Nov 2026 17:01:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Amazon EBS announces Adaptive Volumes, the only cloud block storage that charges for the data stored on each volume, not the size you provision. Now you can size an Adaptive Volume for future growth without paying for unused storage and spend less time resizing volumes and moving data to lower-cost storage. When you migrate from on-premises you can keep your existing volume sizes without paying for unused storage. Adaptive Volumes are available for both the General Purpose and Provisioned IOPS v — AWS What's New / score: 75 (AWS EBSの従量課金制ストレージの新機能提供)</description>
+</item>
+<item>
+<title>[75] Amazon EBS now supports multi-Availability Zone volumes</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes</guid>
+<pubDate>Mon, 30 Nov 2026 16:45:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Amazon EBS now supports multi-Availability Zone volumes for increased resilience within a Region. EBS has always replicated your data within a single-Availability Zone (AZ) and now with multi-AZ volumes your data is synchronously written across two independent Availability Zones, increasing availability and durability. For gp3 and io2, your data stays available through planned application downtime and unexpected events without you having to build and manage your own cross-AZ replication. You can — AWS What's New / score: 75 (AWS EBSのマルチAZ対応による可用性向上)</description>
+</item>
+<item>
+<title>[75] AIガバナンスの運用モデルを見直す［前編］  ―IT部門が把握できないAI活用が生むリスク</title>
+<link>https://gihyo.jp/article/2026/11/ai-governance-model-01?utm_source=feed</link>
+<guid isPermaLink="true">https://gihyo.jp/article/2026/11/ai-governance-model-01?utm_source=feed</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+<category>gihyo.jp</category>
+<description>本稿では前後編の2回にわたり、この状況に対応するためのAIガバナンスの運用モデルを解説します。前編となる今回は、IT部門が把握できないツールが増える背景と、そこでリスクが蓄積していく構造を取り上げます。 — gihyo.jp / score: 75 (企業におけるAIガバナンスとリスク管理の解説)</description>
+</item>
+<item>
+<title>[75] People must remain in control of the future</title>
+<link>https://openai.com/index/people-must-remain-in-control-of-the-future</link>
+<guid isPermaLink="true">https://openai.com/index/people-must-remain-in-control-of-the-future</guid>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+<category>OpenAI News</category>
+<description>OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable. — OpenAI News / score: 75 (AIの安全性と標準化に関する重要な提言)</description>
+</item>
+<item>
+<title>[75] ゼロから新たにレンダリングエンジンやJavaScriptエンジンを開発するWebブラウザ「Ladybird」がアルファ版に到達。MacやLinuxで利用可能に</title>
+<link>https://www.publickey1.jp/blog/26/javascriptwebladybirdmaclinux.html</link>
+<guid isPermaLink="true">https://www.publickey1.jp/blog/26/javascriptwebladybirdmaclinux.html</guid>
+<pubDate>Sun, 29 Nov 2026 15:06:36 +0000</pubDate>
+<category>Publickey</category>
+<description>ゼロから新たにレンダリングエンジンやJavaScriptエンジンを開発しWebブラウザとして実装する「Ladybird」の開発を進めている非営利の独立団体「Ladybird Browser Initiative」は、Ladybirdがアルフ... — Publickey / score: 75 (独自エンジンのブラウザがアルファ版到達という快挙)</description>
+</item>
+<item>
+<title>[75] Hugging Face、最大1,000体のAIエージェントでルールベースのチャットボット「PyBot」を開発 ——開発用エージェントの運用ツールも公開</title>
+<link>https://gihyo.jp/article/2026/11/pybot?utm_source=feed</link>
+<guid isPermaLink="true">https://gihyo.jp/article/2026/11/pybot?utm_source=feed</guid>
+<pubDate>Sat, 28 Nov 2026 05:43:13 +0000</pubDate>
+<category>gihyo.jp</category>
+<description>Hugging Faceの研究チームは2026年11月25日、AIエージェントが9日間かけてチャットボット「PyBot」を開発した実験の結果を公表した。チームは言語モデルDeepSeek-V4.1-Flashを使うエージェントにPyBotのコードを書かせ、その数を段階的に1,000体まで増やした。 — gihyo.jp / score: 75 (多数のAIエージェントによる自動開発の実験的成果)</description>
+</item>
+<item>
+<title>[75] AIエージェントにも開発マニュアルを ―NVIDIAエンジニア、Linux 7.5に向けて“AIエージェントスキルシリーズ”を提出</title>
+<link>https://gihyo.jp/article/2026/11/daily-linux-261127?utm_source=feed</link>
+<guid isPermaLink="true">https://gihyo.jp/article/2026/11/daily-linux-261127?utm_source=feed</guid>
+<pubDate>Fri, 27 Nov 2026 07:37:00 +0000</pubDate>
+<category>gihyo.jp</category>
+<description>NVIDIA所属のエンジニアで、LinuxカーネルのStableおよびLTSブランチの共同メンテナーでもあるSasha Levinは11月26日、2027年2月以降のリリースが予定されている「Linux 7.5」に向けて、AIエージェントに特定のカーネル開発作業を行わせるための手順をまとめた「Skills」に関連する一連のパッチをLinus Torvaldsに送る意向を示した。 — gihyo.jp / score: 75 (Linuxカーネル開発へのAI活用動向)</description>
+</item>
+<item>
+<title>[75] v4.2.0</title>
+<link>https://github.com/spring-projects/spring-boot/releases/tag/v4.2.0</link>
+<guid isPermaLink="true">https://github.com/spring-projects/spring-boot/releases/tag/v4.2.0</guid>
+<pubDate>Wed, 25 Nov 2026 07:37:06 +0000</pubDate>
+<category>Spring Boot リリース</category>
+<description>⭐ New Features Refine forwarded header support #52800 Deprecate Apache Pulsar support #52752 🐞 Bug Fixes Properties migrator does not migrate some properties renamed in 4.0 #52809 Reactive web servers no longer use forwarded headers on a cloud platform after #52800 #52806 Class loading fails with 'Zip file closed' can still be thrown under concurrent access #52803 Auto-configured PulsarTransactionManager is not customized by TransactionManagerCustomizers #52783 InspectedContent records the wrong — Spring Boot リリース / score: 75 (人気フレームワークSpring Boot v4.2.0のリリース)</description>
 </item>
 </channel>
 </rss>
