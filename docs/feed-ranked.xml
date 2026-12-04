@@ -4,7 +4,7 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Fri, 04 Dec 2026 04:06:48 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 06:10:25 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>[95] PythonのWebフレームワーク「Django」に「Django4Shell」、リモートコード実行のおそれ／修正版のv6.1.4/v6.0.11/v5.2.20が公開。ほかにも6件の脆弱性に対処</title>
@@ -119,12 +119,28 @@
 <description>AWS AI Factories now offer Claude models from Anthropic and models from OpenAI through Amazon Bedrock, with inference running in customers’ own data centers. AWS AI Factories provide dedicated, fully managed AI infrastructure and AWS services in customers’ data centers. With this launch, customers can use Claude and OpenAI models for workloads with strict security, regulatory, and data sovereignty requirements. Each AWS AI Factory combines AI accelerators, high-performance networking, compute, s — AWS What's New / score: 88 (AWS AI FactoriesによるオンプレミスAIモデル提供)</description>
 </item>
 <item>
-<title>[85] Moving to post-quantum cryptography: How enterprises can prepare now</title>
-<link>https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/</link>
-<guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/</guid>
-<pubDate>Fri, 04 Dec 2026 03:30:00 +0000</pubDate>
-<category>Google Cloud Blog</category>
-<description>On December 2, the National Security Agency (NSA) issued new cybersecurity guidance urging organizations to speed up their transition to post-quantum cryptography (PQC). While there is no immediate crisis, recent progress in human and agentic cryptanalysis underscores that organizations need practical, proven defenses to protect enterprise systems — like hybrid PQC deployments, cryptographic agility, and key rotation. Google has long championed this work. In fact, since 2015, Google has been tak — Google Cloud Blog / score: 85 (耐量子暗号への移行に関する重要なセキュリティ指針)</description>
+<title>[85] 画像生成AI「FLUX 3.1 Image」が登場、低価格＆高速でGoogleのNano Banana 2.1を超える性能</title>
+<link>https://gigazine.net/news/20261204-flux-3-1-image/</link>
+<guid isPermaLink="true">https://gigazine.net/news/20261204-flux-3-1-image/</guid>
+<pubDate>Fri, 04 Dec 2026 05:05:00 +0000</pubDate>
+<category>GIGAZINE</category>
+<description>AI開発企業のBlack Forest Labsが画像生成AI「FLUX 3.1 Image」を現地時間の2026年12月3日にリリースしました。 続きを読む... — GIGAZINE / score: 85 (新しい高性能な画像生成AIモデルのリリース)</description>
+</item>
+<item>
+<title>[85] グーグルやアップル、AI企業など8社が「耐量子暗号」を要求 話題の声明は何が問題？</title>
+<link>https://ascii.jp/elem/000/004/457/4457954/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/457/4457954/?rss</guid>
+<pubDate>Fri, 04 Dec 2026 05:00:00 +0000</pubDate>
+<category>ASCII.jp</category>
+<description>米政府の共同声明を受け、OpenAIやグーグルなど大手テック8社が耐量子暗号への移行を急ぐよう求めた。AIの進歩が既存の暗号技術の安全性に及ぼす影響や、一般ユーザーが取るべき対策を解説する。 — ASCII.jp / score: 85 (大手テック企業による耐量子暗号への移行要求)</description>
+</item>
+<item>
+<title>[85] Cloudflare、耐量子暗号への完全移行を2027年に前倒し　政府勧告とAIによる暗号研究の進展受け</title>
+<link>https://www.itmedia.co.jp/news/article/2612/04/2000003711/</link>
+<guid isPermaLink="true">https://www.itmedia.co.jp/news/article/2612/04/2000003711/</guid>
+<pubDate>Fri, 04 Dec 2026 01:10:50 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>米Cloudflareは12月3日（現地時間）、全製品と社内インフラの耐量子暗号（PQC）への完全移行を、従来の計画より2年早い2027年末までに完了させると発表した。AIによる暗号研究の加速や独自のリスク分析に加え、米国家安全保障局（NSA）、米サイバーセキュリティ・インフラセキュリティ庁（CISA）、米国家サイバー長官室... — はてなブックマーク テクノロジー / score: 85 (耐量子暗号への完全移行の前倒し発表)</description>
 </item>
 <item>
 <title>[85] LLMに攻撃方法を選ばせるRAT「Neural Override」についてまとめてみた - piyolog</title>
@@ -133,6 +149,14 @@
 <pubDate>Fri, 04 Dec 2026 00:38:32 +0000</pubDate>
 <category>はてなブックマーク テクノロジー</category>
 <description>2026年12月2日、Unit 42が、実行する攻撃をLLMに選ばせるWindows向けのリモートアクセス型マルウェア「Neural Override」の解析結果を公表しました。ここでは関連する情報をまとめます。 Neural Overrideとは何か Unit 42の解析によれば、Neural OverrideはPythonで書かれたWindows向けのRAT。Telegramのbotで操作され、... — はてなブックマーク テクノロジー / score: 85 (LLMを悪用する新種マルウェアのセキュリティ解析)</description>
+</item>
+<item>
+<title>[85] Moving to post-quantum cryptography: How enterprises can prepare now</title>
+<link>https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/</guid>
+<pubDate>Thu, 03 Dec 2026 23:55:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>On December 2, the National Security Agency (NSA) issued new cybersecurity guidance urging organizations to speed up their transition to post-quantum cryptography (PQC). While there is no immediate crisis, recent progress in human and agentic cryptanalysis underscores that organizations need practical, proven defenses to protect enterprise systems — like hybrid PQC deployments, cryptographic agility, and key rotation. Google has long championed this work. In fact, since 2015, Google has been tak — Google Cloud Blog / score: 85 (耐量子暗号への移行に関する重要なセキュリティ指針)</description>
 </item>
 <item>
 <title>[85] WireGuardがAIによる暗号解読の進展に対応しポスト量子暗号や「WireGuard v2」について公表</title>
@@ -173,6 +197,14 @@
 <pubDate>Thu, 03 Dec 2026 05:06:41 +0000</pubDate>
 <category>Simon Willison</category>
 <description>Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. — Matthew Prince , Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography Tags: apple , anthropic , encryption , openai , oracle , micr — Simon Willison / score: 85 (ポスト量子暗号への早急な移行に関する重要警告)</description>
+</item>
+<item>
+<title>[85] 京都銀行、ローン申込者情報1万人分漏えい　免許証やマイナ画像26人分も　NTTデータのシステムに不正アクセス</title>
+<link>https://www.itmedia.co.jp/news/article/2612/03/2000003658/</link>
+<guid isPermaLink="true">https://www.itmedia.co.jp/news/article/2612/03/2000003658/</guid>
+<pubDate>Thu, 03 Dec 2026 02:29:41 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>NTTデータは12月2日、京都銀行に提供している消費者ローン申し込みサイトのシステム「ローンデジタルプラットフォーム」に第三者が不正アクセスし、利用者1万638人分の氏名や住所などが漏えいしたと発表した。また26人分は、運転免許証やマイナンバーカードなど本人確認書類の画像データも漏れた。 — はてなブックマーク テクノロジー / score: 85 (金融機関システムでの大規模な情報漏えい)</description>
 </item>
 <item>
 <title>[85] OpenAIの賢い秘書エージェント「dots」が「ChatGPT Plus」でも利用可能に／単に質問へ答えるだけでなく、先回りでお助け。Slackや通話でも呼び出せる</title>
@@ -314,9 +346,9 @@
 <title>[80] 古い「Photoshop Elements」やディスク書き込みアプリでWindowsが起動不能に、Microsoftが認める／原因は「PxHlpa64.sys」ドライバー、VBS有効時に読み込めず</title>
 <link>https://forest.watch.impress.co.jp/docs/news/2161592.html</link>
 <guid isPermaLink="true">https://forest.watch.impress.co.jp/docs/news/2161592.html</guid>
-<pubDate>Thu, 03 Dec 2026 22:30:55 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>古い「Photoshop Elements」やディスク書き込みアプリでWindowsが起動不能に、Microsoftが認める／原因は「PxHlpa64.sys」ドライバー、VBS有効時に読み込めず — はてなブックマーク テクノロジー / score: 80 (Windowsが起動不能になる深刻なOS不具合)</description>
+<pubDate>Thu, 03 Dec 2026 21:45:00 +0000</pubDate>
+<category>窓の杜</category>
+<description>米Microsoftは12月2日（現地時間）、Windows 11で新たな不具合が発生していることを明らかにした。一部のデバイスで、2026年10月プレビュー更新プログラム（24H2では11月の月例更新プログラム）以降を適用し、再起動するとWindowsが起動しなくなるという。古い「PxHlpa64.sys」ドライバーが原因で、OSが再起動を繰り返したり、Windowsのロゴで応答しなくなったり、自動修復や回復画面が表示されたりする。 — 窓の杜 / score: 80 (Windowsが起動不能になる深刻なOS不具合)</description>
 </item>
 <item>
 <title>[80] Introducing mid-conversation instructions in the Gemini API</title>
@@ -365,14 +397,6 @@
 <pubDate>Thu, 03 Dec 2026 00:25:00 +0000</pubDate>
 <category>窓の杜</category>
 <description>米Googleは12月2日（現地時間）、リアルタイム音声対話モデル「Gemini 4 Live」およびリアルタイム音声翻訳モデル「Gemini 4 Live Translate」を発表した。それぞれ「Gemini 3.8 Live」と「Gemini 3.5 Live Translate」の後継で、遅延を大幅に削減。より速く自然なリアルタイムのやり取りを実現したという。 — 窓の杜 / score: 80 (Googleのリアルタイム音声モデル発表)</description>
-</item>
-<item>
-<title>[80] AWS、自律型セキュリティ「AWS Continuum」を拡張</title>
-<link>https://codezine.jp/article/detail/30555</link>
-<guid isPermaLink="true">https://codezine.jp/article/detail/30555</guid>
-<pubDate>Wed, 02 Dec 2026 23:00:00 +0000</pubDate>
-<category>CodeZine</category>
-<description> — CodeZine / score: 80 (AWSの自律型セキュリティ機能の拡張発表)</description>
 </item>
 <item>
 <title>[80] AWS helps agents do more with your data</title>
@@ -431,20 +455,20 @@
 <description>Today, AWS announces the preview of AWS Continuum for software supply chain, a capability of AWS Continuum that helps protect developers and AI agents from supply chain attacks, so teams can build on open source with confidence. Its blocking capability is now available in public preview and checks open-source packages and MCP servers before they are installed, blocking those identified as malicious. As developers and AI coding agents adopt open source quickly, vetting each package by hand is har — AWS What's New / score: 80 (ソフトウェアサプライチェーン保護のためのAWSの新機能)</description>
 </item>
 <item>
-<title>[80] Claude Managed Agents for Amazon Bedrock is now available in preview</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</guid>
-<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the model behaves. You can build long-running autonomous Claude agents that plan, write and run code, call tools, and work through long, multi-step tasks, with your agentic input and output data kept within AWS and access go — AWS What's New / score: 80 (BedrockでのClaude Managed Agentsプレビュー提供)</description>
-</item>
-<item>
 <title>[80] Amazon Ergo open weight foundation model is now available on Amazon Bedrock</title>
 <link>https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</link>
 <guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</guid>
 <pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
 <category>AWS What's New</category>
 <description>Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon Bedrock’s enterprise-grade security and data privacy protections. Developers can use Amazon Ergo to build new features, debug and modernize code, and automate multistep workflows. Fast responses help agents spend less time waiting, while low cost per task helps customers complete more work within the — AWS What's New / score: 80 (Amazon ErgoモデルのBedrockでの利用開始)</description>
+</item>
+<item>
+<title>[80] Claude Managed Agents for Amazon Bedrock is now available in preview</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</guid>
+<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the model behaves. You can build long-running autonomous Claude agents that plan, write and run code, call tools, and work through long, multi-step tasks, with your agentic input and output data kept within AWS and access go — AWS What's New / score: 80 (BedrockでのClaude Managed Agentsプレビュー提供)</description>
 </item>
 <item>
 <title>[80] 2026-11-30, Version 26.14.0 'Lithium' (LTS), @aduh95</title>
@@ -455,14 +479,6 @@
 <description>Notable Changes [ c1b8f0e971 ] - (SEMVER-MINOR) child_process : add subprocess.timedOut (Marco) #66639 [ f00c4f6430 ] - doc : add efekrskl to collaborators (Efe Karasakal) #67376 [ 293fbcc0cd ] - doc : add Philipp Dunkel to contributors (Philipp Dunkel) #67378 [ d8db12ede8 ] - doc : add christianaurichzm to collaborators (Christian Aurich Zanettini Martins) #67377 [ a2f43ceb19 ] - (SEMVER-MINOR) fs : add mkstemp() (Marco) #66484 [ 22717d1d8f ] - (SEMVER-MINOR) http : batch body spans per parser  — Node.js リリース / score: 80 (Node.js v26.14.0 (LTS) のリリース情報)</description>
 </item>
 <item>
-<title>[80] 「LibreOffice」に4件の脆弱性、細工された文書でローカルファイルが漏洩するおそれ／「26.2」系統はサポート終了、「26.8」系統への更新を</title>
-<link>https://forest.watch.impress.co.jp/docs/news/2160548.html</link>
-<guid isPermaLink="true">https://forest.watch.impress.co.jp/docs/news/2160548.html</guid>
-<pubDate>Mon, 30 Nov 2026 10:20:00 +0000</pubDate>
-<category>窓の杜</category>
-<description>独The Document Foundationは11月30日（現地時間）、オープンソースのオフィスソフト「LibreOffice」の脆弱性情報を4件公開した。いずれも「LibreOffice 26.8.2」または「LibreOffice 26.8.3」で修正済み。 — 窓の杜 / score: 80 (LibreOfficeの複数の脆弱性とアップデート情報)</description>
-</item>
-<item>
 <title>[80] Anthropic、MCPサーバーがスキルを配信する「Skills over MCP」をパブリックベータ公開 ―Tasks、Elicitationの一般提供も開始</title>
 <link>https://gihyo.jp/article/2026/11/skills-over-mcp?utm_source=feed</link>
 <guid isPermaLink="true">https://gihyo.jp/article/2026/11/skills-over-mcp?utm_source=feed</guid>
@@ -471,12 +487,44 @@
 <description>Anthropicは2026年11月24日、ClaudeおよびClaude Codeにおいて、MCPサーバーがスキルを配信できる「Skills over MCP」などの新機能の提供開始を発表した。 — gihyo.jp / score: 80 (AnthropicによるMCPの新機能とパブリックベータ公開)</description>
 </item>
 <item>
+<title>[75] AIエージェント「Manus」で「MXC」が利用可能に、Windows 11の対応デバイスで／ローカルのコマンドをOSで隔離、サンドボックスの設定に管理者権限は不要</title>
+<link>https://forest.watch.impress.co.jp/docs/news/2161833.html</link>
+<guid isPermaLink="true">https://forest.watch.impress.co.jp/docs/news/2161833.html</guid>
+<pubDate>Fri, 04 Dec 2026 05:45:00 +0000</pubDate>
+<category>窓の杜</category>
+<description>汎用AIエージェント「Manus」が、「Microsoft Execution Containers」に対応したとのこと。日本語の公式「X」アカウントで12月3日（日本時間）、Windows 11の対応デバイスで利用できるようになったことがアナウンスされた。 — 窓の杜 / score: 75 (AIエージェントのWindows対応とサンドボックス機能)</description>
+</item>
+<item>
+<title>[75] AIハッカーがPerplexityを攻撃。その狙いは、最新AIをタダで使える「マスターキー」</title>
+<link>https://www.gizmodo.jp/article/2612-autonomous-ai-hacker-attacks-perplexity/</link>
+<guid isPermaLink="true">https://www.gizmodo.jp/article/2612-autonomous-ai-hacker-attacks-perplexity/</guid>
+<pubDate>Fri, 04 Dec 2026 05:45:00 +0000</pubDate>
+<category>ギズモード・ジャパン</category>
+<description>2026年10月下旬から11月上旬にかけて、AI検索のPerplexityが自律型AIエージェントによる攻撃を受けた。狙いはAmazon Bedrockの認証情報の不正取得であり、顧客データや内部情報は流出していない。 — ギズモード・ジャパン / score: 75 (AIサービスに対するセキュリティ攻撃事例)</description>
+</item>
+<item>
+<title>[75] [AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!</title>
+<link>https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/</link>
+<guid isPermaLink="true">https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/</guid>
+<pubDate>Fri, 04 Dec 2026 04:47:10 +0000</pubDate>
+<category>Latent Space</category>
+<description>December 3, 2026 — More than $6B for the company behind Devin and one of its inference providers. — Latent Space / score: 75 (AI関連スタートアップの巨額調達ニュース)</description>
+</item>
+<item>
 <title>[75] Googleが医療特化型AI「MedGemma 2」を公開、電子カルテの参照や医学的な計算が可能でスマートフォンでもオフライン動作可能</title>
 <link>https://gigazine.net/news/20261204-google-deepmind-medgemma-2/</link>
 <guid isPermaLink="true">https://gigazine.net/news/20261204-google-deepmind-medgemma-2/</guid>
 <pubDate>Fri, 04 Dec 2026 03:55:00 +0000</pubDate>
 <category>GIGAZINE</category>
 <description>Googleが2026年12月3日に、医療分野に特化したオープンモデル「MedGemma 2」を公開しました。MedGemma 2は医療に関する質問への回答や医療画像の分析に加え、電子カルテからの患者情報の取得や診療ガイドラインに基づく計算など、外部ツールを活用した複雑な処理に対応しています。また、スマートフォンやタブレットで完全にオフラインで動作する軽量モデルも用意されています。 続きを読む... — GIGAZINE / score: 75 (Googleの医療特化型オープンAIモデル公開)</description>
+</item>
+<item>
+<title>[75] Qwen3.8-27B超え「Qwen4-35B-A3B」無償公開。Qwen3.8-Flash-Nextに匹敵</title>
+<link>https://pc.watch.impress.co.jp/docs/news/2161928.html</link>
+<guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/news/2161928.html</guid>
+<pubDate>Fri, 04 Dec 2026 03:11:04 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>Qwen3.8-27B超え「Qwen4-35B-A3B」無償公開。Qwen3.8-Flash-Nextに匹敵 — はてなブックマーク テクノロジー / score: 75 (高性能な新型LLMの無償公開ニュース)</description>
 </item>
 <item>
 <title>[75] Microsoft、音声認識モデル「MAI Transcribe 2.5」を発表 ～1時間の音声を6秒未満で書き起こし／対応言語は65に拡大、キーワードは最大1万語まで指定可能</title>
@@ -527,14 +575,6 @@
 <description>We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short. — OpenAI News / score: 75 (OpenAIのモデルアライメント測定手法の解説)</description>
 </item>
 <item>
-<title>[75] ウェブサイトを人間のように見て操作するオープンなAIエージェント「MolmoWeb 2」が登場、複雑なブラウザ操作でClaude Opus 4.6を上回る</title>
-<link>https://gigazine.net/news/20261203-ai2-molmoweb-2/</link>
-<guid isPermaLink="true">https://gigazine.net/news/20261203-ai2-molmoweb-2/</guid>
-<pubDate>Thu, 03 Dec 2026 08:40:00 +0000</pubDate>
-<category>GIGAZINE</category>
-<description>アメリカのアレン人工知能研究所(Ai2)が、ウェブサイトの画面を読み取って人間と同じようにブラウザを操作するAIエージェント「MolmoWeb 2」を発表しました。実際のウェブサイトを操作しながら学習することで従来よりも複雑なタスクをこなせるようになったほか、モデルの重みや学習データ、学習用のコードなども公開されています。 続きを読む... — GIGAZINE / score: 75 (高度なブラウザ操作を行うオープンAIエージェント)</description>
-</item>
-<item>
 <title>[75] 脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話</title>
 <link>https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
 <guid isPermaLink="true">https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
@@ -565,14 +605,6 @@
 <pubDate>Thu, 03 Dec 2026 02:30:00 +0000</pubDate>
 <category>CodeZine</category>
 <description> — CodeZine / score: 75 (OpenAIとAWSの提携拡大とBedrock提供)</description>
-</item>
-<item>
-<title>[75] Varlock is joining Cloudflare</title>
-<link>https://blog.cloudflare.com/varlock-joins-cloudflare/</link>
-<guid isPermaLink="true">https://blog.cloudflare.com/varlock-joins-cloudflare/</guid>
-<pubDate>Thu, 03 Dec 2026 00:23:51 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>Can you keep a secret? Varlock, the open-source toolkit for managing environment variables and secrets, is joining Cloudflare. But don’t worry, Varlock will remain actively developed, open source (MIT), and vendor-neutral for everyone. Secrets management underpins almost every application, yet mo... — はてなブックマーク テクノロジー / score: 75 (VarlockのCloudflare参加とオープンソース継続。)</description>
 </item>
 <item>
 <title>[75] Node.js 24.23.0(LTS)がリリース、BufferやHTTPにAPIを追加</title>
@@ -773,38 +805,6 @@
 <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
 <category>OpenAI News</category>
 <description>OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable. — OpenAI News / score: 75 (AIの安全性と標準化に関する重要な提言)</description>
-</item>
-<item>
-<title>[75] ゼロから新たにレンダリングエンジンやJavaScriptエンジンを開発するWebブラウザ「Ladybird」がアルファ版に到達。MacやLinuxで利用可能に</title>
-<link>https://www.publickey1.jp/blog/26/javascriptwebladybirdmaclinux.html</link>
-<guid isPermaLink="true">https://www.publickey1.jp/blog/26/javascriptwebladybirdmaclinux.html</guid>
-<pubDate>Sun, 29 Nov 2026 15:06:36 +0000</pubDate>
-<category>Publickey</category>
-<description>ゼロから新たにレンダリングエンジンやJavaScriptエンジンを開発しWebブラウザとして実装する「Ladybird」の開発を進めている非営利の独立団体「Ladybird Browser Initiative」は、Ladybirdがアルフ... — Publickey / score: 75 (独自エンジンのブラウザがアルファ版到達という快挙)</description>
-</item>
-<item>
-<title>[75] Hugging Face、最大1,000体のAIエージェントでルールベースのチャットボット「PyBot」を開発 ——開発用エージェントの運用ツールも公開</title>
-<link>https://gihyo.jp/article/2026/11/pybot?utm_source=feed</link>
-<guid isPermaLink="true">https://gihyo.jp/article/2026/11/pybot?utm_source=feed</guid>
-<pubDate>Sat, 28 Nov 2026 05:43:13 +0000</pubDate>
-<category>gihyo.jp</category>
-<description>Hugging Faceの研究チームは2026年11月25日、AIエージェントが9日間かけてチャットボット「PyBot」を開発した実験の結果を公表した。チームは言語モデルDeepSeek-V4.1-Flashを使うエージェントにPyBotのコードを書かせ、その数を段階的に1,000体まで増やした。 — gihyo.jp / score: 75 (多数のAIエージェントによる自動開発の実験的成果)</description>
-</item>
-<item>
-<title>[75] AIエージェントにも開発マニュアルを ―NVIDIAエンジニア、Linux 7.5に向けて“AIエージェントスキルシリーズ”を提出</title>
-<link>https://gihyo.jp/article/2026/11/daily-linux-261127?utm_source=feed</link>
-<guid isPermaLink="true">https://gihyo.jp/article/2026/11/daily-linux-261127?utm_source=feed</guid>
-<pubDate>Fri, 27 Nov 2026 07:37:00 +0000</pubDate>
-<category>gihyo.jp</category>
-<description>NVIDIA所属のエンジニアで、LinuxカーネルのStableおよびLTSブランチの共同メンテナーでもあるSasha Levinは11月26日、2027年2月以降のリリースが予定されている「Linux 7.5」に向けて、AIエージェントに特定のカーネル開発作業を行わせるための手順をまとめた「Skills」に関連する一連のパッチをLinus Torvaldsに送る意向を示した。 — gihyo.jp / score: 75 (Linuxカーネル開発へのAI活用動向)</description>
-</item>
-<item>
-<title>[75] v4.2.0</title>
-<link>https://github.com/spring-projects/spring-boot/releases/tag/v4.2.0</link>
-<guid isPermaLink="true">https://github.com/spring-projects/spring-boot/releases/tag/v4.2.0</guid>
-<pubDate>Wed, 25 Nov 2026 07:37:06 +0000</pubDate>
-<category>Spring Boot リリース</category>
-<description>⭐ New Features Refine forwarded header support #52800 Deprecate Apache Pulsar support #52752 🐞 Bug Fixes Properties migrator does not migrate some properties renamed in 4.0 #52809 Reactive web servers no longer use forwarded headers on a cloud platform after #52800 #52806 Class loading fails with 'Zip file closed' can still be thrown under concurrent access #52803 Auto-configured PulsarTransactionManager is not customized by TransactionManagerCustomizers #52783 InspectedContent records the wrong — Spring Boot リリース / score: 75 (人気フレームワークSpring Boot v4.2.0のリリース)</description>
 </item>
 </channel>
 </rss>
