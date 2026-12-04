@@ -4,7 +4,7 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Fri, 04 Dec 2026 18:08:04 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 20:06:28 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>[95] PythonのWebフレームワーク「Django」に「Django4Shell」、リモートコード実行のおそれ／修正版のv6.1.4/v6.0.11/v5.2.20が公開。ほかにも6件の脆弱性に対処</title>
@@ -719,14 +719,6 @@
 <description>Anthropicは2026年11月23日、GitHubのプルリクエスト（PR）をマージするまでの作業を支援するClaude Shipのベータ版を発表した。一般提供済みのCode Reviewに、レビューの指摘を受けて修正を試みるPR Stewardと、変更内容に応じて必要な承認者を判定するClaude Approvalsを加えた。 — gihyo.jp / score: 75 (AnthropicによるPR修正支援Claude Ship発表)</description>
 </item>
 <item>
-<title>[75] GLM-5.4: Toward Generalized Coding with Our First Loop Transformer</title>
-<link>https://simonwillison.net/2026/Nov/23/glm-54/</link>
-<guid isPermaLink="true">https://simonwillison.net/2026/Nov/23/glm-54/</guid>
-<pubDate>Mon, 23 Nov 2026 23:40:49 +0000</pubDate>
-<category>Simon Willison</category>
-<description>GLM-5.4: Toward Generalized Coding with Our First Loop Transformer GLM 5.4 is now available from Chinese AI lab Z.ai. It's their first model to use a looped transformer architecture, which they describe like this: In a standard Transformer, each layer runs once per forward pass. In a Loop Transformer, a group of weight-shared layers runs for multiple iterations, refining the hidden states from the previous pass. This gives us a deeper network without increasing the parameter count. This is the s — Simon Willison / score: 75 (ループ型トランスフォーマーを採用した新モデルの登場)</description>
-</item>
-<item>
 <title>[75] See what 6 builders are making with Gemini 4 Hydrogen</title>
 <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders/</link>
 <guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders/</guid>
@@ -805,6 +797,14 @@
 <pubDate>Fri, 04 Dec 2026 03:53:00 +0000</pubDate>
 <category>GIGAZINE</category>
 <description>中国の大手テクノロジー企業であるAlibabaがAIモデル「Qwen4-35B-A3B」を公開しました。 続きを読む... — GIGAZINE / score: 70 (Alibabaの新しい高性能ローカルAIモデル登場)</description>
+</item>
+<item>
+<title>[70] 総パラメーター数2兆7400億の巨大AIモデル「MiniMax-M4」が登場、中国製AIチップでNVIDIA製チップを使う競合AIの3倍の処理量を達成</title>
+<link>https://gigazine.net/news/20261204-minimax-m4/</link>
+<guid isPermaLink="true">https://gigazine.net/news/20261204-minimax-m4/</guid>
+<pubDate>Fri, 04 Dec 2026 02:50:00 +0000</pubDate>
+<category>GIGAZINE</category>
+<description>中国の上海に拠点を置くAI開発企業のMiniMaxが2026年12月4日に新型AIモデル「MiniMax-M4」を発表しました。MiniMax-M4は総パラメーター数が2兆7400億に達する巨大なAIモデルで、プログラミングやAIエージェントとしての性能を高めつつ、高価なメモリへの依存を減らすための新たな仕組みが導入されています。 続きを読む... — GIGAZINE / score: 70 (大規模AIモデルの発表とハードウェア効率化)</description>
 </item>
 </channel>
 </rss>
