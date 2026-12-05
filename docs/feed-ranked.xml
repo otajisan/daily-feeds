@@ -4,7 +4,7 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Sat, 05 Dec 2026 08:07:47 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 10:06:06 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>[95] PythonのWebフレームワーク「Django」に「Django4Shell」、リモートコード実行のおそれ／修正版のv6.1.4/v6.0.11/v5.2.20が公開。ほかにも6件の脆弱性に対処</title>
@@ -149,14 +149,6 @@
 <pubDate>Wed, 02 Dec 2026 18:00:01 +0000</pubDate>
 <category>Next.js Blog</category>
 <description>Next.js 16.5 introduces experimental Go support with route.go, alongside the first phase of rewriting the next start server in Go. — Next.js Blog / score: 85 (Next.js 16.5でのGo言語サポート実験)</description>
-</item>
-<item>
-<title>[85] Appleの審査を半年すり抜けたiPhoneスパイアプリの手口とは</title>
-<link>https://iphone-mania.jp/apple-609487/</link>
-<guid isPermaLink="true">https://iphone-mania.jp/apple-609487/</guid>
-<pubDate>Wed, 02 Dec 2026 14:04:33 +0000</pubDate>
-<category>iPhone Mania</category>
-<description>通信診断をうたう「MySupport」は、入れただけでは動かないiPhoneのスパイアプリでした。更新履歴から数えると、App Storeにあった期間は約半年です。偽の機能で許可を集め、コードで起動し、ロック中に録音して […] — iPhone Mania / score: 85 (AppStore審査をすり抜けたスパイアプリの手口)</description>
 </item>
 <item>
 <title>[85] Kotlin 2.5.0 Released</title>
@@ -359,20 +351,20 @@
 <description>Today, AWS announces the preview of AWS Continuum for software supply chain, a capability of AWS Continuum that helps protect developers and AI agents from supply chain attacks, so teams can build on open source with confidence. Its blocking capability is now available in public preview and checks open-source packages and MCP servers before they are installed, blocking those identified as malicious. As developers and AI coding agents adopt open source quickly, vetting each package by hand is har — AWS What's New / score: 80 (ソフトウェアサプライチェーン保護のためのAWSの新機能)</description>
 </item>
 <item>
-<title>[80] Claude Managed Agents for Amazon Bedrock is now available in preview</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</guid>
-<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the model behaves. You can build long-running autonomous Claude agents that plan, write and run code, call tools, and work through long, multi-step tasks, with your agentic input and output data kept within AWS and access go — AWS What's New / score: 80 (BedrockでのClaude Managed Agentsプレビュー提供)</description>
-</item>
-<item>
 <title>[80] Amazon Ergo open weight foundation model is now available on Amazon Bedrock</title>
 <link>https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</link>
 <guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</guid>
 <pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
 <category>AWS What's New</category>
 <description>Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon Bedrock’s enterprise-grade security and data privacy protections. Developers can use Amazon Ergo to build new features, debug and modernize code, and automate multistep workflows. Fast responses help agents spend less time waiting, while low cost per task helps customers complete more work within the — AWS What's New / score: 80 (Amazon ErgoモデルのBedrockでの利用開始)</description>
+</item>
+<item>
+<title>[80] Claude Managed Agents for Amazon Bedrock is now available in preview</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</guid>
+<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the model behaves. You can build long-running autonomous Claude agents that plan, write and run code, call tools, and work through long, multi-step tasks, with your agentic input and output data kept within AWS and access go — AWS What's New / score: 80 (BedrockでのClaude Managed Agentsプレビュー提供)</description>
 </item>
 <item>
 <title>[80] 2026-11-30, Version 26.14.0 'Lithium' (LTS), @aduh95</title>
@@ -805,6 +797,14 @@
 <pubDate>Thu, 03 Dec 2026 14:00:00 +0000</pubDate>
 <category>OpenAI News</category>
 <description>NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation. — OpenAI News / score: 70 (OpenAIを活用した高度なセキュリティツール。)</description>
+</item>
+<item>
+<title>[70] 富岳への不正アクセス 理研が謝罪</title>
+<link>https://news.yahoo.co.jp/pickup/6604969?source=rss</link>
+<guid isPermaLink="true">https://news.yahoo.co.jp/pickup/6604969?source=rss</guid>
+<pubDate>Thu, 03 Dec 2026 13:42:02 +0000</pubDate>
+<category>Yahoo!ニュース IT</category>
+<description> — Yahoo!ニュース IT / score: 70 (スーパーコンピュータ富岳への不正アクセス)</description>
 </item>
 </channel>
 </rss>
