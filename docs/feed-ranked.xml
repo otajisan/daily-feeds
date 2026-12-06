@@ -4,7 +4,7 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Sun, 06 Dec 2026 06:10:01 +0000</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 08:07:41 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>[95] PythonのWebフレームワーク「Django」に「Django4Shell」、リモートコード実行のおそれ／修正版のv6.1.4/v6.0.11/v5.2.20が公開。ほかにも6件の脆弱性に対処</title>
@@ -109,6 +109,14 @@
 <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
 <category>AWS What's New</category>
 <description>AWS AI Factories now offer Claude models from Anthropic and models from OpenAI through Amazon Bedrock, with inference running in customers’ own data centers. AWS AI Factories provide dedicated, fully managed AI infrastructure and AWS services in customers’ data centers. With this launch, customers can use Claude and OpenAI models for workloads with strict security, regulatory, and data sovereignty requirements. Each AWS AI Factory combines AI accelerators, high-performance networking, compute, s — AWS What's New / score: 88 (AWS AI FactoriesによるオンプレミスAIモデル提供)</description>
+</item>
+<item>
+<title>[85] Moving to post-quantum cryptography: How enterprises can prepare now</title>
+<link>https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/</guid>
+<pubDate>Thu, 03 Dec 2026 23:55:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>On December 2, the National Security Agency (NSA) issued new cybersecurity guidance urging organizations to speed up their transition to post-quantum cryptography (PQC). While there is no immediate crisis, recent progress in human and agentic cryptanalysis underscores that organizations need practical, proven defenses to protect enterprise systems — like hybrid PQC deployments, cryptographic agility, and key rotation. Google has long championed this work. In fact, since 2015, Google has been tak — Google Cloud Blog / score: 85 (耐量子暗号への移行に関する重要なセキュリティ指針)</description>
 </item>
 <item>
 <title>[85] Quoting Matthew Prince</title>
@@ -253,6 +261,14 @@
 <pubDate>Thu, 03 Dec 2026 18:00:00 +0000</pubDate>
 <category>Google AI Blog</category>
 <description>Update system instructions and tools mid-conversation while preserving your prompt cache. — Google AI Blog / score: 80 (Gemini APIの会話中指示更新機能の追加)</description>
+</item>
+<item>
+<title>[80] Announcing GKE self-service scaling to 5,000 nodes, in five minutes or less</title>
+<link>https://cloud.google.com/blog/products/containers-kubernetes/fast-self-service-gke-scaling-to-5000-nodes/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/products/containers-kubernetes/fast-self-service-gke-scaling-to-5000-nodes/</guid>
+<pubDate>Thu, 03 Dec 2026 17:00:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>Do you have a workload that needs a lot of nodes, stat ? Good news! You can now scale a Google Kubernetes Engine (GKE) cluster to 5,000 nodes without putting in a support ticket, and scale to that level in under five minutes. Historically, achieving this kind of elite scale has been hard: You need to open support tickets, engage with GKE engineering teams, and wait for them to override default configurations and adjust hidden flags. When managing dozens of clusters across an enterprise, this can — Google Cloud Blog / score: 80 (GKEの大規模スケーリング性能の大幅向上)</description>
 </item>
 <item>
 <title>[80] 「Wireshark 5.0」が正式版に、配色テーマや「Lua」デバッガーを搭載／Windows版は「Windows 10 バージョン 21H2」「Windows Server 2022」以降が必要に</title>
@@ -727,6 +743,14 @@
 <description> — Hugging Face Blog / score: 70 (エッジデバイス向け最新AIモデルの登場)</description>
 </item>
 <item>
+<title>[70] Flattening PostgreSQL vector index memory with AlloyDB ScaNN</title>
+<link>https://cloud.google.com/blog/products/databases/alloydb-scann-index-automatic-vector-compression/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/products/databases/alloydb-scann-index-automatic-vector-compression/</guid>
+<pubDate>Thu, 03 Dec 2026 17:00:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>Scaling your retrieval-augmented generation (RAG) applications doesn’t have to mean compromising on search performance. The ScaNN index in AlloyDB brings Google Research’s state-of-the-art vector indexing directly into PostgreSQL, delivering rapid, high-recall approximate nearest neighbor (ANN) search over large-scale, high-dimensional datasets, and pairing with AlloyDB's native BM25 full-text indexing for hybrid search . AlloyDB’s ScaNN index applies built-in vector compression, during index cr — Google Cloud Blog / score: 70 (AlloyDBによるベクトル検索の最適化手法)</description>
+</item>
+<item>
 <title>[70] Molmo 3: Bringing 3D understanding and grounding to an open vision-language model</title>
 <link>https://huggingface.co/blog/allenai/molmo3</link>
 <guid isPermaLink="true">https://huggingface.co/blog/allenai/molmo3</guid>
@@ -781,30 +805,6 @@
 <pubDate>Wed, 02 Dec 2026 15:53:35 +0000</pubDate>
 <category>Publickey</category>
 <description>Amazon Web Services（AWS）は、米ラスベガスで11月30日から開催中の年次イベント「AWS re:Invent 2026」で、マルチクラウドに対応したAIエージェントの発見機能を備える「AWS Continuum for... — Publickey / score: 70 (マルチクラウドでのAIエージェント管理機能)</description>
-</item>
-<item>
-<title>[70] Value classes in Kotlin 2.5.0 and beyond</title>
-<link>https://blog.jetbrains.com/kotlin/2026/12/value-classes-in-kotlin-2-5-0-and-beyond/</link>
-<guid isPermaLink="true">https://blog.jetbrains.com/kotlin/2026/12/value-classes-in-kotlin-2-5-0-and-beyond/</guid>
-<pubDate>Wed, 02 Dec 2026 11:35:32 +0000</pubDate>
-<category>Kotlin Blog</category>
-<description>Kotlin 2.5.0 brings a long-awaited feature: full value classes! They are available in the Alpha stage, and in this blog post we’ll explain what full value classes are, how they compare to data classes, and how they connect to Project Valhalla on the JVM. Full value classes represent the next step towards ergonomic data-oriented programming […] — Kotlin Blog / score: 70 (Kotlin新バージョンのバリュークラス解説)</description>
-</item>
-<item>
-<title>[70] AWS Ops Agent for FinOps (Preview. Formerly known as AWS FinOps Agent) now works across your AWS Organization</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-finops/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-finops/</guid>
-<pubDate>Wed, 02 Dec 2026 08:24:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>AWS Ops Agent for FinOps (preview) investigates cost anomalies, answers cost questions and runs recurring cost reports for FinOps and finance teams. You can now set up one agent for your whole AWS Organization from your management account or a delegated administrator account. It gets read-only access to cost and usage data across your member accounts, plus Amazon CloudWatch metrics and AWS CloudTrail activity for investigations. The agent can also answer questions in natural language from your A — AWS What's New / score: 70 (FinOps向けAWS Ops Agentの機能拡張プレビュー)</description>
-</item>
-<item>
-<title>[70] AWS Ops Agent integrates with Well-Architected optimization</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization/</guid>
-<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>AWS Ops Agent (formerly DevOps Agent) integrates with Well-Architected optimization, a service provided by AWS Support, to provide recommendations across cost, security, resilience, and performance. It prioritizes recommendations based on your business goals, impact, and effort, and provides ready-to-use AWS Systems Manager (SSM) runbooks to automate supported fixes. You can also upload AWS CloudFormation, Terraform, or AWS Cloud Development Kit (AWS CDK) files to get specific infrastructure as  — AWS What's New / score: 70 (AWS Ops AgentとWell-Architectedの統合)</description>
 </item>
 </channel>
 </rss>
