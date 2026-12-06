@@ -4,7 +4,7 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Sun, 06 Dec 2026 20:06:15 +0000</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 22:05:47 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>[95] PythonのWebフレームワーク「Django」に「Django4Shell」、リモートコード実行のおそれ／修正版のv6.1.4/v6.0.11/v5.2.20が公開。ほかにも6件の脆弱性に対処</title>
@@ -343,20 +343,20 @@
 <description>Today, AWS announces the preview of AWS Continuum for software supply chain, a capability of AWS Continuum that helps protect developers and AI agents from supply chain attacks, so teams can build on open source with confidence. Its blocking capability is now available in public preview and checks open-source packages and MCP servers before they are installed, blocking those identified as malicious. As developers and AI coding agents adopt open source quickly, vetting each package by hand is har — AWS What's New / score: 80 (ソフトウェアサプライチェーン保護のためのAWSの新機能)</description>
 </item>
 <item>
-<title>[80] Amazon Ergo open weight foundation model is now available on Amazon Bedrock</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</guid>
-<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon Bedrock’s enterprise-grade security and data privacy protections. Developers can use Amazon Ergo to build new features, debug and modernize code, and automate multistep workflows. Fast responses help agents spend less time waiting, while low cost per task helps customers complete more work within the — AWS What's New / score: 80 (Amazon ErgoモデルのBedrockでの利用開始)</description>
-</item>
-<item>
 <title>[80] Claude Managed Agents for Amazon Bedrock is now available in preview</title>
 <link>https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</link>
 <guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</guid>
 <pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
 <category>AWS What's New</category>
 <description>Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the model behaves. You can build long-running autonomous Claude agents that plan, write and run code, call tools, and work through long, multi-step tasks, with your agentic input and output data kept within AWS and access go — AWS What's New / score: 80 (BedrockでのClaude Managed Agentsプレビュー提供)</description>
+</item>
+<item>
+<title>[80] Amazon Ergo open weight foundation model is now available on Amazon Bedrock</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</guid>
+<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon Bedrock’s enterprise-grade security and data privacy protections. Developers can use Amazon Ergo to build new features, debug and modernize code, and automate multistep workflows. Fast responses help agents spend less time waiting, while low cost per task helps customers complete more work within the — AWS What's New / score: 80 (Amazon ErgoモデルのBedrockでの利用開始)</description>
 </item>
 <item>
 <title>[80] 2026-11-30, Version 26.14.0 'Lithium' (LTS), @aduh95</title>
@@ -421,14 +421,6 @@
 <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
 <category>OpenAI News</category>
 <description>We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short. — OpenAI News / score: 75 (OpenAIのモデルアライメント測定手法の解説)</description>
-</item>
-<item>
-<title>[75] 脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話</title>
-<link>https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-<guid isPermaLink="true">https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-<pubDate>Thu, 03 Dec 2026 08:31:57 +0000</pubDate>
-<category>Qiita 人気記事</category>
-<description>🐛この記事の概要 生成AIの普及により、攻撃の自動化や、AIを組み込んだアプリ特有の脆弱性が話題になることが増えてきました。そのような状況で、改めて脆弱性について調べている人も多いのではないかと思います。そして、こんなことを思うこともあるのではないでしょうか？ 「脆弱性に... — Qiita 人気記事 / score: 75 (脆弱性アプリ作成と多様な攻撃手法の解説本)</description>
 </item>
 <item>
 <title>[75] Laravel、Go向けWebフレームワーク「Laravel Go」のベータ版を公開</title>
@@ -711,14 +703,6 @@
 <description>AWS Ops Agent (formerly AWS DevOps Agent) now guides you through executing the mitigation plan so you can move from root cause to resolution faster while staying in control. Finding the root cause is only part of incident response. You still need to act on it safely. With directed mitigation plans, you define which actions AWS Ops Agent can take and approve actions before they run. AWS Ops Agent checks that each action is safe to apply before it runs, confirms afterward that the issue is resolve — AWS What's New / score: 72 (AWS Ops Agentの迅速なインシデント軽減支援)</description>
 </item>
 <item>
-<title>[70] EUのAI開発プロジェクト「OpenEuroLLM」が初のオープンモデル「Prelude 9B」を発表</title>
-<link>https://gigazine.net/news/20261204-openeurollm-prelude-9b/</link>
-<guid isPermaLink="true">https://gigazine.net/news/20261204-openeurollm-prelude-9b/</guid>
-<pubDate>Fri, 04 Dec 2026 05:53:00 +0000</pubDate>
-<category>GIGAZINE</category>
-<description>EUのデジタル・ヨーロッパ計画の支援を受けて2025年に発足した、全公用語および社会・経済的に重要な言語に対応した完全オープンソースの基盤大規模言語モデル(LLM)群を開発するヨーロッパの官民共同プロジェクトが「OpenEuroLLM」です。そんなOpenEuroLLMが、初のオープンモデルとなる「Prelude 9B」を発表しました。 続きを読む... — GIGAZINE / score: 70 (EU支援のオープンLLMプロジェクトのモデル発表)</description>
-</item>
-<item>
 <title>[70] Google、「Gemini 4 Argon」を「Gemini API」で非推奨に ～一般提供からわずか2カ月／12月15日からは「Carbon」へ自動で振り替え</title>
 <link>https://forest.watch.impress.co.jp/docs/news/2161875.html</link>
 <guid isPermaLink="true">https://forest.watch.impress.co.jp/docs/news/2161875.html</guid>
@@ -805,6 +789,22 @@
 <pubDate>Wed, 02 Dec 2026 15:53:35 +0000</pubDate>
 <category>Publickey</category>
 <description>Amazon Web Services（AWS）は、米ラスベガスで11月30日から開催中の年次イベント「AWS re:Invent 2026」で、マルチクラウドに対応したAIエージェントの発見機能を備える「AWS Continuum for... — Publickey / score: 70 (マルチクラウドでのAIエージェント管理機能)</description>
+</item>
+<item>
+<title>[70] Value classes in Kotlin 2.5.0 and beyond</title>
+<link>https://blog.jetbrains.com/kotlin/2026/12/value-classes-in-kotlin-2-5-0-and-beyond/</link>
+<guid isPermaLink="true">https://blog.jetbrains.com/kotlin/2026/12/value-classes-in-kotlin-2-5-0-and-beyond/</guid>
+<pubDate>Wed, 02 Dec 2026 11:35:32 +0000</pubDate>
+<category>Kotlin Blog</category>
+<description>Kotlin 2.5.0 brings a long-awaited feature: full value classes! They are available in the Alpha stage, and in this blog post we’ll explain what full value classes are, how they compare to data classes, and how they connect to Project Valhalla on the JVM. Full value classes represent the next step towards ergonomic data-oriented programming […] — Kotlin Blog / score: 70 (Kotlin新バージョンのバリュークラス解説)</description>
+</item>
+<item>
+<title>[70] AWS Ops Agent for FinOps (Preview. Formerly known as AWS FinOps Agent) now works across your AWS Organization</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-finops/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-finops/</guid>
+<pubDate>Wed, 02 Dec 2026 08:24:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>AWS Ops Agent for FinOps (preview) investigates cost anomalies, answers cost questions and runs recurring cost reports for FinOps and finance teams. You can now set up one agent for your whole AWS Organization from your management account or a delegated administrator account. It gets read-only access to cost and usage data across your member accounts, plus Amazon CloudWatch metrics and AWS CloudTrail activity for investigations. The agent can also answer questions in natural language from your A — AWS What's New / score: 70 (FinOps向けAWS Ops Agentの機能拡張プレビュー)</description>
 </item>
 </channel>
 </rss>
