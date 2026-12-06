@@ -4,7 +4,7 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Sat, 05 Dec 2026 22:05:38 +0000</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 00:16:47 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>[95] PythonのWebフレームワーク「Django」に「Django4Shell」、リモートコード実行のおそれ／修正版のv6.1.4/v6.0.11/v5.2.20が公開。ほかにも6件の脆弱性に対処</title>
@@ -351,20 +351,20 @@
 <description>Today, AWS announces the preview of AWS Continuum for software supply chain, a capability of AWS Continuum that helps protect developers and AI agents from supply chain attacks, so teams can build on open source with confidence. Its blocking capability is now available in public preview and checks open-source packages and MCP servers before they are installed, blocking those identified as malicious. As developers and AI coding agents adopt open source quickly, vetting each package by hand is har — AWS What's New / score: 80 (ソフトウェアサプライチェーン保護のためのAWSの新機能)</description>
 </item>
 <item>
-<title>[80] Amazon Ergo open weight foundation model is now available on Amazon Bedrock</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</guid>
-<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon Bedrock’s enterprise-grade security and data privacy protections. Developers can use Amazon Ergo to build new features, debug and modernize code, and automate multistep workflows. Fast responses help agents spend less time waiting, while low cost per task helps customers complete more work within the — AWS What's New / score: 80 (Amazon ErgoモデルのBedrockでの利用開始)</description>
-</item>
-<item>
 <title>[80] Claude Managed Agents for Amazon Bedrock is now available in preview</title>
 <link>https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</link>
 <guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</guid>
 <pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
 <category>AWS What's New</category>
 <description>Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the model behaves. You can build long-running autonomous Claude agents that plan, write and run code, call tools, and work through long, multi-step tasks, with your agentic input and output data kept within AWS and access go — AWS What's New / score: 80 (BedrockでのClaude Managed Agentsプレビュー提供)</description>
+</item>
+<item>
+<title>[80] Amazon Ergo open weight foundation model is now available on Amazon Bedrock</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</guid>
+<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon Bedrock’s enterprise-grade security and data privacy protections. Developers can use Amazon Ergo to build new features, debug and modernize code, and automate multistep workflows. Fast responses help agents spend less time waiting, while low cost per task helps customers complete more work within the — AWS What's New / score: 80 (Amazon ErgoモデルのBedrockでの利用開始)</description>
 </item>
 <item>
 <title>[80] 2026-11-30, Version 26.14.0 'Lithium' (LTS), @aduh95</title>
@@ -397,14 +397,6 @@
 <pubDate>Fri, 04 Dec 2026 04:47:10 +0000</pubDate>
 <category>Latent Space</category>
 <description>December 3, 2026 — More than $6B for the company behind Devin and one of its inference providers. — Latent Space / score: 75 (AI関連スタートアップの巨額調達ニュース)</description>
-</item>
-<item>
-<title>[75] Googleが医療特化型AI「MedGemma 2」を公開、電子カルテの参照や医学的な計算が可能でスマートフォンでもオフライン動作可能</title>
-<link>https://gigazine.net/news/20261204-google-deepmind-medgemma-2/</link>
-<guid isPermaLink="true">https://gigazine.net/news/20261204-google-deepmind-medgemma-2/</guid>
-<pubDate>Fri, 04 Dec 2026 03:55:00 +0000</pubDate>
-<category>GIGAZINE</category>
-<description>Googleが2026年12月3日に、医療分野に特化したオープンモデル「MedGemma 2」を公開しました。MedGemma 2は医療に関する質問への回答や医療画像の分析に加え、電子カルテからの患者情報の取得や診療ガイドラインに基づく計算など、外部ツールを活用した複雑な処理に対応しています。また、スマートフォンやタブレットで完全にオフラインで動作する軽量モデルも用意されています。 続きを読む... — GIGAZINE / score: 75 (Googleの医療特化型オープンAIモデル公開)</description>
 </item>
 <item>
 <title>[75] Microsoft、音声認識モデル「MAI Transcribe 2.5」を発表 ～1時間の音声を6秒未満で書き起こし／対応言語は65に拡大、キーワードは最大1万語まで指定可能</title>
@@ -751,14 +743,6 @@
 <description>米Googleは12月1日付けのリリースノートで、「Gemini 4 Argon」（gemini-4-argon）を「Gemini API」で非推奨にしたと発表した。12月15日からは「Google AI Studio」で選択できなくなり、同モデル宛てのAPIリクエストは自動で「Gemini 4 Carbon」（gemini-4-carbon）へ振り替えられる。料金も「Carbon」のものが適用される。 — 窓の杜 / score: 70 (主要なAPIモデルの非推奨化と自動振り替え)</description>
 </item>
 <item>
-<title>[70] ローカルで動く高性能AI「Qwen4-35B-A3B」が登場、Qwen3.8-Flash-Nextと同等性能</title>
-<link>https://gigazine.net/news/20261204-qwen4-35b-a3b/</link>
-<guid isPermaLink="true">https://gigazine.net/news/20261204-qwen4-35b-a3b/</guid>
-<pubDate>Fri, 04 Dec 2026 03:53:00 +0000</pubDate>
-<category>GIGAZINE</category>
-<description>中国の大手テクノロジー企業であるAlibabaがAIモデル「Qwen4-35B-A3B」を公開しました。 続きを読む... — GIGAZINE / score: 70 (Alibabaの新しい高性能ローカルAIモデル登場)</description>
-</item>
-<item>
 <title>[70] OpenAIやAnthropicなど8社、耐量子暗号への早期移行を促す米政府の指針を支持 ——Cloudflareは移行完了目標を2029年から2027年末に前倒し</title>
 <link>https://gihyo.jp/article/2026/12/post-quantum-cryptography-joint-statement?utm_source=feed</link>
 <guid isPermaLink="true">https://gihyo.jp/article/2026/12/post-quantum-cryptography-joint-statement?utm_source=feed</guid>
@@ -805,6 +789,22 @@
 <pubDate>Thu, 03 Dec 2026 13:42:02 +0000</pubDate>
 <category>Yahoo!ニュース IT</category>
 <description> — Yahoo!ニュース IT / score: 70 (スーパーコンピュータ富岳への不正アクセス)</description>
+</item>
+<item>
+<title>[70] Spring AI Agent for Java and Kotlin: The Next Step in the JetBrains–Spring Partnership</title>
+<link>https://blog.jetbrains.com/kotlin/2026/12/spring-ai-agent-for-java-and-kotlin-the-next-step-in-the-jetbrains-spring-partnership/</link>
+<guid isPermaLink="true">https://blog.jetbrains.com/kotlin/2026/12/spring-ai-agent-for-java-and-kotlin-the-next-step-in-the-jetbrains-spring-partnership/</guid>
+<pubDate>Thu, 03 Dec 2026 09:15:32 +0000</pubDate>
+<category>Kotlin Blog</category>
+<description>Today, the Spring team, in strategic collaboration with JetBrains, released Spring AI Agent, a new experimental project for building reliable AI agents inside Spring Boot applications. It shares core design principles with – and was inspired by – Koog, JetBrains’ open-source agent framework for Java and Kotlin. The Spring team develops and maintains the core […] — Kotlin Blog / score: 70 (Spring AI AgentのリリースとSpringエコシステムの展開)</description>
+</item>
+<item>
+<title>[70] LLMにRISC-Vコンピューターを組み込みLinuxを起動する「QwenLinux」</title>
+<link>https://gihyo.jp/article/2026/12/qwenlinux?utm_source=feed</link>
+<guid isPermaLink="true">https://gihyo.jp/article/2026/12/qwenlinux?utm_source=feed</guid>
+<pubDate>Thu, 03 Dec 2026 07:05:00 +0000</pubDate>
+<category>gihyo.jp</category>
+<description>Fermion Researchの研究チームは2026年12月2日、大規模言語モデルQwen3.5-0.8Bに32ビットのRISC-Vコンピューターを組み込み、その内部でLinuxを起動する実験「QwenLinux」を発表した。 — gihyo.jp / score: 70 (LLM内部でLinuxを起動するユニークな実験)</description>
 </item>
 </channel>
 </rss>
