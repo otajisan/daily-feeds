@@ -4,7 +4,7 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Mon, 07 Dec 2026 20:06:30 +0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 22:06:32 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>[95] PythonのWebフレームワーク「Django」に「Django4Shell」、リモートコード実行のおそれ／修正版のv6.1.4/v6.0.11/v5.2.20が公開。ほかにも6件の脆弱性に対処</title>
@@ -45,14 +45,6 @@
 <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
 <category>OpenAI News</category>
 <description>Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards. — OpenAI News / score: 90 (主要テック企業によるポスト量子暗号移行の共同声明)</description>
-</item>
-<item>
-<title>[90] 「GitHub」への非公開脆弱性報告が急増、トリアージが追いつかず／2026年は8月までで前年の8.4倍に、未対応は4万件超で全体の37.6％に</title>
-<link>https://forest.watch.impress.co.jp/docs/news/2161158.html</link>
-<guid isPermaLink="true">https://forest.watch.impress.co.jp/docs/news/2161158.html</guid>
-<pubDate>Wed, 02 Dec 2026 07:13:00 +0000</pubDate>
-<category>窓の杜</category>
-<description>米GitHubは11月30日（現地時間）、非公開で脆弱性を報告できる機能「Private vulnerability reporting」（PVR）の利用状況を公式ブログで明らかにした。寄せられる報告が急増しており、メンテナー側の対応が追いついていない現状が浮き彫りになっている。 — 窓の杜 / score: 90 (GitHubへの脆弱性報告急増とトリアージ遅延)</description>
 </item>
 <item>
 <title>[90] ty 1.0</title>
@@ -183,14 +175,6 @@
 <description>GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets. — OpenAI News / score: 85 (次世代AIモデルによるタンパク質設計能力の画期的発表)</description>
 </item>
 <item>
-<title>[85] OpenAI and Cisco introduce Shirudo</title>
-<link>https://openai.com/index/introducing-shirudo</link>
-<guid isPermaLink="true">https://openai.com/index/introducing-shirudo</guid>
-<pubDate>Mon, 23 Nov 2026 21:20:00 +0000</pubDate>
-<category>OpenAI News</category>
-<description>OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches. — OpenAI News / score: 85 (OpenAIとCiscoによるLinux用オープンソースランタイム発表)</description>
-</item>
-<item>
 <title>[82] ［速報］AWS、「DuckDB SQL」をAWS共通のデータ分析言語に採用。Amazon Athena、Amazon EMR、Amazon Redshiftが同じクエリ言語に</title>
 <link>https://www.publickey1.jp/blog/26/awsduckdb_sqlawsamazon_athenaamazon_emramazon_redshift.html</link>
 <guid isPermaLink="true">https://www.publickey1.jp/blog/26/awsduckdb_sqlawsamazon_athenaamazon_emramazon_redshift.html</guid>
@@ -295,20 +279,20 @@
 <description>Today, AWS announces the preview of AWS Continuum for software supply chain, a capability of AWS Continuum that helps protect developers and AI agents from supply chain attacks, so teams can build on open source with confidence. Its blocking capability is now available in public preview and checks open-source packages and MCP servers before they are installed, blocking those identified as malicious. As developers and AI coding agents adopt open source quickly, vetting each package by hand is har — AWS What's New / score: 80 (ソフトウェアサプライチェーン保護のためのAWSの新機能)</description>
 </item>
 <item>
-<title>[80] Amazon Ergo open weight foundation model is now available on Amazon Bedrock</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</guid>
-<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon Bedrock’s enterprise-grade security and data privacy protections. Developers can use Amazon Ergo to build new features, debug and modernize code, and automate multistep workflows. Fast responses help agents spend less time waiting, while low cost per task helps customers complete more work within the — AWS What's New / score: 80 (Amazon ErgoモデルのBedrockでの利用開始)</description>
-</item>
-<item>
 <title>[80] Claude Managed Agents for Amazon Bedrock is now available in preview</title>
 <link>https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</link>
 <guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</guid>
 <pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
 <category>AWS What's New</category>
 <description>Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the model behaves. You can build long-running autonomous Claude agents that plan, write and run code, call tools, and work through long, multi-step tasks, with your agentic input and output data kept within AWS and access go — AWS What's New / score: 80 (BedrockでのClaude Managed Agentsプレビュー提供)</description>
+</item>
+<item>
+<title>[80] Amazon Ergo open weight foundation model is now available on Amazon Bedrock</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</guid>
+<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon Bedrock’s enterprise-grade security and data privacy protections. Developers can use Amazon Ergo to build new features, debug and modernize code, and automate multistep workflows. Fast responses help agents spend less time waiting, while low cost per task helps customers complete more work within the — AWS What's New / score: 80 (Amazon ErgoモデルのBedrockでの利用開始)</description>
 </item>
 <item>
 <title>[80] 2026-11-30, Version 26.14.0 'Lithium' (LTS), @aduh95</title>
@@ -805,6 +789,22 @@
 <pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
 <category>AWS What's New</category>
 <description>Today at AWS re:Invent, AWS announced new cost visibility capabilities for Amazon Bedrock AgentCore, helping organizations monitor, allocate, and optimize AI agent spending at scale. Unlike traditional applications, AI agents dynamically select models, invoke tools, and execute multi-step workflows, making costs difficult to predict. AgentCore now provides near-real-time cost estimates across agents, sessions, and AWS accounts, helping teams manage spending as they scale from pilot to production — AWS What's New / score: 70 (Bedrock AgentCoreのコスト可視化機能の追加)</description>
+</item>
+<item>
+<title>[70] Amazon Athena powered by DuckDB, now available in preview</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb</guid>
+<pubDate>Tue, 01 Dec 2026 14:59:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Amazon Athena powered by DuckDB, now in preview, brings the speed and simplicity of DuckDB, the open-source analytical database, to Athena’s serverless, fully managed query service. Queries now run up to 2x faster and cost up to 50% less on large datasets compared to Athena version 3. Athena can spread a single query across many nodes, returning results in seconds on tens of terabytes of data. AI agents often run many exploratory queries before they answer a single question. With Athena powered  — AWS What's New / score: 70 (AthenaでDuckDBが利用可能になり高速化)</description>
+</item>
+<item>
+<title>[70] Amazon EKS announces support for agent and workload identity (Preview)</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/eks-supports-iam-for-agents-preview/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/eks-supports-iam-for-agents-preview/</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Today, Amazon Elastic Kubernetes Service (Amazon EKS) announces support for agent and workload identity from AWS Identity and Access Management (IAM) , in preview. An IAM role controls what a pod can access in AWS. Now Amazon EKS Pod Identity also gives each agent or workload its own verifiable identity. That identity stays with the workload regardless of which role it uses. So you can grant access to a specific workload and audit its activity against a single identity, both inside and outside A — AWS What's New / score: 70 (EKSがIAMエージェントおよびワークロードアイデンティティをサポート)</description>
 </item>
 </channel>
 </rss>
