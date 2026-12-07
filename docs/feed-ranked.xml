@@ -4,7 +4,7 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Mon, 07 Dec 2026 06:15:07 +0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 08:10:04 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>[95] PythonのWebフレームワーク「Django」に「Django4Shell」、リモートコード実行のおそれ／修正版のv6.1.4/v6.0.11/v5.2.20が公開。ほかにも6件の脆弱性に対処</title>
@@ -13,14 +13,6 @@
 <pubDate>Thu, 03 Dec 2026 01:45:00 +0000</pubDate>
 <category>窓の杜</category>
 <description>「Python」向けWebアプリケーションフレームワーク「Django」で12月2日（協定世界時）、「Django4Shell」と呼ばれる脆弱性が公表された。悪用されると、リモートコード実行（RCE）につながるおそれがある。「CVE-2026-124827」として追跡されており、発見者は深刻度を「Critical」としている。 — 窓の杜 / score: 95 (Djangoのリモートコード実行脆弱性修正と注意喚起)</description>
-</item>
-<item>
-<title>[95] 「Google Chrome 158」で“致命的”なもの21件を含む229件の脆弱性修正／Windows/Mac向けの拡張安定版にも151件のセキュリティ修正</title>
-<link>https://forest.watch.impress.co.jp/docs/news/2161111.html</link>
-<guid isPermaLink="true">https://forest.watch.impress.co.jp/docs/news/2161111.html</guid>
-<pubDate>Wed, 02 Dec 2026 03:57:00 +0000</pubDate>
-<category>窓の杜</category>
-<description>米Googleは12月1日（現地時間）、デスクトップ向け「Google Chrome」の安定（Stable）チャネルをアップデートした。Windows/Mac環境にはv158.0.8127.107/.108、Linux環境にはv158.0.8127.107が、今後数日から数週間のうちに展開される。 — 窓の杜 / score: 95 (主要ブラウザの多数の脆弱性を修正する重要アプデ)</description>
 </item>
 <item>
 <title>[95] Upcoming Next.js December Security Release</title>
@@ -61,14 +53,6 @@
 <pubDate>Wed, 02 Dec 2026 07:13:00 +0000</pubDate>
 <category>窓の杜</category>
 <description>米GitHubは11月30日（現地時間）、非公開で脆弱性を報告できる機能「Private vulnerability reporting」（PVR）の利用状況を公式ブログで明らかにした。寄せられる報告が急増しており、メンテナー側の対応が追いついていない現状が浮き彫りになっている。 — 窓の杜 / score: 90 (GitHubへの脆弱性報告急増とトリアージ遅延)</description>
-</item>
-<item>
-<title>[90] 「OpenSSL」の修正版が公開、最大16件の脆弱性に対処／12月1日に公表した4件と、11月に公表済みの12件に対応</title>
-<link>https://forest.watch.impress.co.jp/docs/news/2161045.html</link>
-<guid isPermaLink="true">https://forest.watch.impress.co.jp/docs/news/2161045.html</guid>
-<pubDate>Wed, 02 Dec 2026 01:40:00 +0000</pubDate>
-<category>窓の杜</category>
-<description>SSL/TLSプロトコルを実装したオープンソースライブラリ「OpenSSL」の開発チームは12月1日（日本時間）、「OpenSSL」のセキュリティアップデートを実施した。以下のバージョンが利用可能。 — 窓の杜 / score: 90 (OpenSSLの複数脆弱性に対処する重要なセキュリティアップデート)</description>
 </item>
 <item>
 <title>[90] ty 1.0</title>
@@ -805,6 +789,22 @@
 <pubDate>Tue, 01 Dec 2026 20:18:12 +0000</pubDate>
 <category>Latent Space</category>
 <description>Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube ( https://youtu.be/RxhG9QCs7bI ) for the demos, slides, an... — Latent Space / score: 70 (Google DeepMindのGemini 4に関する詳細)</description>
+</item>
+<item>
+<title>[70] AWS builds for more ambitious agents</title>
+<link>https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/</link>
+<guid isPermaLink="true">https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/</guid>
+<pubDate>Tue, 01 Dec 2026 17:52:24 +0000</pubDate>
+<category>AWS News Blog</category>
+<description>At re:Invent, AWS announced Amazon Ergo, AWS Greenlight, and new Bedrock, Graviton5, and Trainium capabilities to help customers run AI agents at scale with the right quality, cost, and control. — AWS News Blog / score: 70 (大規模AIエージェント向けのAWS新機能発表まとめ)</description>
+</item>
+<item>
+<title>[70] CellGemma: Predicting cell responses to help accelerate cancer research</title>
+<link>https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/</link>
+<guid isPermaLink="true">https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/</guid>
+<pubDate>Tue, 01 Dec 2026 17:01:46 +0000</pubDate>
+<category>Google DeepMind</category>
+<description> — Google DeepMind / score: 70 (がん研究を加速する細胞応答予測AIモデルの発表)</description>
 </item>
 </channel>
 </rss>
