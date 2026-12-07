@@ -4,8 +4,32 @@
 <title>daily-feeds</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Mon, 07 Dec 2026 18:08:12 +0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 20:06:30 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>AWS Quick introduces usage datasets for organization-wide observability</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-introduces-usage-datasets-organization-wide-observability/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-introduces-usage-datasets-organization-wide-observability/</guid>
+<pubDate>Mon, 07 Dec 2026 19:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>AWS Quick now provides usage datasets that help administrators monitor adoption and resource consumption across their organization. With usage datasets, administrators can understand who uses Quick, how usage compares across desktop and web, how agent hours are consumed by service, and how users rate responses. This gives organizations the visibility they need for usage reporting, resource planning, and internal cost allocation. A guided, open source setup script delivers Quick usage logs to an  — AWS What's New / score: 50 ()</description>
+</item>
+<item>
+<title>HashiCorp GitHub リポジトリ群へのソフトウェアサプライチェーン攻撃の概要と対応指針 - GMO Flatt Security Blog</title>
+<link>https://blog.flatt.tech/entry/hashicorp_repo_compromise</link>
+<guid isPermaLink="true">https://blog.flatt.tech/entry/hashicorp_repo_compromise</guid>
+<pubDate>Mon, 07 Dec 2026 18:06:42 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>2026 年 12 月 5 日（UTC）、何者かにより、HashiCorp の自動化用 bot アカウント 2 つ（hc-github-team-secure-vault-core と hashibot-web）が乗っ取られたことが報じられています。本稿では、その攻撃手法や影響範囲を考察し、今後の対応方針を概説します。 TL;DR：対応指針 はじめに タイムライン 侵害の流れ 侵入経... — はてなブックマーク テクノロジー / score: 50 ()</description>
+</item>
+<item>
+<title>Join Google and Kaggle’s new AI Evaluation Intensive</title>
+<link>https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/</link>
+<guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/</guid>
+<pubDate>Mon, 07 Dec 2026 18:00:00 +0000</pubDate>
+<category>Google AI Blog</category>
+<description>Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open. — Google AI Blog / score: 50 ()</description>
+</item>
 <item>
 <title>Automating CI/CD and AgentOps for BigQuery data agents</title>
 <link>https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents/</link>
@@ -47,6 +71,14 @@
 <description>AppleがApple Watchを使ってiPhoneのロックを即座に解除する機能について、Face IDを搭載したiPhoneにも拡大することを検討している可能性があることが分かりました。 現在、Apple Watch […] — 気になる、記になる… / score: 50 ()</description>
 </item>
 <item>
+<title>Introducing the new Amazon Bedrock console</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/</guid>
+<pubDate>Mon, 07 Dec 2026 15:43:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Today, Amazon Bedrock introduces a new console that helps you build, govern, and scale generative AI applications across your organization. Redesigned for the bedrock-runtime endpoint, the new console brings model discovery, testing, API access, and monitoring into one streamlined workflow, so you can find the right model and move quickly from evaluation to production. Start in the model catalog to discover the latest frontier and open-weight models from leading providers, then compare them in W — AWS What's New / score: 50 ()</description>
+</item>
+<item>
 <title>OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現、「ChatGPTforce」発表</title>
 <link>https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html</link>
 <guid isPermaLink="true">https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html</guid>
@@ -69,6 +101,14 @@
 <pubDate>Mon, 07 Dec 2026 15:11:57 +0000</pubDate>
 <category>iPhone Mania</category>
 <description>2026年は、折りたたみスマートフォン市場にとって大きな転換点になったと、The Vergeが報じています。Samsungの初代機から遅れること約7年、Appleが2026年10月に初の折りたたみモデル「iPhone D […] — iPhone Mania / score: 50 ()</description>
+</item>
+<item>
+<title>Web Search on Amazon Bedrock now available for OpenAI GPT models on the bedrock-runtime endpoint</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-web-search-runtime/</guid>
+<pubDate>Mon, 07 Dec 2026 15:11:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Today, Web Search on Amazon Bedrock is available on the bedrock-runtime endpoint for all OpenAI GPT frontier models supported on Bedrock. Web Search on Amazon Bedrock already works with the bedrock-mantle endpoint. You can now add web grounding to applications you run on bedrock-runtime, without switching endpoints, and use it with cross-Region inference to route requests across AWS Regions for higher throughput. Web Search is a built-in, server-side tool that performs web search entirely within — AWS What's New / score: 50 ()</description>
 </item>
 <item>
 <title>RTX 5090・メモリー128GB搭載PCが25万円引き！ 12月8日限定セール</title>
@@ -743,68 +783,28 @@
 <description>1981年に登場したMS-DOSや1992年に登場したWindows 3.1で、NVMe SSDやUSB4、Thunderbolt、Intel HD Audioなどの最新ハードウェアを利用できるようにするドライバー群「WINDRV」が開発されています。レトロPCを扱うYouTuberのOmores氏が、現代のPCを含む複数の世代のPCにドライバーを導入し、動作を検証する動画を公開し... — はてなブックマーク テクノロジー / score: 50 ()</description>
 </item>
 <item>
+<title>Amazon Connect Customer now supports multilingual conversational analytics</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-multilingual-analytics/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-multilingual-analytics/</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Amazon Connect Customer now supports analytics for conversations in up to five different languages. The spoken language is automatically detected for each conversation turn, creating transcripts that follow language switches. Language-specific analytics, such as sentiment analysis and redaction, are applied per language where available, and the summary is generated in the most spoken language. The set of languages is configured in a single flow block, eliminating the need for conditional logic o — AWS What's New / score: 50 ()</description>
+</item>
+<item>
+<title>Amazon Connect Customer provides real-time conversational analytics for end-customer self-service experiences</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/connect-real-time-analytics-self-service/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/connect-real-time-analytics-self-service/</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Amazon Connect Customer now provides real-time conversational analytics for end-customer self-service experiences. Analytics include customer sentiment throughout the call which helps identify opportunities to improve AI-driven experiences based on actual conversations. Additionally, when automated interactions require human assistance, agents first receive a summary of the AI interaction, helping them understand context immediately and quickly address customer needs. To learn more about convers — AWS What's New / score: 50 ()</description>
+</item>
+<item>
 <title>December 07, 2026</title>
 <link>https://docs.cloud.google.com/release-notes#December_07_2026</link>
 <guid isPermaLink="true">https://docs.cloud.google.com/release-notes#December_07_2026</guid>
 <pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
 <category>Google Cloud リリースノート</category>
-<description>Application Integration Announcement Template share, unshare, and use permissions require an editor role Starting December 7, 2026, the following roles no longer include the integrations.templates.share , integrations.templates.unshare , and integrations.templates.use permissions: Viewer ( roles/viewer ) Reader ( roles/reader ) Integrations Viewer ( roles/integrations.viewer ) Support User ( roles/iam.supportUser ) Principals with only these roles receive a PERMISSION_DENIED error when performin — Google Cloud リリースノート / score: 35 (Google Cloud CLIの定例バグ修正)</description>
-</item>
-<item>
-<title>え、電動ケトルって持ち運べるんだ？ そう、折りたたみ式ならね</title>
-<link>https://www.gizmodo.jp/article/2612-portable-folding-electric-kettle/</link>
-<guid isPermaLink="true">https://www.gizmodo.jp/article/2612-portable-folding-electric-kettle/</guid>
-<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
-<category>ギズモード・ジャパン</category>
-<description>スリーアールの「タビケトル」は容量600mlで折りたためる電動ケトル。ブラックフライデーセールで10％オフの4,932円で販売中。 — ギズモード・ジャパン / score: 50 ()</description>
-</item>
-<item>
-<title>お値段990円。カバンにAnkerのお守りを1ついかが？</title>
-<link>https://www.gizmodo.jp/article/2612-anker-nano-charger-20w-sale/</link>
-<guid isPermaLink="true">https://www.gizmodo.jp/article/2612-anker-nano-charger-20w-sale/</guid>
-<pubDate>Mon, 07 Dec 2026 07:55:00 +0000</pubDate>
-<category>ギズモード・ジャパン</category>
-<description>Amazonブラックフライデーセールにて、重さ約34gの小型充電器「Anker Nano Charger (20W)」が通常1,690円のところ41%オフの税込990円で販売されています。 — ギズモード・ジャパン / score: 50 ()</description>
-</item>
-<item>
-<title>セキュリティ予算が通らない時の、コピペで使える　社長・上司・営業・経理への一言</title>
-<link>https://zenn.dev/yumewebdesign/articles/0bc7c42f88c19d</link>
-<guid isPermaLink="true">https://zenn.dev/yumewebdesign/articles/0bc7c42f88c19d</guid>
-<pubDate>Mon, 07 Dec 2026 07:48:06 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>なかなかあなたの思った通りにことが進ませてくれないときありますよね。でも事実あなたの言ってることがすごく重要なことだったり そうすると、言い方が強くなって 「このままだとハッキングされますよ」 などとなっていったり 相手の脳内では、例えるなら 好きな食べ物を「本当に食べない方がいい」と言われ、耳をふさ... — はてなブックマーク テクノロジー / score: 50 ()</description>
-</item>
-<item>
-<title>決断せよ、Galaxy Z Fold8 Ultraなら25万でパカパカできる</title>
-<link>https://www.gizmodo.jp/article/2612-galaxy-z-fold8-ultra-bf/</link>
-<guid isPermaLink="true">https://www.gizmodo.jp/article/2612-galaxy-z-fold8-ultra-bf/</guid>
-<pubDate>Mon, 07 Dec 2026 07:45:00 +0000</pubDate>
-<category>ギズモード・ジャパン</category>
-<description>Galaxy Z Fold8 UltraがAmazonのセールで15パーセントオフの25万2200円で販売されている。6.5インチの縦長アウトディスプレイと8インチのメイン画面を備え、2億画素のメインカメラや光学3倍の望遠機能も搭載。 — ギズモード・ジャパン / score: 50 ()</description>
-</item>
-<item>
-<title>既存暗号の数学的弱点、AnthropicとOpenAIが発見。耐量子移行を呼びかけ</title>
-<link>https://pc.watch.impress.co.jp/docs/news/2162542.html</link>
-<guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/news/2162542.html</guid>
-<pubDate>Mon, 07 Dec 2026 07:44:12 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>既存暗号の数学的弱点、AnthropicとOpenAIが発見。耐量子移行を呼びかけ — はてなブックマーク テクノロジー / score: 50 ()</description>
-</item>
-<item>
-<title>Excelで行う方程式の解法や関数近似、フーリエ変換、微・積分などの解説書籍が追加【読み放題！TechLib新着情報】</title>
-<link>https://forest.watch.impress.co.jp/docs/bookwatch/techlibnew/2161261.html</link>
-<guid isPermaLink="true">https://forest.watch.impress.co.jp/docs/bookwatch/techlibnew/2161261.html</guid>
-<pubDate>Mon, 07 Dec 2026 07:42:48 +0000</pubDate>
-<category>窓の杜</category>
-<description>ITエンジニア向け技術書籍の読み放題サービス「TechLib」（月額3,080円）では、プログラミング言語、サーバー・クラウドサービス、コンテナ開発、情報処理資格、AI・機械学習、ネットワーク・セキュリティなど様々なジャンルの書籍を取り揃え、続々と新しい書籍が追加されている。本コーナーでは、そんな「TechLib」に新規で追加された書籍を紹介する。 — 窓の杜 / score: 50 ()</description>
-</item>
-<item>
-<title>【更新】ブラックフライデー「今これポチったほうがいい」アイテム、集めました</title>
-<link>https://www.gizmodo.jp/article/black-friday-recommended-items/</link>
-<guid isPermaLink="true">https://www.gizmodo.jp/article/black-friday-recommended-items/</guid>
-<pubDate>Mon, 07 Dec 2026 07:40:00 +0000</pubDate>
-<category>ギズモード・ジャパン</category>
-<description>Amazonブラックフライデー終了迫る。何が今“買い”なのか？ ギズモード編集部員のイチオシをまとめました。 — ギズモード・ジャパン / score: 50 ()</description>
+<description>Agent Registry Feature Customer-managed encryption keys (CMEK) for standalone skills in Agent Registry are generally available (GA) . You can protect skill payloads at rest in the us and eu locations with a Cloud KMS key that you manage, and enforce CMEK protection by using Organization Policy constraints. For more information, see Configure CMEK for skills and Customer-managed encryption keys (CMEK) . Application Integration Announcement Template share, unshare, and use permissions require an e — Google Cloud リリースノート / score: 35 (Google Cloud CLIの定例バグ修正)</description>
 </item>
 </channel>
 </rss>
