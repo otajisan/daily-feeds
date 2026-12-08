@@ -4,7 +4,7 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Tue, 08 Dec 2026 20:06:52 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 22:06:03 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>[95] Upcoming Next.js December Security Release</title>
@@ -567,14 +567,6 @@
 <description>Scaling your retrieval-augmented generation (RAG) applications doesn’t have to mean compromising on search performance. The ScaNN index in AlloyDB brings Google Research’s state-of-the-art vector indexing directly into PostgreSQL, delivering rapid, high-recall approximate nearest neighbor (ANN) search over large-scale, high-dimensional datasets, and pairing with AlloyDB's native BM25 full-text indexing for hybrid search . AlloyDB’s ScaNN index applies built-in vector compression, during index cr — Google Cloud Blog / score: 70 (AlloyDBによるベクトル検索の最適化手法)</description>
 </item>
 <item>
-<title>[70] Molmo 3: Bringing 3D understanding and grounding to an open vision-language model</title>
-<link>https://huggingface.co/blog/allenai/molmo3</link>
-<guid isPermaLink="true">https://huggingface.co/blog/allenai/molmo3</guid>
-<pubDate>Thu, 03 Dec 2026 15:55:32 +0000</pubDate>
-<category>Hugging Face Blog</category>
-<description> — Hugging Face Blog / score: 70 (オープンな視覚言語モデルの新たな成果。)</description>
-</item>
-<item>
 <title>[70] Intuit and OpenAI build NightFalcon to secure complex workflows</title>
 <link>https://openai.com/business/customer-stories/intuit</link>
 <guid isPermaLink="true">https://openai.com/business/customer-stories/intuit</guid>
@@ -805,6 +797,14 @@
 <pubDate>Thu, 26 Nov 2026 10:29:06 +0000</pubDate>
 <category>Node.js リリース</category>
 <description>Notable Changes [ 79db466ecc ] - doc : deprecate util.TextDecoder and util.TextEncoder (LiviaMedeiros) #67461 [ ba3e5c93a3 ] - (SEMVER-MINOR) http2 : add writeProcessing to compat response (Yuya Inoue) #67728 [ bdd02b128c ] - (SEMVER-MINOR) http2 : add missing setHeaders (jakecastelli) #67597 [ 0a67a05d22 ] - (SEMVER-MINOR) http2 : add callback to informational header methods (Yuya Inoue) #67470 [ c47d2564bb ] - (SEMVER-MINOR) lib : graduate the --process-timeout option (James M Snell) #67506 [  — Node.js リリース / score: 70 (Node.jsアルファ版リリースとAPI非推奨化)</description>
+</item>
+<item>
+<title>[65] 「Docker Desktop」の仮想化基盤「Docker VMM」が一般提供、メモリを自動回収しファイル操作を高速化／新規インストールの既定へ段階的に移行、従来のバックエンドも引き続きサポート</title>
+<link>https://forest.watch.impress.co.jp/docs/news/2161830.html</link>
+<guid isPermaLink="true">https://forest.watch.impress.co.jp/docs/news/2161830.html</guid>
+<pubDate>Fri, 04 Dec 2026 00:35:00 +0000</pubDate>
+<category>窓の杜</category>
+<description>米Dockerは12月1日（現地時間）、独自の仮想化基盤「Docker VMM」を一般提供（GA）すると発表した。Windows（x86）、macOS、Linuxの「Docker Desktop 4.101」以降で利用できる。 — 窓の杜 / score: 65 (Docker Desktopの新仮想化基盤の一般提供)</description>
 </item>
 </channel>
 </rss>
