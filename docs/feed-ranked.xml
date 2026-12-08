@@ -4,7 +4,7 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Mon, 07 Dec 2026 22:06:32 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 00:15:20 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>[95] PythonのWebフレームワーク「Django」に「Django4Shell」、リモートコード実行のおそれ／修正版のv6.1.4/v6.0.11/v5.2.20が公開。ほかにも6件の脆弱性に対処</title>
@@ -159,14 +159,6 @@
 <description>Googleは2026年11月24日、AIエージェントからGmailやドライブなどを操作できる「Google Workspace MCPサーバー」と、公式コマンドラインツール「Google Workspace CLI」の一般提供を発表した。公式CLI（gwscli）のWindows版、macOS版、Linux版は、すでにインストールページからダウンロードできる。 — gihyo.jp / score: 85 (Google Workspace MCPと公式CLIの一般提供)</description>
 </item>
 <item>
-<title>[85] [AINews] Gemini 4 Neon marks GDM's full return as a Frontier Lab</title>
-<link>https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/</link>
-<guid isPermaLink="true">https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/</guid>
-<pubDate>Wed, 25 Nov 2026 04:29:07 +0000</pubDate>
-<category>Latent Space</category>
-<description>November 24, 2026 — Neon beats Astra and Fable on LiveBench and cuts Theo’s TS Rust benchmark runtime by 48.6%. — Latent Space / score: 85 (主要AIモデルのメジャーリリースと性能向上)</description>
-</item>
-<item>
 <title>[85] GPT-6 models demonstrate intrinsic protein-design capabilities</title>
 <link>https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities</link>
 <guid isPermaLink="true">https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities</guid>
@@ -279,20 +271,20 @@
 <description>Today, AWS announces the preview of AWS Continuum for software supply chain, a capability of AWS Continuum that helps protect developers and AI agents from supply chain attacks, so teams can build on open source with confidence. Its blocking capability is now available in public preview and checks open-source packages and MCP servers before they are installed, blocking those identified as malicious. As developers and AI coding agents adopt open source quickly, vetting each package by hand is har — AWS What's New / score: 80 (ソフトウェアサプライチェーン保護のためのAWSの新機能)</description>
 </item>
 <item>
-<title>[80] Claude Managed Agents for Amazon Bedrock is now available in preview</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</guid>
-<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the model behaves. You can build long-running autonomous Claude agents that plan, write and run code, call tools, and work through long, multi-step tasks, with your agentic input and output data kept within AWS and access go — AWS What's New / score: 80 (BedrockでのClaude Managed Agentsプレビュー提供)</description>
-</item>
-<item>
 <title>[80] Amazon Ergo open weight foundation model is now available on Amazon Bedrock</title>
 <link>https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</link>
 <guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</guid>
 <pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
 <category>AWS What's New</category>
 <description>Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon Bedrock’s enterprise-grade security and data privacy protections. Developers can use Amazon Ergo to build new features, debug and modernize code, and automate multistep workflows. Fast responses help agents spend less time waiting, while low cost per task helps customers complete more work within the — AWS What's New / score: 80 (Amazon ErgoモデルのBedrockでの利用開始)</description>
+</item>
+<item>
+<title>[80] Claude Managed Agents for Amazon Bedrock is now available in preview</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</guid>
+<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the model behaves. You can build long-running autonomous Claude agents that plan, write and run code, call tools, and work through long, multi-step tasks, with your agentic input and output data kept within AWS and access go — AWS What's New / score: 80 (BedrockでのClaude Managed Agentsプレビュー提供)</description>
 </item>
 <item>
 <title>[80] 2026-11-30, Version 26.14.0 'Lithium' (LTS), @aduh95</title>
@@ -365,14 +357,6 @@
 <pubDate>Thu, 03 Dec 2026 06:48:07 +0000</pubDate>
 <category>gihyo.jp</category>
 <description>Laravelは2026年12月2日、Go向けのWebフレームワーク「Laravel Go」の最初のベータ版を公開した。Go版はルーティングや認証、データベース操作、ジョブキューを標準で備える。 — gihyo.jp / score: 75 (LaravelのGo向けWebフレームワーク公開)</description>
-</item>
-<item>
-<title>[75] Introducing Spring AI Agent: Type-Safe Agentic Foundations for Java and Kotlin</title>
-<link>https://spring.io/blog/2026/12/03/spring-ai-agent-announcement</link>
-<guid isPermaLink="true">https://spring.io/blog/2026/12/03/spring-ai-agent-announcement</guid>
-<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-<category>Spring Blog</category>
-<description>On behalf of the Spring AI team, I'm excited to introduce Spring AI Agent, a new project that brings type-safe agentic foundations to Java and Kotlin. An agent is a model plus a harness, and Spring AI already lets you build one with ChatClient . The recently released Spring AI 2.1 added session memory with compaction, tool call confirmation, and reasoning that survives round trips to the model. Spring AI Agent is a set of modules built on Spring AI 2.1 that adds: foundations designed for any kin — Spring Blog / score: 75 (Java/Kotlin向けSpring AIエージェント発表)</description>
 </item>
 <item>
 <title>[75] The demand for frontier intelligence</title>
@@ -805,6 +789,22 @@
 <pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
 <category>AWS What's New</category>
 <description>Today, Amazon Elastic Kubernetes Service (Amazon EKS) announces support for agent and workload identity from AWS Identity and Access Management (IAM) , in preview. An IAM role controls what a pod can access in AWS. Now Amazon EKS Pod Identity also gives each agent or workload its own verifiable identity. That identity stays with the workload regardless of which role it uses. So you can grant access to a specific workload and audit its activity against a single identity, both inside and outside A — AWS What's New / score: 70 (EKSがIAMエージェントおよびワークロードアイデンティティをサポート)</description>
+</item>
+<item>
+<title>[70] Cursorが「Grok Build」に ―パフォーマンスが向上、複数エージェントの並列管理が容易に</title>
+<link>https://gihyo.jp/article/2026/12/cursor-becomes-grok-build?utm_source=feed</link>
+<guid isPermaLink="true">https://gihyo.jp/article/2026/12/cursor-becomes-grok-build?utm_source=feed</guid>
+<pubDate>Tue, 01 Dec 2026 05:31:00 +0000</pubDate>
+<category>gihyo.jp</category>
+<description>SpaceXSIは2026年11月30日、コーディングエージェントCursorと同社のAIコーディング製品を統合し、「Grok Build」という名称で提供を開始した。 — gihyo.jp / score: 70 (CursorとGrok Buildの統合による機能強化)</description>
+</item>
+<item>
+<title>[70] AWS builds new paths from idea to app for developers</title>
+<link>https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/</link>
+<guid isPermaLink="true">https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/</guid>
+<pubDate>Tue, 01 Dec 2026 03:30:48 +0000</pubDate>
+<category>AWS News Blog</category>
+<description>AWS makes it easier for developers and their coding agents to go from idea to app, with the new AWS Amplify for modern web app deployment, shared Kiro Crew for teams, AWS Emulator, Lambda Web Functions, and more. — AWS News Blog / score: 70 (AWSのモダンな開発・デプロイ支援ツールの強化)</description>
 </item>
 </channel>
 </rss>
