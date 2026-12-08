@@ -4,7 +4,7 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Tue, 08 Dec 2026 00:15:20 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 02:08:58 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>[95] PythonのWebフレームワーク「Django」に「Django4Shell」、リモートコード実行のおそれ／修正版のv6.1.4/v6.0.11/v5.2.20が公開。ほかにも6件の脆弱性に対処</title>
@@ -93,14 +93,6 @@
 <pubDate>Thu, 03 Dec 2026 05:06:41 +0000</pubDate>
 <category>Simon Willison</category>
 <description>Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. — Matthew Prince , Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography Tags: apple , anthropic , encryption , openai , oracle , micr — Simon Willison / score: 85 (ポスト量子暗号への早急な移行に関する重要警告)</description>
-</item>
-<item>
-<title>[85] OpenAIの賢い秘書エージェント「dots」が「ChatGPT Plus」でも利用可能に／単に質問へ答えるだけでなく、先回りでお助け。Slackや通話でも呼び出せる</title>
-<link>https://forest.watch.impress.co.jp/docs/news/2161414.html</link>
-<guid isPermaLink="true">https://forest.watch.impress.co.jp/docs/news/2161414.html</guid>
-<pubDate>Wed, 02 Dec 2026 23:05:00 +0000</pubDate>
-<category>窓の杜</category>
-<description>米OpenAIは12月2日（現地時間）、常時稼働エージェント「dots」を「ChatGPT Plus」プランに順次展開すると発表した。あわせて欧州経済領域（EEA）、英国、スイスにも提供地域を拡大。「ChatGPT Enterprise」ではデフォルトで有効化される。 — 窓の杜 / score: 85 (OpenAIの常時稼働エージェント機能の一般展開)</description>
 </item>
 <item>
 <title>[85] Native Languages in Next.js</title>
@@ -271,20 +263,20 @@
 <description>Today, AWS announces the preview of AWS Continuum for software supply chain, a capability of AWS Continuum that helps protect developers and AI agents from supply chain attacks, so teams can build on open source with confidence. Its blocking capability is now available in public preview and checks open-source packages and MCP servers before they are installed, blocking those identified as malicious. As developers and AI coding agents adopt open source quickly, vetting each package by hand is har — AWS What's New / score: 80 (ソフトウェアサプライチェーン保護のためのAWSの新機能)</description>
 </item>
 <item>
-<title>[80] Amazon Ergo open weight foundation model is now available on Amazon Bedrock</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</guid>
-<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon Bedrock’s enterprise-grade security and data privacy protections. Developers can use Amazon Ergo to build new features, debug and modernize code, and automate multistep workflows. Fast responses help agents spend less time waiting, while low cost per task helps customers complete more work within the — AWS What's New / score: 80 (Amazon ErgoモデルのBedrockでの利用開始)</description>
-</item>
-<item>
 <title>[80] Claude Managed Agents for Amazon Bedrock is now available in preview</title>
 <link>https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</link>
 <guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</guid>
 <pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
 <category>AWS What's New</category>
 <description>Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the model behaves. You can build long-running autonomous Claude agents that plan, write and run code, call tools, and work through long, multi-step tasks, with your agentic input and output data kept within AWS and access go — AWS What's New / score: 80 (BedrockでのClaude Managed Agentsプレビュー提供)</description>
+</item>
+<item>
+<title>[80] Amazon Ergo open weight foundation model is now available on Amazon Bedrock</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</guid>
+<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon Bedrock’s enterprise-grade security and data privacy protections. Developers can use Amazon Ergo to build new features, debug and modernize code, and automate multistep workflows. Fast responses help agents spend less time waiting, while low cost per task helps customers complete more work within the — AWS What's New / score: 80 (Amazon ErgoモデルのBedrockでの利用開始)</description>
 </item>
 <item>
 <title>[80] 2026-11-30, Version 26.14.0 'Lithium' (LTS), @aduh95</title>
@@ -732,7 +724,7 @@
 <guid isPermaLink="true">https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/</guid>
 <pubDate>Tue, 01 Dec 2026 20:18:12 +0000</pubDate>
 <category>Latent Space</category>
-<description>Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube ( https://youtu.be/RxhG9QCs7bI ) for the demos, slides, an... — Latent Space / score: 70 (Google DeepMindのGemini 4に関する詳細)</description>
+<description>Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube for the demos, slides, an... — Latent Space / score: 70 (Google DeepMindのGemini 4に関する詳細)</description>
 </item>
 <item>
 <title>[70] AWS builds for more ambitious agents</title>
@@ -805,6 +797,14 @@
 <pubDate>Tue, 01 Dec 2026 03:30:48 +0000</pubDate>
 <category>AWS News Blog</category>
 <description>AWS makes it easier for developers and their coding agents to go from idea to app, with the new AWS Amplify for modern web app deployment, shared Kiro Crew for teams, AWS Emulator, Lambda Web Functions, and more. — AWS News Blog / score: 70 (AWSのモダンな開発・デプロイ支援ツールの強化)</description>
+</item>
+<item>
+<title>[70] [AINews] Situational Awareness: 2 years in to "The Decade Ahead"</title>
+<link>https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/</link>
+<guid isPermaLink="true">https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/</guid>
+<pubDate>Mon, 30 Nov 2026 22:02:40 +0000</pubDate>
+<category>Latent Space</category>
+<description>November 30, 2026 — What Situational Awareness called early, why it expects a faster 2027, and where investors disagree. — Latent Space / score: 70 (AI開発の現状と今後の見通しについて)</description>
 </item>
 </channel>
 </rss>
