@@ -4,16 +4,8 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Tue, 08 Dec 2026 08:08:48 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 10:07:07 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
-<item>
-<title>[95] PythonのWebフレームワーク「Django」に「Django4Shell」、リモートコード実行のおそれ／修正版のv6.1.4/v6.0.11/v5.2.20が公開。ほかにも6件の脆弱性に対処</title>
-<link>https://forest.watch.impress.co.jp/docs/news/2161417.html</link>
-<guid isPermaLink="true">https://forest.watch.impress.co.jp/docs/news/2161417.html</guid>
-<pubDate>Thu, 03 Dec 2026 01:45:00 +0000</pubDate>
-<category>窓の杜</category>
-<description>「Python」向けWebアプリケーションフレームワーク「Django」で12月2日（協定世界時）、「Django4Shell」と呼ばれる脆弱性が公表された。悪用されると、リモートコード実行（RCE）につながるおそれがある。「CVE-2026-124827」として追跡されており、発見者は深刻度を「Critical」としている。 — 窓の杜 / score: 95 (Djangoのリモートコード実行脆弱性修正と注意喚起)</description>
-</item>
 <item>
 <title>[95] Upcoming Next.js December Security Release</title>
 <link>https://nextjs.org/blog/upcoming-nextjs-security-release-december-2026</link>
@@ -551,14 +543,6 @@
 <description>Some limits shape architecture more than any feature does. AWS Lambda launched in 2014 with a 60-second timeout, moved to 5 minutes in 2015 and to 15 minutes in 2018, and then stayed there for eight years. Last week the limit doubled, and in the same week Lambda learned to run on GPUs and gave […] — AWS News Blog / score: 75 (AWS Lambdaのタイムアウト延長など重要アプデ)</description>
 </item>
 <item>
-<title>[75] Anthropic、Claude Shipのベータ版を発表 ——GitHubのPR修正を支援し、チームのルールに沿って承認も</title>
-<link>https://gihyo.jp/article/2026/11/claude-ship?utm_source=feed</link>
-<guid isPermaLink="true">https://gihyo.jp/article/2026/11/claude-ship?utm_source=feed</guid>
-<pubDate>Tue, 24 Nov 2026 09:33:43 +0000</pubDate>
-<category>gihyo.jp</category>
-<description>Anthropicは2026年11月23日、GitHubのプルリクエスト（PR）をマージするまでの作業を支援するClaude Shipのベータ版を発表した。一般提供済みのCode Reviewに、レビューの指摘を受けて修正を試みるPR Stewardと、変更内容に応じて必要な承認者を判定するClaude Approvalsを加えた。 — gihyo.jp / score: 75 (AnthropicによるPR修正支援Claude Ship発表)</description>
-</item>
-<item>
 <title>[72] Announcing database cluster groups for Amazon Aurora MySQL (Preview)</title>
 <link>https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/</link>
 <guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/</guid>
@@ -805,6 +789,22 @@
 <pubDate>Mon, 30 Nov 2026 15:00:00 +0000</pubDate>
 <category>Google AI Blog</category>
 <description>Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours. — Google AI Blog / score: 70 (Google検索等の履歴におけるAI学習オプトアウト機能)</description>
+</item>
+<item>
+<title>[70] AWS Elastic Disaster Recovery now supports Amazon EBS multi-AZ volumes</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/11/aws-drs-supports-ebs-multi-az/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/aws-drs-supports-ebs-multi-az/</guid>
+<pubDate>Mon, 30 Nov 2026 14:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>AWS Elastic Disaster Recovery (AWS DRS) now supports Amazon EBS multi-AZ volumes, which synchronously replicate every write across two Availability Zones in the same Region. EBS multi-AZ protects your workload across Availability Zones, and AWS DRS protects it across AWS Regions. After an EBS multi-AZ volume failover, AWS DRS automatically continues replicating the same source server from the standby instance. You don’t need to reinstall anything or onboard the server again, and your recovery po — AWS What's New / score: 70 (AWS災害対策サービスのEBSマルチAZ対応)</description>
+</item>
+<item>
+<title>[70] AutoFA: Towards Targeted AI Improvement</title>
+<link>https://huggingface.co/blog/nvidia/autofa</link>
+<guid isPermaLink="true">https://huggingface.co/blog/nvidia/autofa</guid>
+<pubDate>Mon, 30 Nov 2026 13:56:10 +0000</pubDate>
+<category>Hugging Face Blog</category>
+<description> — Hugging Face Blog / score: 70 (Hugging FaceによるAI改善手法の発表)</description>
 </item>
 </channel>
 </rss>
