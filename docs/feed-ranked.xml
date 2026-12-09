@@ -4,7 +4,7 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Wed, 09 Dec 2026 02:09:29 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 04:09:25 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>[95] Upcoming Next.js December Security Release</title>
@@ -165,14 +165,6 @@
 <pubDate>Thu, 03 Dec 2026 17:00:00 +0000</pubDate>
 <category>Google Cloud Blog</category>
 <description>Do you have a workload that needs a lot of nodes, stat ? Good news! You can now scale a Google Kubernetes Engine (GKE) cluster to 5,000 nodes without putting in a support ticket, and scale to that level in under five minutes. Historically, achieving this kind of elite scale has been hard: You need to open support tickets, engage with GKE engineering teams, and wait for them to override default configurations and adjust hidden flags. When managing dozens of clusters across an enterprise, this can — Google Cloud Blog / score: 80 (GKEの大規模スケーリング性能の大幅向上)</description>
-</item>
-<item>
-<title>[80] 「Wireshark 5.0」が正式版に、配色テーマや「Lua」デバッガーを搭載／Windows版は「Windows 10 バージョン 21H2」「Windows Server 2022」以降が必要に</title>
-<link>https://forest.watch.impress.co.jp/docs/news/2161698.html</link>
-<guid isPermaLink="true">https://forest.watch.impress.co.jp/docs/news/2161698.html</guid>
-<pubDate>Thu, 03 Dec 2026 08:54:17 +0000</pubDate>
-<category>窓の杜</category>
-<description>フリーのパケットキャプチャーツール「Wireshark 5.0.0」が、12月2日（協定世界時）に公開された。2025年10月リリースの「Wireshark 4.6」に続くメジャーアップデートで、「Wireshark 5.2」のリリースまで、少なくとも18カ月間サポートされる。 — 窓の杜 / score: 80 (定番パケットキャプチャーツールのメジャーリリース)</description>
 </item>
 <item>
 <title>[80] Google、リアルタイムの音声対話、音声翻訳の品質と速度を大幅に向上させた新モデル「Gemini 4 Live」「Gemini 4 Live Translate」を発表</title>
@@ -805,6 +797,14 @@
 <pubDate>Fri, 04 Dec 2026 00:35:00 +0000</pubDate>
 <category>窓の杜</category>
 <description>米Dockerは12月1日（現地時間）、独自の仮想化基盤「Docker VMM」を一般提供（GA）すると発表した。Windows（x86）、macOS、Linuxの「Docker Desktop 4.101」以降で利用できる。 — 窓の杜 / score: 65 (Docker Desktopの新仮想化基盤の一般提供)</description>
+</item>
+<item>
+<title>[65] 障害調査はなぜ迷子になるのか  ～仮説駆動の調査ループ、レイヤーごとの観るべき指標</title>
+<link>https://gihyo.jp/article/2026/12/system-fault-isolation-guide?utm_source=feed</link>
+<guid isPermaLink="true">https://gihyo.jp/article/2026/12/system-fault-isolation-guide?utm_source=feed</guid>
+<pubDate>Fri, 04 Dec 2026 00:05:00 +0000</pubDate>
+<category>gihyo.jp</category>
+<description>闇雲な障害対応を脱却するには、調査の型を身につけ、必要な道具をそろえておくことが重要です。本章では、「仮説駆動」の調査の進め方を解説し、その際に確認すべき指標をレイヤーごとに整理します。アラートが鳴っても落ち着いて原因を切り分け、対処できるようになりましょう。 — gihyo.jp / score: 65 (障害調査の仮説駆動アプローチとベストプラクティス)</description>
 </item>
 </channel>
 </rss>
