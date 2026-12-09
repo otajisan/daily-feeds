@@ -4,8 +4,24 @@
 <title>daily-feeds</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Wed, 09 Dec 2026 18:09:04 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 20:08:02 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)</title>
+<link>https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx</link>
+<guid isPermaLink="true">https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx</guid>
+<pubDate>Wed, 09 Dec 2026 19:14:53 +0000</pubDate>
+<category>Hugging Face Blog</category>
+<description> — Hugging Face Blog / score: 50 ()</description>
+</item>
+<item>
+<title>Amazon Redshift simplifies federated permissions setup across multiple warehouses</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse</guid>
+<pubDate>Wed, 09 Dec 2026 18:06:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Amazon Redshift now simplifies federated permissions setup and supports trusted identity propagation (TIP) across warehouses. With this simplified setup, you register a warehouse to use federated permissions and define data permissions once, and Amazon Redshift automatically enforces them for TIP identities across all warehouses in your account. Federated permissions also now support the new Amazon Redshift Serverless express configuration experience, which lets you start running SQL on your dat — AWS What's New / score: 50 ()</description>
+</item>
 <item>
 <title>Agents That Wake Up: How CUGA Listens, Acts and Reports Back</title>
 <link>https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up</link>
@@ -29,6 +45,14 @@
 <pubDate>Wed, 09 Dec 2026 17:00:00 +0000</pubDate>
 <category>Gemini (Google Blog)</category>
 <description>Various wedding inspiration images and a Gemini prompt reading: "Using the attached floor plan and guest list, build an interactive seating chart that seats guests based on the following conditions..." — Gemini (Google Blog) / score: 50 ()</description>
+</item>
+<item>
+<title>AWS Transform now validates modernized .NET applications (Preview)</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/atx-dotnet-validation</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/atx-dotnet-validation</guid>
+<pubDate>Wed, 09 Dec 2026 17:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Today, AWS announced the preview of validation capabilities for .NET modernization in AWS Transform . AWS Transform now checks that a transformed application behaves like the original by running three types of validation: code completeness validation, UI validation, and functional validation. When AWS Transform finds a difference, it updates the code to resolve it. The transformation report includes each validation result, so you can review evidence of how the transformation was verified. Code c — AWS What's New / score: 50 ()</description>
 </item>
 <item>
 <title>Deep dive Into Bigtable traffic: Troubleshoot latency and optimize queries</title>
@@ -127,20 +151,20 @@
 <description>パソコンショップSEVENは12月10日0時～23時59分、全10商品を対象に24時間限定セールを開催。RTX 5080・64GBメモリー搭載PCが8万9000円引きの税抜74万6800円に。Ryzen 7 9800X3D・RX 9070 XT搭載PCは6万7000円引き、Ryzen 9 9950X搭載モデルは6万円引きで販売する。 — ASCII.jp / score: 50 ()</description>
 </item>
 <item>
-<title>Scaling the Gemini agent for every business</title>
-<link>https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent/</link>
-<guid isPermaLink="true">https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent/</guid>
-<pubDate>Wed, 09 Dec 2026 14:30:00 +0000</pubDate>
-<category>Google Cloud Blog</category>
-<description>Two months ago at Gemini at Work , we introduced the Gemini agent as a single, universal agent for work. You give it objectives, not step-by-step instructions. From one prompt window, it draws on your business context, memory, and reusable skills to complete multi-step work across research, analysis, code, and media. Starting today, we are rolling out global access to the Gemini agent for organizations of every size, from small businesses to global enterprises, along with expanded capabilities.  — Google Cloud Blog / score: 50 ()</description>
-</item>
-<item>
 <title>The latest governance, cost efficiency, and platform updates in Gemini</title>
 <link>https://cloud.google.com/blog/products/ai-machine-learning/sharing-the-latest-updates-in-gemini-this-month/</link>
 <guid isPermaLink="true">https://cloud.google.com/blog/products/ai-machine-learning/sharing-the-latest-updates-in-gemini-this-month/</guid>
 <pubDate>Wed, 09 Dec 2026 14:30:00 +0000</pubDate>
 <category>Google Cloud Blog</category>
 <description>Every enterprise adopts AI differently based on its organizational structure, specific use cases, and risk tolerance. For some, that looks like putting AI in the hands of every employee on day one and tailoring workflows as teams scale. For others, it means automating backend processes, embedding agents directly into customer-facing apps, or accelerating software development. That is why we built Gemini to meet you where you are. The universal Gemini agent works across your daily tools and enter — Google Cloud Blog / score: 50 ()</description>
+</item>
+<item>
+<title>Scaling the Gemini agent for every business</title>
+<link>https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent/</guid>
+<pubDate>Wed, 09 Dec 2026 14:30:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>Two months ago at Gemini at Work , we introduced the Gemini agent as a single, universal agent for work. You give it objectives, not step-by-step instructions. From one prompt window, it draws on your business context, memory, and reusable skills to complete multi-step work across research, analysis, code, and media. Starting today, we are rolling out global access to the Gemini agent for organizations of every size, from small businesses to global enterprises, along with expanded capabilities.  — Google Cloud Blog / score: 50 ()</description>
 </item>
 <item>
 <title>｢Windows 11｣がまもなくダイナミックテーマに対応か——時間帯に応じて壁紙やライト・ダークモードを自動で切り替え</title>
@@ -781,30 +805,6 @@
 <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
 <category>ASCII.jp</category>
 <description>2026年12月9日、ハムスターは、Nintendo Switch 2／PlayStation 5／XBOX Series X|S／PC（Windows ※Play Anywhere対応）向けに『アーケードアーカイブス2 フロントライン』を12月10日に配信すると発表。価格は各1100となる。 — ASCII.jp / score: 50 ()</description>
-</item>
-<item>
-<title>85％で『ロックマンX DiVE オフライン』が448円！ユーザー評価の高いゲームをお買い得にゲットしよう【Steam今週のセール情報】</title>
-<link>https://ascii.jp/elem/000/004/459/4459405/?rss</link>
-<guid isPermaLink="true">https://ascii.jp/elem/000/004/459/4459405/?rss</guid>
-<pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
-<category>ASCII.jp</category>
-<description>ここでは、Steamでお買い得に購入できるゲームタイトルから、5本の注目タイトルをピックアップして紹介していく。本記事をチェックして、お気に入りのタイトルを見つけよう！ — ASCII.jp / score: 50 ()</description>
-</item>
-<item>
-<title>中国の犬型ロボット、灼熱の炎に突入して10分耐える</title>
-<link>https://www.gizmodo.jp/article/35204cd7-cd2a-4e2d-8b59-b87e6a7dbb11/</link>
-<guid isPermaLink="true">https://www.gizmodo.jp/article/35204cd7-cd2a-4e2d-8b59-b87e6a7dbb11/</guid>
-<pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
-<category>ギズモード・ジャパン</category>
-<description>灼熱の炎でも、僕いけます。中国・蘇州で11月25日、消防用の犬型ロボットが耐熱試験に臨みました。開発したハルビン工業大学蘇州高等研究院などによると、1000度の高温環境に10分間さらされても、指示に合わせて動けたそうです。 まずは、開発チー… — ギズモード・ジャパン / score: 50 ()</description>
-</item>
-<item>
-<title>2026-12-09, Version 26.15.0 'Lithium' (LTS), @aduh95</title>
-<link>https://github.com/nodejs/node/releases/tag/v26.15.0</link>
-<guid isPermaLink="true">https://github.com/nodejs/node/releases/tag/v26.15.0</guid>
-<pubDate>Wed, 09 Dec 2026 08:56:45 +0000</pubDate>
-<category>Node.js リリース</category>
-<description>This is a security release. Notable Changes (CVE-2026-143941) http2: keep FileHandle alive during in-flight reads (Paolo Insogna) – High (CVE-2026-143942) tls: reset authorized when renegotiating (Tim Perry) – High (CVE-2026-143943) tls: handle bracketed IPv6 server identities (Paolo Insogna) – High (CVE-2026-143948) crypto: avoid prompts when parsing public PEM (Filip Skokan) – High (CVE-2026-143884) http2: detect termination after GOAWAY is sent (Antoine du Hamel) – Medium (CVE-2026-143936) ht — Node.js リリース / score: 50 ()</description>
 </item>
 </channel>
 </rss>
