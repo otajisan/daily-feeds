@@ -4,7 +4,7 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Wed, 09 Dec 2026 06:13:10 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 08:10:24 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>[95] Upcoming Next.js December Security Release</title>
@@ -127,14 +127,6 @@
 <description>Amazon Web Servicesは、AIネイティブなOffice製品群として、ワードプロセッサの「Quick Docs」、スプレッドシートの「Quick Sheets」、プレゼンテーションツールの「Quick Slides」を発表しま... — Publickey / score: 85 (AWSによるAIネイティブなOffice製品群の発表)</description>
 </item>
 <item>
-<title>[85] Google、Gmailやドライブなど8サービス向けのWorkspace MCPサーバーと公式CLI「gwscli」を一般提供</title>
-<link>https://gihyo.jp/article/2026/11/google-workspace-mcp-and-cli?utm_source=feed</link>
-<guid isPermaLink="true">https://gihyo.jp/article/2026/11/google-workspace-mcp-and-cli?utm_source=feed</guid>
-<pubDate>Wed, 25 Nov 2026 08:01:38 +0000</pubDate>
-<category>gihyo.jp</category>
-<description>Googleは2026年11月24日、AIエージェントからGmailやドライブなどを操作できる「Google Workspace MCPサーバー」と、公式コマンドラインツール「Google Workspace CLI」の一般提供を発表した。公式CLI（gwscli）のWindows版、macOS版、Linux版は、すでにインストールページからダウンロードできる。 — gihyo.jp / score: 85 (Google Workspace MCPと公式CLIの一般提供)</description>
-</item>
-<item>
 <title>[82] ［速報］AWS、「DuckDB SQL」をAWS共通のデータ分析言語に採用。Amazon Athena、Amazon EMR、Amazon Redshiftが同じクエリ言語に</title>
 <link>https://www.publickey1.jp/blog/26/awsduckdb_sqlawsamazon_athenaamazon_emramazon_redshift.html</link>
 <guid isPermaLink="true">https://www.publickey1.jp/blog/26/awsduckdb_sqlawsamazon_athenaamazon_emramazon_redshift.html</guid>
@@ -215,20 +207,20 @@
 <description>Today, AWS announces the preview of AWS Continuum for software supply chain, a capability of AWS Continuum that helps protect developers and AI agents from supply chain attacks, so teams can build on open source with confidence. Its blocking capability is now available in public preview and checks open-source packages and MCP servers before they are installed, blocking those identified as malicious. As developers and AI coding agents adopt open source quickly, vetting each package by hand is har — AWS What's New / score: 80 (ソフトウェアサプライチェーン保護のためのAWSの新機能)</description>
 </item>
 <item>
-<title>[80] Claude Managed Agents for Amazon Bedrock is now available in preview</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</guid>
-<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the model behaves. You can build long-running autonomous Claude agents that plan, write and run code, call tools, and work through long, multi-step tasks, with your agentic input and output data kept within AWS and access go — AWS What's New / score: 80 (BedrockでのClaude Managed Agentsプレビュー提供)</description>
-</item>
-<item>
 <title>[80] Amazon Ergo open weight foundation model is now available on Amazon Bedrock</title>
 <link>https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</link>
 <guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</guid>
 <pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
 <category>AWS What's New</category>
 <description>Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon Bedrock’s enterprise-grade security and data privacy protections. Developers can use Amazon Ergo to build new features, debug and modernize code, and automate multistep workflows. Fast responses help agents spend less time waiting, while low cost per task helps customers complete more work within the — AWS What's New / score: 80 (Amazon ErgoモデルのBedrockでの利用開始)</description>
+</item>
+<item>
+<title>[80] Claude Managed Agents for Amazon Bedrock is now available in preview</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</guid>
+<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the model behaves. You can build long-running autonomous Claude agents that plan, write and run code, call tools, and work through long, multi-step tasks, with your agentic input and output data kept within AWS and access go — AWS What's New / score: 80 (BedrockでのClaude Managed Agentsプレビュー提供)</description>
 </item>
 <item>
 <title>[80] 2026-11-30, Version 26.14.0 'Lithium' (LTS), @aduh95</title>
@@ -493,14 +485,6 @@
 <pubDate>Fri, 27 Nov 2026 07:37:00 +0000</pubDate>
 <category>gihyo.jp</category>
 <description>NVIDIA所属のエンジニアで、LinuxカーネルのStableおよびLTSブランチの共同メンテナーでもあるSasha Levinは11月26日、2027年2月以降のリリースが予定されている「Linux 7.5」に向けて、AIエージェントに特定のカーネル開発作業を行わせるための手順をまとめた「Skills」に関連する一連のパッチをLinus Torvaldsに送る意向を示した。 — gihyo.jp / score: 75 (Linuxカーネル開発へのAI活用動向)</description>
-</item>
-<item>
-<title>[75] v4.2.0</title>
-<link>https://github.com/spring-projects/spring-boot/releases/tag/v4.2.0</link>
-<guid isPermaLink="true">https://github.com/spring-projects/spring-boot/releases/tag/v4.2.0</guid>
-<pubDate>Wed, 25 Nov 2026 07:37:06 +0000</pubDate>
-<category>Spring Boot リリース</category>
-<description>⭐ New Features Refine forwarded header support #52800 Deprecate Apache Pulsar support #52752 🐞 Bug Fixes Properties migrator does not migrate some properties renamed in 4.0 #52809 Reactive web servers no longer use forwarded headers on a cloud platform after #52800 #52806 Class loading fails with 'Zip file closed' can still be thrown under concurrent access #52803 Auto-configured PulsarTransactionManager is not customized by TransactionManagerCustomizers #52783 InspectedContent records the wrong — Spring Boot リリース / score: 75 (人気フレームワークSpring Boot v4.2.0のリリース)</description>
 </item>
 <item>
 <title>[72] Announcing database cluster groups for Amazon Aurora MySQL (Preview)</title>
@@ -805,6 +789,22 @@
 <pubDate>Thu, 03 Dec 2026 15:34:06 +0000</pubDate>
 <category>Publickey</category>
 <description>Amazon Web Servicesは、マネージドサービスとして提供しているAmazon Aurora PostgreSQLの新機能としてデータベースのブランチ作成機能をプレビュー公開しました。 Aurora PostgreSQL now... — Publickey / score: 65 (AWSのAuroraに新機能追加、実用的。)</description>
+</item>
+<item>
+<title>[65] 🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant</title>
+<link>https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/</link>
+<guid isPermaLink="true">https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/</guid>
+<pubDate>Thu, 03 Dec 2026 02:15:24 +0000</pubDate>
+<category>Latent Space</category>
+<description>Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the... — Latent Space / score: 65 (LLMの科学的実験への適用に関する考察)</description>
+</item>
+<item>
+<title>[65] Bringing dots to more people in ChatGPT</title>
+<link>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</link>
+<guid isPermaLink="true">https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</guid>
+<pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+<category>OpenAI News</category>
+<description>Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work. — OpenAI News / score: 65 (ChatGPTの新機能提供拡大に関する公式ニュース)</description>
 </item>
 </channel>
 </rss>
