@@ -4,7 +4,7 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Wed, 09 Dec 2026 16:09:09 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 18:09:04 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>[95] Upcoming Next.js December Security Release</title>
@@ -61,14 +61,6 @@
 <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
 <category>AWS What's New</category>
 <description>AWS AI Factories now offer Claude models from Anthropic and models from OpenAI through Amazon Bedrock, with inference running in customers’ own data centers. AWS AI Factories provide dedicated, fully managed AI infrastructure and AWS services in customers’ data centers. With this launch, customers can use Claude and OpenAI models for workloads with strict security, regulatory, and data sovereignty requirements. Each AWS AI Factory combines AI accelerators, high-performance networking, compute, s — AWS What's New / score: 88 (AWS AI FactoriesによるオンプレミスAIモデル提供)</description>
-</item>
-<item>
-<title>[85] Moving to post-quantum cryptography: How enterprises can prepare now</title>
-<link>https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/</link>
-<guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/</guid>
-<pubDate>Thu, 03 Dec 2026 23:55:00 +0000</pubDate>
-<category>Google Cloud Blog</category>
-<description>On December 2, the National Security Agency (NSA) issued new cybersecurity guidance urging organizations to speed up their transition to post-quantum cryptography (PQC). While there is no immediate crisis, recent progress in human and agentic cryptanalysis underscores that organizations need practical, proven defenses to protect enterprise systems — like hybrid PQC deployments, cryptographic agility, and key rotation. Google has long championed this work. In fact, since 2015, Google has been tak — Google Cloud Blog / score: 85 (耐量子暗号への移行に関する重要なセキュリティ指針)</description>
 </item>
 <item>
 <title>[85] Quoting Matthew Prince</title>
@@ -143,14 +135,6 @@
 <description>Update system instructions and tools mid-conversation while preserving your prompt cache. — Google AI Blog / score: 80 (Gemini APIの会話中指示更新機能の追加)</description>
 </item>
 <item>
-<title>[80] Announcing GKE self-service scaling to 5,000 nodes, in five minutes or less</title>
-<link>https://cloud.google.com/blog/products/containers-kubernetes/fast-self-service-gke-scaling-to-5000-nodes/</link>
-<guid isPermaLink="true">https://cloud.google.com/blog/products/containers-kubernetes/fast-self-service-gke-scaling-to-5000-nodes/</guid>
-<pubDate>Thu, 03 Dec 2026 17:00:00 +0000</pubDate>
-<category>Google Cloud Blog</category>
-<description>Do you have a workload that needs a lot of nodes, stat ? Good news! You can now scale a Google Kubernetes Engine (GKE) cluster to 5,000 nodes without putting in a support ticket, and scale to that level in under five minutes. Historically, achieving this kind of elite scale has been hard: You need to open support tickets, engage with GKE engineering teams, and wait for them to override default configurations and adjust hidden flags. When managing dozens of clusters across an enterprise, this can — Google Cloud Blog / score: 80 (GKEの大規模スケーリング性能の大幅向上)</description>
-</item>
-<item>
 <title>[80] Google、リアルタイムの音声対話、音声翻訳の品質と速度を大幅に向上させた新モデル「Gemini 4 Live」「Gemini 4 Live Translate」を発表</title>
 <link>https://gihyo.jp/article/2026/12/gemini-4-live-gemini-4-live-translate?utm_source=feed</link>
 <guid isPermaLink="true">https://gihyo.jp/article/2026/12/gemini-4-live-gemini-4-live-translate?utm_source=feed</guid>
@@ -207,20 +191,20 @@
 <description>Today, AWS announces the preview of AWS Continuum for software supply chain, a capability of AWS Continuum that helps protect developers and AI agents from supply chain attacks, so teams can build on open source with confidence. Its blocking capability is now available in public preview and checks open-source packages and MCP servers before they are installed, blocking those identified as malicious. As developers and AI coding agents adopt open source quickly, vetting each package by hand is har — AWS What's New / score: 80 (ソフトウェアサプライチェーン保護のためのAWSの新機能)</description>
 </item>
 <item>
-<title>[80] Claude Managed Agents for Amazon Bedrock is now available in preview</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</guid>
-<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the model behaves. You can build long-running autonomous Claude agents that plan, write and run code, call tools, and work through long, multi-step tasks, with your agentic input and output data kept within AWS and access go — AWS What's New / score: 80 (BedrockでのClaude Managed Agentsプレビュー提供)</description>
-</item>
-<item>
 <title>[80] Amazon Ergo open weight foundation model is now available on Amazon Bedrock</title>
 <link>https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</link>
 <guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</guid>
 <pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
 <category>AWS What's New</category>
 <description>Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon Bedrock’s enterprise-grade security and data privacy protections. Developers can use Amazon Ergo to build new features, debug and modernize code, and automate multistep workflows. Fast responses help agents spend less time waiting, while low cost per task helps customers complete more work within the — AWS What's New / score: 80 (Amazon ErgoモデルのBedrockでの利用開始)</description>
+</item>
+<item>
+<title>[80] Claude Managed Agents for Amazon Bedrock is now available in preview</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</guid>
+<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the model behaves. You can build long-running autonomous Claude agents that plan, write and run code, call tools, and work through long, multi-step tasks, with your agentic input and output data kept within AWS and access go — AWS What's New / score: 80 (BedrockでのClaude Managed Agentsプレビュー提供)</description>
 </item>
 <item>
 <title>[80] 2026-11-30, Version 26.14.0 'Lithium' (LTS), @aduh95</title>
@@ -527,14 +511,6 @@
 <description> — Hugging Face Blog / score: 70 (エッジデバイス向け最新AIモデルの登場)</description>
 </item>
 <item>
-<title>[70] Flattening PostgreSQL vector index memory with AlloyDB ScaNN</title>
-<link>https://cloud.google.com/blog/products/databases/alloydb-scann-index-automatic-vector-compression/</link>
-<guid isPermaLink="true">https://cloud.google.com/blog/products/databases/alloydb-scann-index-automatic-vector-compression/</guid>
-<pubDate>Thu, 03 Dec 2026 17:00:00 +0000</pubDate>
-<category>Google Cloud Blog</category>
-<description>Scaling your retrieval-augmented generation (RAG) applications doesn’t have to mean compromising on search performance. The ScaNN index in AlloyDB brings Google Research’s state-of-the-art vector indexing directly into PostgreSQL, delivering rapid, high-recall approximate nearest neighbor (ANN) search over large-scale, high-dimensional datasets, and pairing with AlloyDB's native BM25 full-text indexing for hybrid search . AlloyDB’s ScaNN index applies built-in vector compression, during index cr — Google Cloud Blog / score: 70 (AlloyDBによるベクトル検索の最適化手法)</description>
-</item>
-<item>
 <title>[70] Intuit and OpenAI build NightFalcon to secure complex workflows</title>
 <link>https://openai.com/business/customer-stories/intuit</link>
 <guid isPermaLink="true">https://openai.com/business/customer-stories/intuit</guid>
@@ -805,6 +781,30 @@
 <pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
 <category>AWS What's New</category>
 <description>Starting today, eligible customers can access Daybreak Red: GPT-6 Cyber and Daybreak Blue: GPT-6 Sol and Daybreak Blue: GPT-6 Luna from OpenAI on Amazon Bedrock. All three models are part of Daybreak, the cyber defense initiative from OpenAI that gives defenders governed access to frontier AI for cybersecurity work. Daybreak Blue provides GPT-6 Sol and GPT-6 Luna with safeguards tailored for authorized defensive security work, supporting vulnerability discovery, secure code review, malware analy — AWS What's New / score: 65 (OpenAIの新モデルがBedrockで利用可能に)</description>
+</item>
+<item>
+<title>[65] Amazon Redshift Serverless now lets you run SQL within seconds with no setup</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-serverless-express-configuration/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-serverless-express-configuration/</guid>
+<pubDate>Tue, 01 Dec 2026 14:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Amazon Redshift now offers a new Amazon Redshift Serverless express configuration experience that lets you start running SQL on your data in about 2 seconds, with no compute or networking setup required. Through a service-managed regional endpoint, you can query data registered in the AWS Glue Data Catalog , including Redshift Managed Storage registered through Amazon Redshift federated permissions , Amazon S3 Tables , and Amazon S3 data in open formats such as Apache Iceberg , Parquet, CSV, and — AWS What's New / score: 65 (Redshift Serverlessの高速起動設定が追加)</description>
+</item>
+<item>
+<title>[65] Amazon Bedrock Gateway and smart routing are now available in gated preview</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Amazon Bedrock Gateway is a fully managed capability that helps organizations control model access, enforce spending limits, and monitor inference across Amazon Bedrock and supported external model providers. Smart routing in Amazon Bedrock sends each request to the best-fit model, so you pay for the intelligence each task needs. With Amazon Bedrock Gateway, you connect your identity provider, such as Okta or Microsoft Entra ID, or use AWS Identity and Access Management (IAM), and point your app — AWS What's New / score: 65 (Amazon Bedrock Gatewayとスマートルーティング)</description>
+</item>
+<item>
+<title>[65] Introducing storage-optimized Amazon EC2 I9g and I9ge instances</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-i9g-and-i9ge-instances/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-i9g-and-i9ge-instances/</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Announcing the general availability of Amazon EC2 I9g and I9ge, the next generation of storage optimized instances powered by AWS Graviton5 processors and 3rd generation AWS Nitro SSDs. Both I9g and I9ge instances offer up to 25% better compute performance over prior generation storage optimized instances. I9g instances deliver up to 45TB of NVMe storage, the highest compute and storage performance per TB among storage optimized instances (up to 100% higher real-time storage performance over pri — AWS What's New / score: 65 (Graviton5搭載のストレージ最適化EC2インスタンス発表)</description>
 </item>
 </channel>
 </rss>

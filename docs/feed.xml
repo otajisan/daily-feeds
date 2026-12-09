@@ -4,15 +4,79 @@
 <title>daily-feeds</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Wed, 09 Dec 2026 16:09:09 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 18:09:04 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Agents That Wake Up: How CUGA Listens, Acts and Reports Back</title>
+<link>https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up</link>
+<guid isPermaLink="true">https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up</guid>
+<pubDate>Wed, 09 Dec 2026 17:04:49 +0000</pubDate>
+<category>Hugging Face Blog</category>
+<description> — Hugging Face Blog / score: 50 ()</description>
+</item>
 <item>
 <title>We’re co-designing an AI research assistant for policymakers.</title>
 <link>https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/</link>
 <guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/</guid>
-<pubDate>Wed, 09 Dec 2026 16:07:58 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 17:00:00 +0000</pubDate>
 <category>Google AI Blog</category>
 <description>Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details. — Google AI Blog / score: 50 ()</description>
+</item>
+<item>
+<title>7 ways to take the stress out of wedding planning with Gemini</title>
+<link>https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/</link>
+<guid isPermaLink="true">https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/</guid>
+<pubDate>Wed, 09 Dec 2026 17:00:00 +0000</pubDate>
+<category>Gemini (Google Blog)</category>
+<description>Various wedding inspiration images and a Gemini prompt reading: "Using the attached floor plan and guest list, build an interactive seating chart that seats guests based on the following conditions..." — Gemini (Google Blog) / score: 50 ()</description>
+</item>
+<item>
+<title>Deep dive Into Bigtable traffic: Troubleshoot latency and optimize queries</title>
+<link>https://cloud.google.com/blog/products/databases/understanding-your-bigtable-traffic-with-bigtable-access-patterns/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/products/databases/understanding-your-bigtable-traffic-with-bigtable-access-patterns/</guid>
+<pubDate>Wed, 09 Dec 2026 17:00:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>Applications built on Bigtable rarely maintain the same traffic profile that they launched with. A table built during an initial proof of concept for single-row lookups gradually takes on new work: A checkout service adds bounded prefix scans, a recommendation job fetches key batches every hour, and an analytics pipeline filters wide rows across historical versions. On the wire, all of those reads arrive through the Bigtable data API ReadRows gRPC, and writes arrive through MutateRow or MutateRo — Google Cloud Blog / score: 50 ()</description>
+</item>
+<item>
+<title>Accurate, trustworthy agents via OKF concepts and Apache Ossie models</title>
+<link>https://cloud.google.com/blog/products/data-analytics/using-okf-with-apache-ossie-to-model-business-metrics/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/using-okf-with-apache-ossie-to-model-business-metrics/</guid>
+<pubDate>Wed, 09 Dec 2026 17:00:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>If you’ve started to use agents to report on business metrics, you know that agents often struggle with metrics that aren’t numerically defined, but simply described with text; when agents have a lot of room for interpretation, things can go sideways, fast. Alongside Open Knowledge Format v0.3 , we recently launched OKF use cases : community guides for using the Open Knowledge Format (OKF) with other industry standards. Each guide covers what belongs in OKF versus other standards, how to link th — Google Cloud Blog / score: 50 ()</description>
+</item>
+<item>
+<title>Synchronizing Data between Delta Lake and Borderless Lakehouse using Cloud Dataflow</title>
+<link>https://cloud.google.com/blog/products/data-analytics/continuous-change-data-synchronization-for-delta-lake/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/continuous-change-data-synchronization-for-delta-lake/</guid>
+<pubDate>Wed, 09 Dec 2026 17:00:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>As modern data architectures evolve, organizations often need to migrate or continuously synchronize data between Lakehouse type storage solutions. One common scenario is syncing data between a Delta Lake lakehouse and Google's Apache Iceberg-powered borderless Lakehouse . Existing solutions do not provide a scalable and efficient mechanism to perform this synchronization. Google Cloud Dataflow , built on Apache Beam , provides a robust framework for large scale data processing through key featu — Google Cloud Blog / score: 50 ()</description>
+</item>
+<item>
+<title>Apple Arcadeの人気ゲーム、友だちと遊べる新機能を追加！</title>
+<link>https://iphone-mania.jp/app-609877/</link>
+<guid isPermaLink="true">https://iphone-mania.jp/app-609877/</guid>
+<pubDate>Wed, 09 Dec 2026 16:11:16 +0000</pubDate>
+<category>iPhone Mania</category>
+<description>Appleは現地時間12月8日、Apple Arcadeの人気ゲーム「Sneaky Sasquatch（忍び足のサスクワッチ）」のアップデートを12月15日に公開すると発表しました。友だちと一緒に雪合戦やプレゼント交換な […] — iPhone Mania / score: 50 ()</description>
+</item>
+<item>
+<title>Swift Export Goes Beta: A Swift API for Your Shared Kotlin Code</title>
+<link>https://blog.jetbrains.com/kotlin/2026/12/swift-export-goes-beta/</link>
+<guid isPermaLink="true">https://blog.jetbrains.com/kotlin/2026/12/swift-export-goes-beta/</guid>
+<pubDate>Wed, 09 Dec 2026 16:00:03 +0000</pubDate>
+<category>Kotlin Blog</category>
+<description>Swift export is now in Beta, starting with Kotlin 2.5.0. It turns the shared Kotlin code of a Kotlin Multiplatform project into a Swift API, with no Objective-C layer in between. For iOS developers, shared code now looks like the rest of their Swift code: try await for suspending functions, for try await for flows, […] — Kotlin Blog / score: 50 ()</description>
+</item>
+<item>
+<title>How Mazda and OpenAI are rethinking automotive design with Astra</title>
+<link>https://openai.com/index/mazda-openai-automotive-design-astra</link>
+<guid isPermaLink="true">https://openai.com/index/mazda-openai-automotive-design-astra</guid>
+<pubDate>Wed, 09 Dec 2026 16:00:00 +0000</pubDate>
+<category>OpenAI News</category>
+<description>Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research. — OpenAI News / score: 50 ()</description>
 </item>
 <item>
 <title>iOS27.3でSiriが3つ進化〜日本のiPhoneで恩恵が大きいのはどれ？</title>
@@ -47,6 +111,14 @@
 <description>Apple初の折りたたみスマートフォン「iPhone Duo」について、生産体制の縮小に関する新たなサプライチェーン情報が浮上しました。定焦数码氏が中国SNS「Weibo」に投稿した情報によると、iPhone Duoの生 […] — iPhone Mania / score: 50 ()</description>
 </item>
 <item>
+<title>One year of Gemini on GenAI.mil</title>
+<link>https://cloud.google.com/blog/topics/public-sector/one-year-of-gemini-on-genaimil/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/topics/public-sector/one-year-of-gemini-on-genaimil/</guid>
+<pubDate>Wed, 09 Dec 2026 15:00:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>One year ago, the Department of War’s (DoW) Super Intelligence Office (SIO; formerly the Chief Digital and Artificial Intelligence Office) selected Google Cloud for its inaugural enterprise agentic capability on GenAI.mil. Available to roughly 3 million civilian and military personnel for unclassified work, the platform launched with a clear vision: eliminate friction and administrative toil, accelerate workflows, and place advanced agentic technology directly into the hands of the entire depart — Google Cloud Blog / score: 50 ()</description>
+</item>
+<item>
 <title>RTX 5080・メモリー64GB搭載PCが8万9000円引き！ 12月10日限定セール</title>
 <link>https://ascii.jp/elem/000/004/458/4458713/?rss</link>
 <guid isPermaLink="true">https://ascii.jp/elem/000/004/458/4458713/?rss</guid>
@@ -55,20 +127,20 @@
 <description>パソコンショップSEVENは12月10日0時～23時59分、全10商品を対象に24時間限定セールを開催。RTX 5080・64GBメモリー搭載PCが8万9000円引きの税抜74万6800円に。Ryzen 7 9800X3D・RX 9070 XT搭載PCは6万7000円引き、Ryzen 9 9950X搭載モデルは6万円引きで販売する。 — ASCII.jp / score: 50 ()</description>
 </item>
 <item>
-<title>The latest governance, cost efficiency, and platform updates in Gemini</title>
-<link>https://cloud.google.com/blog/products/ai-machine-learning/sharing-the-latest-updates-in-gemini-this-month/</link>
-<guid isPermaLink="true">https://cloud.google.com/blog/products/ai-machine-learning/sharing-the-latest-updates-in-gemini-this-month/</guid>
-<pubDate>Wed, 09 Dec 2026 14:30:00 +0000</pubDate>
-<category>Google Cloud Blog</category>
-<description>Every enterprise adopts AI differently based on its organizational structure, specific use cases, and risk tolerance. For some, that looks like putting AI in the hands of every employee on day one and tailoring workflows as teams scale. For others, it means automating backend processes, embedding agents directly into customer-facing apps, or accelerating software development. That is why we built Gemini to meet you where you are. The universal Gemini agent works across your daily tools and enter — Google Cloud Blog / score: 50 ()</description>
-</item>
-<item>
 <title>Scaling the Gemini agent for every business</title>
 <link>https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent/</link>
 <guid isPermaLink="true">https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent/</guid>
 <pubDate>Wed, 09 Dec 2026 14:30:00 +0000</pubDate>
 <category>Google Cloud Blog</category>
 <description>Two months ago at Gemini at Work , we introduced the Gemini agent as a single, universal agent for work. You give it objectives, not step-by-step instructions. From one prompt window, it draws on your business context, memory, and reusable skills to complete multi-step work across research, analysis, code, and media. Starting today, we are rolling out global access to the Gemini agent for organizations of every size, from small businesses to global enterprises, along with expanded capabilities.  — Google Cloud Blog / score: 50 ()</description>
+</item>
+<item>
+<title>The latest governance, cost efficiency, and platform updates in Gemini</title>
+<link>https://cloud.google.com/blog/products/ai-machine-learning/sharing-the-latest-updates-in-gemini-this-month/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/products/ai-machine-learning/sharing-the-latest-updates-in-gemini-this-month/</guid>
+<pubDate>Wed, 09 Dec 2026 14:30:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>Every enterprise adopts AI differently based on its organizational structure, specific use cases, and risk tolerance. For some, that looks like putting AI in the hands of every employee on day one and tailoring workflows as teams scale. For others, it means automating backend processes, embedding agents directly into customer-facing apps, or accelerating software development. That is why we built Gemini to meet you where you are. The universal Gemini agent works across your daily tools and enter — Google Cloud Blog / score: 50 ()</description>
 </item>
 <item>
 <title>｢Windows 11｣がまもなくダイナミックテーマに対応か——時間帯に応じて壁紙やライト・ダークモードを自動で切り替え</title>
@@ -125,6 +197,14 @@
 <pubDate>Wed, 09 Dec 2026 13:09:49 +0000</pubDate>
 <category>iPhone Mania</category>
 <description>iPhone版Firefoxで無料VPNの提供が始まりましたが、手元の端末に設定が出るとは限りません。筆者のiPhone17 ProでもVPN項目は見つかりませんでした。環境設定と2種類のメニューで確認した結果を基に、探 […] — iPhone Mania / score: 50 ()</description>
+</item>
+<item>
+<title>明らかにAIを使った営業電話がかかってきたので返事するかわりに卑猥なこと言い続けていたら最終的に怒鳴られた話</title>
+<link>https://togetter.com/li/2780695</link>
+<guid isPermaLink="true">https://togetter.com/li/2780695</guid>
+<pubDate>Wed, 09 Dec 2026 13:02:51 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>つくねちゃん @dancho_sub38 会社の電話に明らかにAI使って営業電話が架かって来たので相手に返事するかわりに卑猥なこと言い続けてたら本物の人間がカットインして来て「オマエいい加減にしろよ」と怒鳴られた。5マス戻る。 2026-12-09 10:18:39 — はてなブックマーク テクノロジー / score: 50 ()</description>
 </item>
 <item>
 <title>純正以上の力が欲しい人へ。SwitchやPCなどに対応するBIGBIG WONのワイヤレスゲーミングコントローラーがオススメ</title>
@@ -725,86 +805,6 @@
 <pubDate>Wed, 09 Dec 2026 08:56:45 +0000</pubDate>
 <category>Node.js リリース</category>
 <description>This is a security release. Notable Changes (CVE-2026-143941) http2: keep FileHandle alive during in-flight reads (Paolo Insogna) – High (CVE-2026-143942) tls: reset authorized when renegotiating (Tim Perry) – High (CVE-2026-143943) tls: handle bracketed IPv6 server identities (Paolo Insogna) – High (CVE-2026-143948) crypto: avoid prompts when parsing public PEM (Filip Skokan) – High (CVE-2026-143884) http2: detect termination after GOAWAY is sent (Antoine du Hamel) – Medium (CVE-2026-143936) ht — Node.js リリース / score: 50 ()</description>
-</item>
-<item>
-<title>2026-12-09, Version 24.24.0 'Krypton' (LTS), @aduh95</title>
-<link>https://github.com/nodejs/node/releases/tag/v24.24.0</link>
-<guid isPermaLink="true">https://github.com/nodejs/node/releases/tag/v24.24.0</guid>
-<pubDate>Wed, 09 Dec 2026 08:56:39 +0000</pubDate>
-<category>Node.js リリース</category>
-<description>This is a security release. Notable Changes (CVE-2026-143941) http2: keep FileHandle alive during in-flight reads (Paolo Insogna) – High (CVE-2026-143942) tls: reset authorized when renegotiating (Tim Perry) – High (CVE-2026-143943) tls: handle bracketed IPv6 server identities (Paolo Insogna) – High (CVE-2026-143948) crypto: avoid prompts when parsing public PEM (Filip Skokan) – High (CVE-2026-143884) http2: detect termination after GOAWAY is sent (Paolo Insogna) – Medium (CVE-2026-143936) http2 — Node.js リリース / score: 50 ()</description>
-</item>
-<item>
-<title>2026-12-09, Version 22.24.0 'Jod' (LTS), @aduh95</title>
-<link>https://github.com/nodejs/node/releases/tag/v22.24.0</link>
-<guid isPermaLink="true">https://github.com/nodejs/node/releases/tag/v22.24.0</guid>
-<pubDate>Wed, 09 Dec 2026 08:56:33 +0000</pubDate>
-<category>Node.js リリース</category>
-<description>This is a security release. Notable Changes (CVE-2026-143941) http2: keep FileHandle alive during in-flight reads (Paolo Insogna) – High (CVE-2026-143942) tls: reset authorized when renegotiating (Tim Perry) – High (CVE-2026-143943) tls: handle bracketed IPv6 server identities (Paolo Insogna) – High (CVE-2026-143948) crypto: avoid prompts when parsing public PEM (Filip Skokan) – High (CVE-2026-143884) http2: detect termination after GOAWAY is sent (Paolo Insogna) – Medium (CVE-2026-143936) http2 — Node.js リリース / score: 50 ()</description>
-</item>
-<item>
-<title>iPhoneはメジャーの代わりになる？元不動産営業が実測した差は最大約3cm</title>
-<link>https://iphone-mania.jp/manual/function-609825/</link>
-<guid isPermaLink="true">https://iphone-mania.jp/manual/function-609825/</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:26 +0000</pubDate>
-<category>iPhone Mania</category>
-<description>iPhoneはメジャーの代わりになるのでしょうか。賃貸仲介営業を約5年経験した筆者が、iPhone15 Proの純正「計測」アプリとメジャーで机・室内ドア・窓枠の3カ所を測り比べたところ、最大約3cmの差が出ました。 家 […] — iPhone Mania / score: 50 ()</description>
-</item>
-<item>
-<title>Apple初となる折りたたみスマホ「iPhone Duo」がついに届いたので外観やサイズ感・画面の折り目などをじっくりチェックしてみた</title>
-<link>https://gigazine.net/news/20261209-apple-iphone-duo-appearance/</link>
-<guid isPermaLink="true">https://gigazine.net/news/20261209-apple-iphone-duo-appearance/</guid>
-<pubDate>Wed, 09 Dec 2026 08:52:00 +0000</pubDate>
-<category>GIGAZINE</category>
-<description>Apple初の折りたたみ式スマートフォン「iPhone Duo」が2026年10月23日に発売されました。従来のiPhoneとは大きく異なるデザインを採用し、本体を開くことでiPhone史上最大のディスプレイを利用できるほか、2つのアプリを並べて表示することも可能です。予約開始と同時に速攻で予約したものの、発売から約1カ月半が経過してようやく編集部に届いたので、まずは外観やサイズ感、折りたたみ機構、ディスプレイの折り目などをじっくりチェックしてみました。 続きを読む... — GIGAZINE / score: 50 ()</description>
-</item>
-<item>
-<title>AMDに買収されたWorld Labsが世界モデル「Atlas」を2027年初頭にオープンウェイト化することを宣言＆技術レポートを公開</title>
-<link>https://gigazine.net/news/20261209-world-labs-atlas-open-plan/</link>
-<guid isPermaLink="true">https://gigazine.net/news/20261209-world-labs-atlas-open-plan/</guid>
-<pubDate>Wed, 09 Dec 2026 08:47:00 +0000</pubDate>
-<category>GIGAZINE</category>
-<description>AI開発企業のWorld Labsが世界モデル「Atlas」を2027年初頭にオープンウェイトモデルとして公開することを宣言しました。モデルの公開に先駆けて技術レポートが無償公開されています。 続きを読む... — GIGAZINE / score: 50 ()</description>
-</item>
-<item>
-<title>Claudeで暗号解読手法開発 禁止</title>
-<link>https://news.yahoo.co.jp/pickup/6605617?source=rss</link>
-<guid isPermaLink="true">https://news.yahoo.co.jp/pickup/6605617?source=rss</guid>
-<pubDate>Wed, 09 Dec 2026 08:44:47 +0000</pubDate>
-<category>Yahoo!ニュース IT</category>
-<description> — Yahoo!ニュース IT / score: 50 ()</description>
-</item>
-<item>
-<title>Linuxに管理者権限なしでTCPポートを乗っ取れる脆弱性が発見される、約9年間にわたって存在</title>
-<link>https://gigazine.net/news/20261209-linux-tcp-port-hijack/</link>
-<guid isPermaLink="true">https://gigazine.net/news/20261209-linux-tcp-port-hijack/</guid>
-<pubDate>Wed, 09 Dec 2026 08:23:43 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>Linuxカーネルに管理者権限を持たないローカルユーザーでも他のユーザーが使用しているTCPポートを乗っ取れる脆弱(ぜいじゃく)性「CVE-2026-143532」が発見されました。脆弱性は2017年にリリースされたLinuxカーネル4.11で混入したもので、約9年間にわたって存在していたことになります。 oss-security - CVE-2026-14353... — はてなブックマーク テクノロジー / score: 50 ()</description>
-</item>
-<item>
-<title>December 09, 2026</title>
-<link>https://docs.cloud.google.com/release-notes#December_09_2026</link>
-<guid isPermaLink="true">https://docs.cloud.google.com/release-notes#December_09_2026</guid>
-<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
-<category>Google Cloud リリースノート</category>
-<description>BigQuery Feature You can pass BYTES values to the BIT_AND , BIT_OR , and BIT_XOR bitwise aggregate functions. This feature is generally available (GA). Gemini Enterprise Feature Gemini: Gemini Team Standard and Premium plans The Gemini Team Standard and Premium plans are generally available for small businesses, startups, and teams of 1-200 users. Gemini is an AI agent that plans and completes multistep work across your files and connectors. To get started, sign up online or buy the Standard pla — Google Cloud リリースノート / score: 35 (Google Cloud CLIの定例バグ修正)</description>
-</item>
-<item>
-<title>持ち歩けるスタジオ、約975g。カフェでも公園でも曲とMVが作れた</title>
-<link>https://www.gizmodo.jp/article/lenovo-yoga-slim-7i-ultra/</link>
-<guid isPermaLink="true">https://www.gizmodo.jp/article/lenovo-yoga-slim-7i-ultra/</guid>
-<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
-<category>ギズモード・ジャパン</category>
-<description>場所に縛られずに、日々をクリエイティブに！近年、生成AIの目覚ましい進化のおかげで、さまざまなクリエイティブに目覚める人が増えてきましたよね。画像生成や音楽制作、映像制作にアプリ開発まで、多岐にわたってその用途が生まれています。きっと皆さん… — ギズモード・ジャパン / score: 50 ()</description>
-</item>
-<item>
-<title>SORAN／GO RIG IV〜ツマミ操作でわかりやすい！　1台完結のリーズナブルな小型マルチ</title>
-<link>https://guitarmagazine.jp/news/2026-1209-new-products-soran/</link>
-<guid isPermaLink="true">https://guitarmagazine.jp/news/2026-1209-new-products-soran/</guid>
-<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
-<category>ギター・マガジンWEB</category>
-<description>SORANのマルチ・エフェクターの新製品、GO RIG IVを紹介。 文＝鈴木誠 撮影＝星野俊 ※本記事はギター・マガジン2026年12月号の「New Products Review」から転載したものです。 ※価格は本誌掲載時のものです。 SORAN GO RIG IV 手頃な価格帯で人気の新鋭ブランド、ソーラン。本機はドライブ、アンプ&amp;キャビネット、モジュレーション&amp;ディレイ、リバーブの4セクションを持つコンパクトなマルチ・エフェクターだ。 すべての調整パラメーターがツマミとして並んでいるため、メニュー操作に迷うことなく直感的に操作でき、プリセット・モードでは最大40種類の音色を保存可能。 また、USB充電式の内蔵バッテリーで4.5時間以上動作し、AUX INやBluetooth経由で外部からの音とあわせて演奏することもできる。 練習からステージまで、1台あればあらゆるシーンで活躍する、この価格からは想像できない多機能ぶりが魅力だ。 本器はステレオ出力にも対応。背面にはノイズゲート、AUX INやヘッドフォン端子、オーディオ用と充電用のUSB-C端子などが並ぶ。内蔵バッテリーをUSB — ギター・マガジンWEB / score: 50 ()</description>
 </item>
 </channel>
 </rss>
