@@ -4,7 +4,7 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Thu, 10 Dec 2026 10:08:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 12:11:26 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>[95] Upcoming Next.js December Security Release</title>
@@ -687,14 +687,6 @@
 <description>Today, we’re launching the Kotlin Security Newsletter, a single place where you can track security fixes across Kotlin and its ecosystem. We’ll collect recent security fixes across the projects we cover in one digest, publish it on our blog, and send it to your inbox, so you don’t have to follow each Kotlin library or […] — Kotlin Blog / score: 70 (Kotlinエコシステム全体のセキュリティ情報を提供する新企画)</description>
 </item>
 <item>
-<title>[70] 2026-11-26, Version 27.0.0-alpha.0.2.0 (Alpha), @aduh95</title>
-<link>https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.2.0</link>
-<guid isPermaLink="true">https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.2.0</guid>
-<pubDate>Thu, 26 Nov 2026 10:29:06 +0000</pubDate>
-<category>Node.js リリース</category>
-<description>Notable Changes [ 79db466ecc ] - doc : deprecate util.TextDecoder and util.TextEncoder (LiviaMedeiros) #67461 [ ba3e5c93a3 ] - (SEMVER-MINOR) http2 : add writeProcessing to compat response (Yuya Inoue) #67728 [ bdd02b128c ] - (SEMVER-MINOR) http2 : add missing setHeaders (jakecastelli) #67597 [ 0a67a05d22 ] - (SEMVER-MINOR) http2 : add callback to informational header methods (Yuya Inoue) #67470 [ c47d2564bb ] - (SEMVER-MINOR) lib : graduate the --process-timeout option (James M Snell) #67506 [  — Node.js リリース / score: 70 (Node.jsアルファ版リリースとAPI非推奨化)</description>
-</item>
-<item>
 <title>[65] 障害調査はなぜ迷子になるのか  ～仮説駆動の調査ループ、レイヤーごとの観るべき指標</title>
 <link>https://gihyo.jp/article/2026/12/system-fault-isolation-guide?utm_source=feed</link>
 <guid isPermaLink="true">https://gihyo.jp/article/2026/12/system-fault-isolation-guide?utm_source=feed</guid>
@@ -805,6 +797,14 @@
 <pubDate>Mon, 30 Nov 2026 23:07:40 +0000</pubDate>
 <category>Node.js リリース</category>
 <description>Notable Changes [ aefc7f00e3 ] - (SEMVER-MINOR) buffer : add Buffer.stringLength() (Matteo Collina) #66064 [ 39e3f12d8f ] - (SEMVER-MINOR) buffer : add isLatin1 (James M Snell) #66298 [ cf5baea512 ] - (SEMVER-MINOR) doc : promote Alpine Linux to tier 2 support (Stewart X Addison) #63737 [ 2df322ae4b ] - (SEMVER-MINOR) http : add isValidHeaderName() and isValidHeaderValue() (James M Snell) #66334 [ 70f4890467 ] - (SEMVER-MINOR) perf_hooks : add histogram.diff() (James M Snell) #66099 [ f1732d2773 — Node.js リリース / score: 65 (Node.js LTS版のマイナーアップデートと新機能追加)</description>
+</item>
+<item>
+<title>[65] AWS Interconnect - last mile is now generally available with AT&amp;T</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/11/interconnect-last-mile-ga-att/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/interconnect-last-mile-ga-att/</guid>
+<pubDate>Mon, 30 Nov 2026 19:30:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Today, AWS announced the general availability of AWS Interconnect - last mile with AT&amp;T. You can now connect your data center, branch office, or colocation facility to AWS through AT&amp;T's network. AWS Interconnect - last mile gives you managed, private, resilient connections to AWS, so you don't have to order cross-connects or configure routers. Every connection is provisioned by default across two physically diverse locations with four redundant links. It is backed by a 99.99% availability SLA u — AWS What's New / score: 65 (AWSとAT&amp;Tによるネットワーク接続サービスの一般提供開始)</description>
 </item>
 </channel>
 </rss>
