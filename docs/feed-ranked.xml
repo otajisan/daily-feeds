@@ -4,7 +4,7 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Fri, 11 Dec 2026 16:09:21 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 18:09:36 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>[95] Upcoming Next.js December Security Release</title>
@@ -183,20 +183,20 @@
 <description>Today, AWS announces the preview of AWS Continuum for software supply chain, a capability of AWS Continuum that helps protect developers and AI agents from supply chain attacks, so teams can build on open source with confidence. Its blocking capability is now available in public preview and checks open-source packages and MCP servers before they are installed, blocking those identified as malicious. As developers and AI coding agents adopt open source quickly, vetting each package by hand is har — AWS What's New / score: 80 (ソフトウェアサプライチェーン保護のためのAWSの新機能)</description>
 </item>
 <item>
-<title>[80] Amazon Ergo open weight foundation model is now available on Amazon Bedrock</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</guid>
-<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon Bedrock’s enterprise-grade security and data privacy protections. Developers can use Amazon Ergo to build new features, debug and modernize code, and automate multistep workflows. Fast responses help agents spend less time waiting, while low cost per task helps customers complete more work within the — AWS What's New / score: 80 (Amazon ErgoモデルのBedrockでの利用開始)</description>
-</item>
-<item>
 <title>[80] Claude Managed Agents for Amazon Bedrock is now available in preview</title>
 <link>https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</link>
 <guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</guid>
 <pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
 <category>AWS What's New</category>
 <description>Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the model behaves. You can build long-running autonomous Claude agents that plan, write and run code, call tools, and work through long, multi-step tasks, with your agentic input and output data kept within AWS and access go — AWS What's New / score: 80 (BedrockでのClaude Managed Agentsプレビュー提供)</description>
+</item>
+<item>
+<title>[80] Amazon Ergo open weight foundation model is now available on Amazon Bedrock</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</guid>
+<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon Bedrock’s enterprise-grade security and data privacy protections. Developers can use Amazon Ergo to build new features, debug and modernize code, and automate multistep workflows. Fast responses help agents spend less time waiting, while low cost per task helps customers complete more work within the — AWS What's New / score: 80 (Amazon ErgoモデルのBedrockでの利用開始)</description>
 </item>
 <item>
 <title>[80] 2026-11-30, Version 26.14.0 'Lithium' (LTS), @aduh95</title>
@@ -381,22 +381,6 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <category>Inside Java</category>
 <description>Explore how Valhalla, Leyden, Babylon, Panama, Amber, Loom, and Detroit are shaping Java's future through language, runtime, and interoperability improvements. — Inside Java / score: 75 (Javaの将来を担う各プロジェクトの動向)</description>
-</item>
-<item>
-<title>[75] Amazon EBS announces Adaptive Volumes that charge for the storage you use, not the volume size you provision</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes</guid>
-<pubDate>Mon, 30 Nov 2026 17:01:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Amazon EBS announces Adaptive Volumes, the only cloud block storage that charges for the data stored on each volume, not the size you provision. Now you can size an Adaptive Volume for future growth without paying for unused storage and spend less time resizing volumes and moving data to lower-cost storage. When you migrate from on-premises you can keep your existing volume sizes without paying for unused storage. Adaptive Volumes are available for both the General Purpose and Provisioned IOPS v — AWS What's New / score: 75 (AWS EBSの従量課金制ストレージの新機能提供)</description>
-</item>
-<item>
-<title>[75] Amazon EBS now supports multi-Availability Zone volumes</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes</guid>
-<pubDate>Mon, 30 Nov 2026 16:45:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Amazon EBS now supports multi-Availability Zone volumes for increased resilience within a Region. EBS has always replicated your data within a single-Availability Zone (AZ) and now with multi-AZ volumes your data is synchronously written across two independent Availability Zones, increasing availability and durability. For gp3 and io2, your data stays available through planned application downtime and unexpected events without you having to build and manage your own cross-AZ replication. You can — AWS What's New / score: 75 (AWS EBSのマルチAZ対応による可用性向上)</description>
 </item>
 <item>
 <title>[75] AIガバナンスの運用モデルを見直す［前編］  ―IT部門が把握できないAI活用が生むリスク</title>
@@ -805,6 +789,22 @@
 <pubDate>Thu, 03 Dec 2026 09:15:39 +0000</pubDate>
 <category>Kotlin Blog</category>
 <description>We introduced Koog in May 2025 as an open-source framework for building intelligent, autonomous AI agents on the JVM. Since then, many teams have adopted it for its type safety, graph-based workflows, and enterprise reliability. Today, we’re announcing that Koog’s core ideas will continue to live on and evolve in Spring AI Agent – a […] — Kotlin Blog / score: 60 (JVM向けAIエージェントフレームワークの動向)</description>
+</item>
+<item>
+<title>[60] How Leave a Nest’s CIO caught an outdated slide with his dot</title>
+<link>https://openai.com/business/customer-stories/leave-a-nest</link>
+<guid isPermaLink="true">https://openai.com/business/customer-stories/leave-a-nest</guid>
+<pubDate>Wed, 02 Dec 2026 20:00:00 +0000</pubDate>
+<category>OpenAI News</category>
+<description>The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack. — OpenAI News / score: 60 (AIエージェントの実業務における活用事例)</description>
+</item>
+<item>
+<title>[60] Amazon Redshift extension for DuckDB brings warehouse scale to local SQL</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-redshift-duckdb-extension/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-redshift-duckdb-extension/</guid>
+<pubDate>Tue, 01 Dec 2026 13:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Amazon Redshift now offers the Redshift extension for DuckDB , an open source extension that lets you run Amazon Redshift SQL from a local DuckDB session. Query results come back as DuckDB relations, so you can join them with local Parquet and CSV files in the same statement. The extension works with Amazon Redshift provisioned clusters and Amazon Redshift Serverless. AI agents, applications, and analysts that use DuckDB can now run a query on Amazon Redshift when it outgrows a single machine, w — AWS What's New / score: 60 (DuckDB用Redshift拡張機能の提供開始)</description>
 </item>
 </channel>
 </rss>

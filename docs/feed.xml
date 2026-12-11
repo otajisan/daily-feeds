@@ -4,8 +4,40 @@
 <title>daily-feeds</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Fri, 11 Dec 2026 16:09:21 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 18:09:36 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Security intelligence: How Thales builds attack stories with BigQuery Graph and Gemini</title>
+<link>https://cloud.google.com/blog/topics/partners/how-thales-builds-attack-stories-with-bigquery-graph-and-gemini/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/topics/partners/how-thales-builds-attack-stories-with-bigquery-graph-and-gemini/</guid>
+<pubDate>Fri, 11 Dec 2026 17:00:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>Security teams across organizations today don't lack data—they're overwhelmed by it. They are usually buried in alerts. Every detection tool generates isolated warnings, and AI-driven traffic is accelerating signal volume faster than analysts can triage. Closing that visibility gap is central to Thales ’ data security solutions helping organizations expose threats, reduce data security risks and protect sensitive data. To cut through alert fatigue, Thales CipherTrust Data Security Posture Manage — Google Cloud Blog / score: 50 ()</description>
+</item>
+<item>
+<title>Why AI pilots stall in the first few weeks, and how to keep them moving</title>
+<link>https://cloud.google.com/blog/topics/consulting/why-ai-pilots-stall-in-the-first-few-weeks/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/topics/consulting/why-ai-pilots-stall-in-the-first-few-weeks/</guid>
+<pubDate>Fri, 11 Dec 2026 17:00:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>People are using AI at work , and leaders want measurable value , not usage figures. In our conversations with customers, we often see that AI pilots stall in the first few weeks. This blog covers why, and the practical steps that keep them moving. Five checks for a production-ready pilot A pilot’s adoption often comes down to decisions made at the start, when they’re still easy to change. Here’s what you should focus on during an AI pilot’s first few weeks: 1. Agree on success criteria before d — Google Cloud Blog / score: 50 ()</description>
+</item>
+<item>
+<title>Build production-grade voice and video agents with Gemini with this reference architecture</title>
+<link>https://cloud.google.com/blog/topics/consulting/a-reference-architecture-for-live-multimodal-agents/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/topics/consulting/a-reference-architecture-for-live-multimodal-agents/</guid>
+<pubDate>Fri, 11 Dec 2026 17:00:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>Live audio and video agents are quickly becoming the front door to enterprise AI. Industry leaders are already prototyping live agents for customer service, financial advice, ecommerce, and troubleshooting. However, moving these prototypes into production requires a different approach beyond traditional text-based agents. In this blog, we’ll share why legacy workflows (designed for text agents) struggle with real-time conversations, introduce a reference architecture, and outline best practices  — Google Cloud Blog / score: 50 ()</description>
+</item>
+<item>
+<title>Amazon RDS for SQL Server and Oracle now support cross-Region automated backups on additional storage volumes</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-additional-storage-volumes-cross-region-automated-backup/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-additional-storage-volumes-cross-region-automated-backup/</guid>
+<pubDate>Fri, 11 Dec 2026 15:58:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Amazon RDS for SQL Server and Amazon RDS for Oracle now support cross-Region automated backups for DB instances that use additional storage volumes . Cross-Region automated backups provide an additional mechanism for disaster recovery on Amazon RDS databases. Additional storage volumes allow you to add up to three additional volumes to increase your storage capacity up to 256 TiB. With cross-Region automated backup, you set up backup replication between your source and target AWS Region with a f — AWS What's New / score: 50 ()</description>
+</item>
 <item>
 <title>将来のAirPodsでカメラコントロールと指向性ライブ翻訳を実現する特許出願</title>
 <link>https://iphone-mania.jp/airpods-609995/</link>
@@ -269,6 +301,14 @@
 <pubDate>Fri, 11 Dec 2026 11:30:00 +0000</pubDate>
 <category>ギズモード・ジャパン</category>
 <description>ガーミンが発表したスマートウォッチ「Garmin MARQ Gen3」は、12月下旬から順次発売予定。グレード5のチタンやサファイアガラスを採用し、陸空海などの分野に特化した6モデルがラインアップされている。 — ギズモード・ジャパン / score: 50 ()</description>
+</item>
+<item>
+<title>富岳を超えて：1000GPU超の計算基盤「Gaggle Cluster 2」を構成する技術</title>
+<link>https://zenn.dev/turing_motors/articles/60be102bac7cb4</link>
+<guid isPermaLink="true">https://zenn.dev/turing_motors/articles/60be102bac7cb4</guid>
+<pubDate>Fri, 11 Dec 2026 11:26:48 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>1. はじめに 近年のAIの進歩を振り返ると、アルゴリズムやモデル構造の工夫と並んで、学習に投入できる計算量とデータ量が性能を大きく左右してきました。画像認識から自然言語処理、そして動画やロボティクスを扱う分野へと主戦場が広がるにつれて、必要とされる計算資源の桁は数年ごとに塗り替わっています。 我々チュ... — はてなブックマーク テクノロジー / score: 50 ()</description>
 </item>
 <item>
 <title>ルールもツールも削ぎ落としたMicrosoft製ハーネス「Freehand」、Blenderに代わる1.7MBのAI向け3Dエンジン「Forma」など生成AI技術5つを解説（生成AIウィークリー） | テクノエッジ TechnoEdge</title>
@@ -743,12 +783,12 @@
 <description> — Yahoo!ニュース IT / score: 50 ()</description>
 </item>
 <item>
-<title>富岳を超えて：1000GPU超の計算基盤「Gaggle Cluster 2」を構成する技術</title>
-<link>https://zenn.dev/turing_motors/articles/60be102bac7cb4</link>
-<guid isPermaLink="true">https://zenn.dev/turing_motors/articles/60be102bac7cb4</guid>
-<pubDate>Fri, 11 Dec 2026 08:00:06 +0000</pubDate>
-<category>Zenn トレンド</category>
-<description>近年のAIの進歩を振り返ると、アルゴリズムやモデル構造の工夫と並んで、学習に投入できる計算量とデータ量が性能を大きく左右してきました。画像認識から自然言語処理、そして動画やロボティクスを扱う分野へと主戦場が広がるにつれて、必要とされる計算資源の桁は数年ごとに塗り替わっています。 我々チューリング株式会社は、カメラ映像のみからステアリングやアクセル、ブレーキといった運転操作を直接予測するE2E（End-to-End）自動運転AIを開発しています。2025年11月には都心の公道で30分間の無介入運転に成功し、その後も峠道や夜間の繁華街、非常に狭い住宅地の路地など、全国さまざまな環境での走行を... — Zenn トレンド / score: 50 ()</description>
+<title>December 11, 2026</title>
+<link>https://docs.cloud.google.com/release-notes#December_11_2026</link>
+<guid isPermaLink="true">https://docs.cloud.google.com/release-notes#December_11_2026</guid>
+<pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+<category>Google Cloud リリースノート</category>
+<description>Apigee Edge for Public Cloud Announcement Emergency maintenance of Management/Control Plane for Apigee Edge for Public Cloud on December 11, 2026. Emergency maintenance of Management/Control Plane for Apigee Edge for Public Cloud will take place on Friday, December 11, 2026, from 9:00 PM PT to 10:00 PM PT (Saturday, December 12, 2026, from 5:00 AM UTC to 6:00 AM UTC). During the maintenance window, the following services will be temporarily unavailable, and attempts to access them will return a  — Google Cloud リリースノート / score: 35 (Google Cloud CLIの定例バグ修正)</description>
 </item>
 <item>
 <title>【集英社 創業100周年記念】和風オカルトバトル・ファンタジー漫画『もののがたり』の全16巻が100円均一に</title>
@@ -765,46 +805,6 @@
 <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
 <category>ギター・マガジンWEB</category>
 <description>ギター・マガジン2026年11月号にて発表された、『第11回ギター・マガジン誌上コンテスト』。12月20日（日）まで絶賛応募受付中だ。前回に引き続き宮脇俊郎が模範となるプレイを見せてくれた！ — ギター・マガジンWEB / score: 50 ()</description>
-</item>
-<item>
-<title>令和に外国人が作った「2ショットチャットサービス」が大流行中…日本人向けも開発され様々な出会いの物語が生まれる</title>
-<link>https://togetter.com/li/2781663</link>
-<guid isPermaLink="true">https://togetter.com/li/2781663</guid>
-<pubDate>Fri, 11 Dec 2026 07:57:50 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>TwoStrangers — anonymous text chat with a stranger TwoStrangers connects you with one random stranger for an anonymous, text-only chat. No names, no s… 2 users twostrangers.pages.dev — はてなブックマーク テクノロジー / score: 50 ()</description>
-</item>
-<item>
-<title>ゲーム操作AI「Lumine 2」がGeForce RTX 40シリーズに対応。「サイバーパンク2077」を本当に操作した【使ってわかるAI PC】</title>
-<link>https://forest.watch.impress.co.jp/docs/serial/usecopilotpc/2164072.html</link>
-<guid isPermaLink="true">https://forest.watch.impress.co.jp/docs/serial/usecopilotpc/2164072.html</guid>
-<pubDate>Fri, 11 Dec 2026 07:46:00 +0000</pubDate>
-<category>窓の杜</category>
-<description>ローカルで動作する汎用ゲームエージェント「Lumine 2」を先週紹介した。ゲームを操作できるAIというだけでもまだ珍しい中で、超大作をクリアできる能力を持っており、なおかつローカルで動かせるという、衝撃的なAIだ。 — 窓の杜 / score: 50 ()</description>
-</item>
-<item>
-<title>「はてなブログ」の脆弱性を悪用した不正アクセスによる、当社サービスにおける情報漏えいおよびアカウントの不正利用に関するお詫びとご報告 - はてなの告知</title>
-<link>https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000</link>
-<guid isPermaLink="true">https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000</guid>
-<pubDate>Fri, 11 Dec 2026 07:37:23 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>当社が運営する「はてなブログ」の一部機能（外部URLの内容を取得する機能）に脆弱性があり、これを悪用した第三者からの不正アクセスにより、ユーザーの皆さまのログイン状態を保つための情報などが読み取られ、一部のアカウントが不正に利用されたことが判明しました。 また、この脆弱性を起点に、一部（128名）のユー... — はてなブックマーク テクノロジー / score: 50 ()</description>
-</item>
-<item>
-<title>YouTubeが「書籍」向け専用ページを新設しオーディオブック・読み上げ動画・レビューや考察などを一括提供</title>
-<link>https://gigazine.net/news/20261211-youtube-books-page/</link>
-<guid isPermaLink="true">https://gigazine.net/news/20261211-youtube-books-page/</guid>
-<pubDate>Fri, 11 Dec 2026 07:35:00 +0000</pubDate>
-<category>GIGAZINE</category>
-<description>YouTubeは動画共有サイトですが、本好きの集う場にもなっていて「BookTube」のようなコミュニティが形成されています。こうしたファンダムを手軽に探索できるように、YouTubeが書籍専用ページを新設したことを発表しました。オーディオブック事業にも参入し、Amazon Audibleなどと戦っていくことになります。 続きを読む... — GIGAZINE / score: 50 ()</description>
-</item>
-<item>
-<title>【ライブ】楽天証券 資産情報漏えい対象に1人2000円相当支払い | NHKニュース</title>
-<link>https://news.web.nhk/newsweb/na/nd-20261211de90108</link>
-<guid isPermaLink="true">https://news.web.nhk/newsweb/na/nd-20261211de90108</guid>
-<pubDate>Fri, 11 Dec 2026 07:23:06 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>不正アクセスによって顧客の資産情報などが漏えいした楽天証券は11日午後4時から楠雄治社長らが都内で会見を開いています。会社が会見をするのは情報漏えいが明らかになって以降、初めてです。 楽天証券は、不… — はてなブックマーク テクノロジー / score: 50 ()</description>
 </item>
 </channel>
 </rss>
