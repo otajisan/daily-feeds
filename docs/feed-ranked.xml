@@ -4,7 +4,7 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Fri, 11 Dec 2026 00:18:45 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 02:11:14 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>[95] Upcoming Next.js December Security Release</title>
@@ -183,20 +183,20 @@
 <description>Today, AWS announces the preview of AWS Continuum for software supply chain, a capability of AWS Continuum that helps protect developers and AI agents from supply chain attacks, so teams can build on open source with confidence. Its blocking capability is now available in public preview and checks open-source packages and MCP servers before they are installed, blocking those identified as malicious. As developers and AI coding agents adopt open source quickly, vetting each package by hand is har — AWS What's New / score: 80 (ソフトウェアサプライチェーン保護のためのAWSの新機能)</description>
 </item>
 <item>
-<title>[80] Claude Managed Agents for Amazon Bedrock is now available in preview</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</guid>
-<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the model behaves. You can build long-running autonomous Claude agents that plan, write and run code, call tools, and work through long, multi-step tasks, with your agentic input and output data kept within AWS and access go — AWS What's New / score: 80 (BedrockでのClaude Managed Agentsプレビュー提供)</description>
-</item>
-<item>
 <title>[80] Amazon Ergo open weight foundation model is now available on Amazon Bedrock</title>
 <link>https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</link>
 <guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</guid>
 <pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
 <category>AWS What's New</category>
 <description>Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon Bedrock’s enterprise-grade security and data privacy protections. Developers can use Amazon Ergo to build new features, debug and modernize code, and automate multistep workflows. Fast responses help agents spend less time waiting, while low cost per task helps customers complete more work within the — AWS What's New / score: 80 (Amazon ErgoモデルのBedrockでの利用開始)</description>
+</item>
+<item>
+<title>[80] Claude Managed Agents for Amazon Bedrock is now available in preview</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</guid>
+<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the model behaves. You can build long-running autonomous Claude agents that plan, write and run code, call tools, and work through long, multi-step tasks, with your agentic input and output data kept within AWS and access go — AWS What's New / score: 80 (BedrockでのClaude Managed Agentsプレビュー提供)</description>
 </item>
 <item>
 <title>[80] 2026-11-30, Version 26.14.0 'Lithium' (LTS), @aduh95</title>
@@ -655,14 +655,6 @@
 <description>Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours. — Google AI Blog / score: 70 (Google検索等の履歴におけるAI学習オプトアウト機能)</description>
 </item>
 <item>
-<title>[70] AWS Elastic Disaster Recovery now supports Amazon EBS multi-AZ volumes</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/11/aws-drs-supports-ebs-multi-az/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/aws-drs-supports-ebs-multi-az/</guid>
-<pubDate>Mon, 30 Nov 2026 14:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>AWS Elastic Disaster Recovery (AWS DRS) now supports Amazon EBS multi-AZ volumes, which synchronously replicate every write across two Availability Zones in the same Region. EBS multi-AZ protects your workload across Availability Zones, and AWS DRS protects it across AWS Regions. After an EBS multi-AZ volume failover, AWS DRS automatically continues replicating the same source server from the standby instance. You don’t need to reinstall anything or onboard the server again, and your recovery po — AWS What's New / score: 70 (AWS災害対策サービスのEBSマルチAZ対応)</description>
-</item>
-<item>
 <title>[70] Introducing the Kotlin Security Newsletter</title>
 <link>https://blog.jetbrains.com/kotlin/2026/11/introducing-the-kotlin-security-newsletter/</link>
 <guid isPermaLink="true">https://blog.jetbrains.com/kotlin/2026/11/introducing-the-kotlin-security-newsletter/</guid>
@@ -805,6 +797,14 @@
 <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
 <category>Claude リリースノート</category>
 <description>You can now use the Admin API to manage the project tags that classify your Claude Enterprise organization’s usage and cost. List your tag keys, add values to a tag key’s list, and set the tags on claude.ai projects from your own systems. The Admin API for project tags is in beta. See Classify Claude Enterprise usage and cost with project tags . — Claude リリースノート / score: 60 (Claudeプラットフォームのベータ機能リリースノート)</description>
+</item>
+<item>
+<title>[60] Python 3.15で追加されたイミュータブルな辞書frozendictの紹介</title>
+<link>https://gihyo.jp/article/2026/12/monthly-python-2612?utm_source=feed</link>
+<guid isPermaLink="true">https://gihyo.jp/article/2026/12/monthly-python-2612?utm_source=feed</guid>
+<pubDate>Fri, 04 Dec 2026 02:34:00 +0000</pubDate>
+<category>gihyo.jp</category>
+<description>今月の「Python Monthly Topics」は、Python 3.15で追加されたイミュータブル（変更不可能）な辞書frozendictについて紹介します。 — gihyo.jp / score: 60 (Python 3.15の新機能イミュータブル辞書解説)</description>
 </item>
 </channel>
 </rss>
