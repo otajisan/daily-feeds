@@ -4,7 +4,7 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Fri, 11 Dec 2026 20:07:53 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 22:07:32 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>[95] Upcoming Next.js December Security Release</title>
@@ -359,14 +359,6 @@
 <description>Today, AWS announces the general availability of Amazon Elastic Compute Cloud (Amazon EC2) P7-VeraRubin UltraServers, accelerated by NVIDIA Vera Rubin NVL72, and Amazon EC2 P7-Rubin instances, accelerated by NVIDIA Rubin GPUs. Together, they offer the highest GPU performance in Amazon EC2 for AI training and inference. Each P7-VeraRubin UltraServer connects 72 NVIDIA Rubin GPUs in a single NVLink domain, delivering 2.3x the GPU compute and 2.4x the GPU memory bandwidth of P6e-GB300 UltraServers. — AWS What's New / score: 75 (NVIDIA Vera Rubin搭載のEC2インスタンスがGA)</description>
 </item>
 <item>
-<title>[75] AWS Identity and Access Management (IAM) announces support for agent and workload identity (preview)</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/</guid>
-<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Today, AWS Identity and Access Management (IAM) announces support for verifiable AI agent and workload identities, now in preview. Each agent or workload (a non-human caller, such as an application, service, or automated workflow) gets its own identity that builds on your existing IAM roles. The role defines what it can do. The identity shows exactly which agent made each request. You can reference the identity in IAM policies and audit it in AWS CloudTrail. With this, you can define identities  — AWS What's New / score: 75 (IAMのAIエージェント・ワークロードID対応プレビュー)</description>
-</item>
-<item>
 <title>[75] OpenAIが超知能の能力に見直し可能な上限を提案、Anthropic CEOは再帰的自己改善の待機期間を法律で定める案を示す</title>
 <link>https://gihyo.jp/article/2026/11/openai-anthropic-ai-development-limits?utm_source=feed</link>
 <guid isPermaLink="true">https://gihyo.jp/article/2026/11/openai-anthropic-ai-development-limits?utm_source=feed</guid>
@@ -703,14 +695,6 @@
 <description>AWS is announcing the general availability of new memory-optimized Amazon EC2 X9g and X9gd instances. X9g and X9gd instances are powered by AWS Graviton5 processors that deliver up to 25% better compute performance than prior generation Graviton4-based X8g instances. They are ideal for memory-intensive workloads including real-time data analytics, in-memory databases, vector databases, high-performance relational databases, and electronic design automation (EDA) workloads. X9g and X9gd instances — AWS What's New / score: 65 (Graviton5搭載のメモリ最適化EC2インスタンス発表)</description>
 </item>
 <item>
-<title>[65] Introducing storage-optimized Amazon EC2 I9g and I9ge instances</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-i9g-and-i9ge-instances/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-i9g-and-i9ge-instances/</guid>
-<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Announcing the general availability of Amazon EC2 I9g and I9ge, the next generation of storage optimized instances powered by AWS Graviton5 processors and 3rd generation AWS Nitro SSDs. Both I9g and I9ge instances offer up to 25% better compute performance over prior generation storage optimized instances. I9g instances deliver up to 45TB of NVMe storage, the highest compute and storage performance per TB among storage optimized instances (up to 100% higher real-time storage performance over pri — AWS What's New / score: 65 (Graviton5搭載のストレージ最適化EC2インスタンス発表)</description>
-</item>
-<item>
 <title>[65] 第136回　MySQLの4要素バージョン番号形式、PostgreSQL新メジャーバージョン19正式リリース</title>
 <link>https://gihyo.jp/article/2026/12/ossdb-various-news0136?utm_source=feed</link>
 <guid isPermaLink="true">https://gihyo.jp/article/2026/12/ossdb-various-news0136?utm_source=feed</guid>
@@ -805,6 +789,22 @@
 <pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
 <category>AWS What's New</category>
 <description>Today, AWS announces that AWS Continuum for code vulnerabilities integrates with OpenAI Daybreak. Continuum validates and prioritizes Daybreak findings against your AWS environment, so developers can fix the vulnerabilities that matter without leaving Codex. A vulnerability can be unreachable in one deployment while it can expose customer data in another, depending on network exposure and access permissions. Without environment context, developers can't tell which findings need a fix now and whi — AWS What's New / score: 60 (AWS脆弱性管理とOpenAI Daybreakの統合)</description>
+</item>
+<item>
+<title>[60] AWS Greenlight (Preview)</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Today, AWS announced the preview of AWS Greenlight, a new automated reasoning service that keeps your agent within bounds and on task, so you can trust it with complex work. It's for builders who want their agents to do more without a person approving every step. The rules an agent needs are spread across regulations, procedures, and your experts' knowledge. Greenlight drafts them for you to review, infers the ones no one wrote down from your agent's traces, and starts each agent from a safe def — AWS What's New / score: 60 (AIエージェントの動作を制御するAWS Greenlight)</description>
+</item>
+<item>
+<title>[60] Introducing AWS Continuum web app (Gated Preview)</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-web-app-gated-preview/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-web-app-gated-preview/</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Today, AWS announces the gated preview of the AWS Continuum web app, a unified agentic experience that brings your security findings and Continuum actions together. It gives security teams one interface to engage with Continuum, investigate security findings, and respond to security issues across their Continuum capabilities. Security teams can understand and act on risk in one place, without switching between tools. With the Continuum web app, you can ask security questions in natural language, — AWS What's New / score: 60 (AWS Continuum Webアプリのプレビュー開始)</description>
 </item>
 </channel>
 </rss>
