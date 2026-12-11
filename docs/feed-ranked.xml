@@ -4,7 +4,7 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Fri, 11 Dec 2026 12:11:19 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 14:09:32 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>[95] Upcoming Next.js December Security Release</title>
@@ -183,20 +183,20 @@
 <description>Today, AWS announces the preview of AWS Continuum for software supply chain, a capability of AWS Continuum that helps protect developers and AI agents from supply chain attacks, so teams can build on open source with confidence. Its blocking capability is now available in public preview and checks open-source packages and MCP servers before they are installed, blocking those identified as malicious. As developers and AI coding agents adopt open source quickly, vetting each package by hand is har — AWS What's New / score: 80 (ソフトウェアサプライチェーン保護のためのAWSの新機能)</description>
 </item>
 <item>
-<title>[80] Claude Managed Agents for Amazon Bedrock is now available in preview</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</guid>
-<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the model behaves. You can build long-running autonomous Claude agents that plan, write and run code, call tools, and work through long, multi-step tasks, with your agentic input and output data kept within AWS and access go — AWS What's New / score: 80 (BedrockでのClaude Managed Agentsプレビュー提供)</description>
-</item>
-<item>
 <title>[80] Amazon Ergo open weight foundation model is now available on Amazon Bedrock</title>
 <link>https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</link>
 <guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</guid>
 <pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
 <category>AWS What's New</category>
 <description>Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon Bedrock’s enterprise-grade security and data privacy protections. Developers can use Amazon Ergo to build new features, debug and modernize code, and automate multistep workflows. Fast responses help agents spend less time waiting, while low cost per task helps customers complete more work within the — AWS What's New / score: 80 (Amazon ErgoモデルのBedrockでの利用開始)</description>
+</item>
+<item>
+<title>[80] Claude Managed Agents for Amazon Bedrock is now available in preview</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</guid>
+<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the model behaves. You can build long-running autonomous Claude agents that plan, write and run code, call tools, and work through long, multi-step tasks, with your agentic input and output data kept within AWS and access go — AWS What's New / score: 80 (BedrockでのClaude Managed Agentsプレビュー提供)</description>
 </item>
 <item>
 <title>[80] 2026-11-30, Version 26.14.0 'Lithium' (LTS), @aduh95</title>
@@ -647,14 +647,6 @@
 <description>Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours. — Google AI Blog / score: 70 (Google検索等の履歴におけるAI学習オプトアウト機能)</description>
 </item>
 <item>
-<title>[70] Introducing the Kotlin Security Newsletter</title>
-<link>https://blog.jetbrains.com/kotlin/2026/11/introducing-the-kotlin-security-newsletter/</link>
-<guid isPermaLink="true">https://blog.jetbrains.com/kotlin/2026/11/introducing-the-kotlin-security-newsletter/</guid>
-<pubDate>Fri, 27 Nov 2026 13:56:11 +0000</pubDate>
-<category>Kotlin Blog</category>
-<description>Today, we’re launching the Kotlin Security Newsletter, a single place where you can track security fixes across Kotlin and its ecosystem. We’ll collect recent security fixes across the projects we cover in one digest, publish it on our blog, and send it to your inbox, so you don’t have to follow each Kotlin library or […] — Kotlin Blog / score: 70 (Kotlinエコシステム全体のセキュリティ情報を提供する新企画)</description>
-</item>
-<item>
 <title>[65] 障害調査はなぜ迷子になるのか  ～仮説駆動の調査ループ、レイヤーごとの観るべき指標</title>
 <link>https://gihyo.jp/article/2026/12/system-fault-isolation-guide?utm_source=feed</link>
 <guid isPermaLink="true">https://gihyo.jp/article/2026/12/system-fault-isolation-guide?utm_source=feed</guid>
@@ -711,6 +703,30 @@
 <description>Amazon Bedrock Gateway is a fully managed capability that helps organizations control model access, enforce spending limits, and monitor inference across Amazon Bedrock and supported external model providers. Smart routing in Amazon Bedrock sends each request to the best-fit model, so you pay for the intelligence each task needs. With Amazon Bedrock Gateway, you connect your identity provider, such as Okta or Microsoft Entra ID, or use AWS Identity and Access Management (IAM), and point your app — AWS What's New / score: 65 (Amazon Bedrock Gatewayとスマートルーティング)</description>
 </item>
 <item>
+<title>[65] Introducing storage-optimized Amazon EC2 I9g and I9ge instances</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-i9g-and-i9ge-instances/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-i9g-and-i9ge-instances/</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Announcing the general availability of Amazon EC2 I9g and I9ge, the next generation of storage optimized instances powered by AWS Graviton5 processors and 3rd generation AWS Nitro SSDs. Both I9g and I9ge instances offer up to 25% better compute performance over prior generation storage optimized instances. I9g instances deliver up to 45TB of NVMe storage, the highest compute and storage performance per TB among storage optimized instances (up to 100% higher real-time storage performance over pri — AWS What's New / score: 65 (Graviton5搭載のストレージ最適化EC2インスタンス発表)</description>
+</item>
+<item>
+<title>[65] AWS Continuum for penetration testing: continuous penetration testing and threat modeling now generally available</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-continuous-pentest-ga/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-continuous-pentest-ga/</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>AWS Continuum for penetration testing, formerly AWS Security Agent, now offers continuous penetration testing and threat modeling as generally available. Both capabilities were previously in preview. A new console experience for Continuum for penetration testing is now available in the AWS Continuum console alongside other capabilities like Continuum for code vulnerabilities. Teams can identify and address vulnerabilities earlier in the development lifecycle through automated security testing in — AWS What's New / score: 65 (ペネトレーションテスト向けAWS ContinuumがGA)</description>
+</item>
+<item>
+<title>[65] AWS announces preview of AWS Credential Daemon for on-host credentials management</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-credential-daemon/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/aws-credential-daemon/</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>AWS announces the preview of AWS Credential Daemon (credsd) , a new open-source local credential manager that securely seals AWS credentials and third-party secrets under a hardware-backed key in your machine's keystore instead of writing them to plaintext files on disk. With this release, the AWS CLI (in preview) can now securely store your credentials in the daemon, refreshing sessions in the background and vending temporary security credentials on demand without requiring application code cha — AWS What's New / score: 65 (AWSの新機能プレビューとセキュリティ管理)</description>
+</item>
+<item>
 <title>[65] Amazon EC2 C9gn instances powered by AWS Graviton5 now in preview</title>
 <link>https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c9gn-instances-preview/</link>
 <guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c9gn-instances-preview/</guid>
@@ -725,30 +741,6 @@
 <pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
 <category>AWS What's New</category>
 <description>AWS is announcing the general availability of new memory-optimized Amazon EC2 X9g and X9gd instances. X9g and X9gd instances are powered by AWS Graviton5 processors that deliver up to 25% better compute performance than prior generation Graviton4-based X8g instances. They are ideal for memory-intensive workloads including real-time data analytics, in-memory databases, vector databases, high-performance relational databases, and electronic design automation (EDA) workloads. X9g and X9gd instances — AWS What's New / score: 65 (Graviton5搭載のメモリ最適化EC2インスタンス発表)</description>
-</item>
-<item>
-<title>[65] Introducing storage-optimized Amazon EC2 I9g and I9ge instances</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-i9g-and-i9ge-instances/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-i9g-and-i9ge-instances/</guid>
-<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Announcing the general availability of Amazon EC2 I9g and I9ge, the next generation of storage optimized instances powered by AWS Graviton5 processors and 3rd generation AWS Nitro SSDs. Both I9g and I9ge instances offer up to 25% better compute performance over prior generation storage optimized instances. I9g instances deliver up to 45TB of NVMe storage, the highest compute and storage performance per TB among storage optimized instances (up to 100% higher real-time storage performance over pri — AWS What's New / score: 65 (Graviton5搭載のストレージ最適化EC2インスタンス発表)</description>
-</item>
-<item>
-<title>[65] AWS announces preview of AWS Credential Daemon for on-host credentials management</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-credential-daemon/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/aws-credential-daemon/</guid>
-<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>AWS announces the preview of AWS Credential Daemon (credsd) , a new open-source local credential manager that securely seals AWS credentials and third-party secrets under a hardware-backed key in your machine's keystore instead of writing them to plaintext files on disk. With this release, the AWS CLI (in preview) can now securely store your credentials in the daemon, refreshing sessions in the background and vending temporary security credentials on demand without requiring application code cha — AWS What's New / score: 65 (AWSの新機能プレビューとセキュリティ管理)</description>
-</item>
-<item>
-<title>[65] AWS Continuum for penetration testing: continuous penetration testing and threat modeling now generally available</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-continuous-pentest-ga/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-continuous-pentest-ga/</guid>
-<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>AWS Continuum for penetration testing, formerly AWS Security Agent, now offers continuous penetration testing and threat modeling as generally available. Both capabilities were previously in preview. A new console experience for Continuum for penetration testing is now available in the AWS Continuum console alongside other capabilities like Continuum for code vulnerabilities. Teams can identify and address vulnerabilities earlier in the development lifecycle through automated security testing in — AWS What's New / score: 65 (ペネトレーションテスト向けAWS ContinuumがGA)</description>
 </item>
 <item>
 <title>[65] 第136回　MySQLの4要素バージョン番号形式、PostgreSQL新メジャーバージョン19正式リリース</title>
@@ -805,6 +797,14 @@
 <pubDate>Fri, 04 Dec 2026 00:46:00 +0000</pubDate>
 <category>gihyo.jp</category>
 <description>NVIDIAのRTX Sparkは、最大128GBのユニファイドメモリとともにGrace CPUとBlackwell RTX GPUを搭載した、ARMベースの超高性能ノートPC向けプラットフォームです。このRTX Spark向けに、Ubuntu concept imageが登場しました。 — gihyo.jp / score: 60 (新プラットフォーム向けUbuntu等の技術ニュース)</description>
+</item>
+<item>
+<title>[60] What Spring AI Agent Means for Koog Users</title>
+<link>https://blog.jetbrains.com/kotlin/2026/12/what-spring-ai-agent-means-for-koog-users/</link>
+<guid isPermaLink="true">https://blog.jetbrains.com/kotlin/2026/12/what-spring-ai-agent-means-for-koog-users/</guid>
+<pubDate>Thu, 03 Dec 2026 09:15:39 +0000</pubDate>
+<category>Kotlin Blog</category>
+<description>We introduced Koog in May 2025 as an open-source framework for building intelligent, autonomous AI agents on the JVM. Since then, many teams have adopted it for its type safety, graph-based workflows, and enterprise reliability. Today, we’re announcing that Koog’s core ideas will continue to live on and evolve in Spring AI Agent – a […] — Kotlin Blog / score: 60 (JVM向けAIエージェントフレームワークの動向)</description>
 </item>
 </channel>
 </rss>
