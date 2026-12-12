@@ -4,7 +4,7 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Sat, 12 Dec 2026 02:10:34 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 04:09:03 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>[95] Upcoming Next.js December Security Release</title>
@@ -175,20 +175,20 @@
 <description>Today, AWS announces the preview of AWS Continuum for software supply chain, a capability of AWS Continuum that helps protect developers and AI agents from supply chain attacks, so teams can build on open source with confidence. Its blocking capability is now available in public preview and checks open-source packages and MCP servers before they are installed, blocking those identified as malicious. As developers and AI coding agents adopt open source quickly, vetting each package by hand is har — AWS What's New / score: 80 (ソフトウェアサプライチェーン保護のためのAWSの新機能)</description>
 </item>
 <item>
-<title>[80] Claude Managed Agents for Amazon Bedrock is now available in preview</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</guid>
-<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the model behaves. You can build long-running autonomous Claude agents that plan, write and run code, call tools, and work through long, multi-step tasks, with your agentic input and output data kept within AWS and access go — AWS What's New / score: 80 (BedrockでのClaude Managed Agentsプレビュー提供)</description>
-</item>
-<item>
 <title>[80] Amazon Ergo open weight foundation model is now available on Amazon Bedrock</title>
 <link>https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</link>
 <guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</guid>
 <pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
 <category>AWS What's New</category>
 <description>Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon Bedrock’s enterprise-grade security and data privacy protections. Developers can use Amazon Ergo to build new features, debug and modernize code, and automate multistep workflows. Fast responses help agents spend less time waiting, while low cost per task helps customers complete more work within the — AWS What's New / score: 80 (Amazon ErgoモデルのBedrockでの利用開始)</description>
+</item>
+<item>
+<title>[80] Claude Managed Agents for Amazon Bedrock is now available in preview</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</guid>
+<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the model behaves. You can build long-running autonomous Claude agents that plan, write and run code, call tools, and work through long, multi-step tasks, with your agentic input and output data kept within AWS and access go — AWS What's New / score: 80 (BedrockでのClaude Managed Agentsプレビュー提供)</description>
 </item>
 <item>
 <title>[80] 2026-11-30, Version 26.14.0 'Lithium' (LTS), @aduh95</title>
@@ -759,14 +759,6 @@
 <description>Today, AWS announces the gated preview of Continuum for agents, a capability of AWS Continuum that finds the AI agents running across AWS, Microsoft Azure, and Google Cloud, including the shadow agents no one registered, and flags access that goes beyond each agent's intended job. As developers build and deploy AI agents quickly, some run inside containers or serverless functions, where they look like any other application. Security teams need visibility into which agents are running in their en — AWS What's New / score: 60 (AIエージェント検出機能AWS Continuumのプレビュー)</description>
 </item>
 <item>
-<title>[60] AWS Continuum for code vulnerabilities now integrates with OpenAI Daybreak</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-integrates-openai-daybreak/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-integrates-openai-daybreak/</guid>
-<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Today, AWS announces that AWS Continuum for code vulnerabilities integrates with OpenAI Daybreak. Continuum validates and prioritizes Daybreak findings against your AWS environment, so developers can fix the vulnerabilities that matter without leaving Codex. A vulnerability can be unreachable in one deployment while it can expose customer data in another, depending on network exposure and access permissions. Without environment context, developers can't tell which findings need a fix now and whi — AWS What's New / score: 60 (AWS脆弱性管理とOpenAI Daybreakの統合)</description>
-</item>
-<item>
 <title>[60] AWS Greenlight (Preview)</title>
 <link>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview</link>
 <guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview</guid>
@@ -781,6 +773,14 @@
 <pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
 <category>AWS What's New</category>
 <description>Today, AWS announces the gated preview of the AWS Continuum web app, a unified agentic experience that brings your security findings and Continuum actions together. It gives security teams one interface to engage with Continuum, investigate security findings, and respond to security issues across their Continuum capabilities. Security teams can understand and act on risk in one place, without switching between tools. With the Continuum web app, you can ask security questions in natural language, — AWS What's New / score: 60 (AWS Continuum Webアプリのプレビュー開始)</description>
+</item>
+<item>
+<title>[60] AWS Continuum for code vulnerabilities now integrates with OpenAI Daybreak</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-integrates-openai-daybreak/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-integrates-openai-daybreak/</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Today, AWS announces that AWS Continuum for code vulnerabilities integrates with OpenAI Daybreak. Continuum validates and prioritizes Daybreak findings against your AWS environment, so developers can fix the vulnerabilities that matter without leaving Codex. A vulnerability can be unreachable in one deployment while it can expose customer data in another, depending on network exposure and access permissions. Without environment context, developers can't tell which findings need a fix now and whi — AWS What's New / score: 60 (AWS脆弱性管理とOpenAI Daybreakの統合)</description>
 </item>
 <item>
 <title>[60] State of Open Source on Hugging Face: Fall 2026</title>
