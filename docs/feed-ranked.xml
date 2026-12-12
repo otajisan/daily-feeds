@@ -4,7 +4,7 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Sat, 12 Dec 2026 00:18:26 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 02:10:34 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>[95] Upcoming Next.js December Security Release</title>
@@ -53,14 +53,6 @@
 <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
 <category>AWS What's New</category>
 <description>AWS AI Factories now offer Claude models from Anthropic and models from OpenAI through Amazon Bedrock, with inference running in customers’ own data centers. AWS AI Factories provide dedicated, fully managed AI infrastructure and AWS services in customers’ data centers. With this launch, customers can use Claude and OpenAI models for workloads with strict security, regulatory, and data sovereignty requirements. Each AWS AI Factory combines AI accelerators, high-performance networking, compute, s — AWS What's New / score: 88 (AWS AI FactoriesによるオンプレミスAIモデル提供)</description>
-</item>
-<item>
-<title>[85] Quoting Matthew Prince</title>
-<link>https://simonwillison.net/2026/Dec/3/matthew-prince/</link>
-<guid isPermaLink="true">https://simonwillison.net/2026/Dec/3/matthew-prince/</guid>
-<pubDate>Thu, 03 Dec 2026 05:06:41 +0000</pubDate>
-<category>Simon Willison</category>
-<description>Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. — Matthew Prince , Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography Tags: apple , anthropic , encryption , openai , oracle , micr — Simon Willison / score: 85 (ポスト量子暗号への早急な移行に関する重要警告)</description>
 </item>
 <item>
 <title>[85] Native Languages in Next.js</title>
@@ -183,20 +175,20 @@
 <description>Today, AWS announces the preview of AWS Continuum for software supply chain, a capability of AWS Continuum that helps protect developers and AI agents from supply chain attacks, so teams can build on open source with confidence. Its blocking capability is now available in public preview and checks open-source packages and MCP servers before they are installed, blocking those identified as malicious. As developers and AI coding agents adopt open source quickly, vetting each package by hand is har — AWS What's New / score: 80 (ソフトウェアサプライチェーン保護のためのAWSの新機能)</description>
 </item>
 <item>
-<title>[80] Amazon Ergo open weight foundation model is now available on Amazon Bedrock</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</guid>
-<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon Bedrock’s enterprise-grade security and data privacy protections. Developers can use Amazon Ergo to build new features, debug and modernize code, and automate multistep workflows. Fast responses help agents spend less time waiting, while low cost per task helps customers complete more work within the — AWS What's New / score: 80 (Amazon ErgoモデルのBedrockでの利用開始)</description>
-</item>
-<item>
 <title>[80] Claude Managed Agents for Amazon Bedrock is now available in preview</title>
 <link>https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</link>
 <guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</guid>
 <pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
 <category>AWS What's New</category>
 <description>Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the model behaves. You can build long-running autonomous Claude agents that plan, write and run code, call tools, and work through long, multi-step tasks, with your agentic input and output data kept within AWS and access go — AWS What's New / score: 80 (BedrockでのClaude Managed Agentsプレビュー提供)</description>
+</item>
+<item>
+<title>[80] Amazon Ergo open weight foundation model is now available on Amazon Bedrock</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</guid>
+<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon Bedrock’s enterprise-grade security and data privacy protections. Developers can use Amazon Ergo to build new features, debug and modernize code, and automate multistep workflows. Fast responses help agents spend less time waiting, while low cost per task helps customers complete more work within the — AWS What's New / score: 80 (Amazon ErgoモデルのBedrockでの利用開始)</description>
 </item>
 <item>
 <title>[80] 2026-11-30, Version 26.14.0 'Lithium' (LTS), @aduh95</title>
@@ -607,14 +599,6 @@
 <description>AWS makes it easier for developers and their coding agents to go from idea to app, with the new AWS Amplify for modern web app deployment, shared Kiro Crew for teams, AWS Emulator, Lambda Web Functions, and more. — AWS News Blog / score: 70 (AWSのモダンな開発・デプロイ支援ツールの強化)</description>
 </item>
 <item>
-<title>[70] [AINews] Situational Awareness: 2 years in to "The Decade Ahead"</title>
-<link>https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/</link>
-<guid isPermaLink="true">https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/</guid>
-<pubDate>Mon, 30 Nov 2026 22:02:40 +0000</pubDate>
-<category>Latent Space</category>
-<description>November 30, 2026 — What Situational Awareness called early, why it expects a faster 2027, and where investors disagree. — Latent Space / score: 70 (AI開発の現状と今後の見通しについて)</description>
-</item>
-<item>
 <title>[70] How agents are reshaping software engineering</title>
 <link>https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/</link>
 <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/</guid>
@@ -711,12 +695,12 @@
 <description>OSS開発者のPooya Parsa氏は2026年11月30日、Webブラウザ上で操作するオープンソースのLinux環境unkernelの新バージョン「unkernel 0.3」をリリース、GitHubで公開した。 — gihyo.jp / score: 65 (WebブラウザでLinuxが動くunkernel 0.3のリリース)</description>
 </item>
 <item>
-<title>[60] Claude Platform release notes — December 10, 2026</title>
-<link>https://platform.claude.com/docs/en/release-notes/overview#admin-api-project-tags</link>
-<guid isPermaLink="true">https://platform.claude.com/docs/en/release-notes/overview#admin-api-project-tags</guid>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+<title>[60] Claude Platform release notes — December 11, 2026</title>
+<link>https://platform.claude.com/docs/en/release-notes/overview#compliance-api-delete-new-projects</link>
+<guid isPermaLink="true">https://platform.claude.com/docs/en/release-notes/overview#compliance-api-delete-new-projects</guid>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
 <category>Claude リリースノート</category>
-<description>You can now use the Admin API to manage the project tags that classify your Claude Enterprise organization’s usage and cost. List your tag keys, add values to a tag key’s list, and set the tags on claude.ai projects from your own systems. The Admin API for project tags is in beta. See Classify Claude Enterprise usage and cost with project tags . — Claude リリースノート / score: 60 (Claudeプラットフォームのベータ機能リリースノート)</description>
+<description>The Compliance API can delete projects in the new projects experience and their files. Deleting such a project also deletes its remote sessions, which can affect chats that continue in them. Export what you must keep first. See Delete a project or file in the new projects experience . — Claude リリースノート / score: 60 (Claudeプラットフォームのベータ機能リリースノート)</description>
 </item>
 <item>
 <title>[60] Python 3.15で追加されたイミュータブルな辞書frozendictの紹介</title>
@@ -775,6 +759,14 @@
 <description>Today, AWS announces the gated preview of Continuum for agents, a capability of AWS Continuum that finds the AI agents running across AWS, Microsoft Azure, and Google Cloud, including the shadow agents no one registered, and flags access that goes beyond each agent's intended job. As developers build and deploy AI agents quickly, some run inside containers or serverless functions, where they look like any other application. Security teams need visibility into which agents are running in their en — AWS What's New / score: 60 (AIエージェント検出機能AWS Continuumのプレビュー)</description>
 </item>
 <item>
+<title>[60] AWS Continuum for code vulnerabilities now integrates with OpenAI Daybreak</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-integrates-openai-daybreak/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-integrates-openai-daybreak/</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Today, AWS announces that AWS Continuum for code vulnerabilities integrates with OpenAI Daybreak. Continuum validates and prioritizes Daybreak findings against your AWS environment, so developers can fix the vulnerabilities that matter without leaving Codex. A vulnerability can be unreachable in one deployment while it can expose customer data in another, depending on network exposure and access permissions. Without environment context, developers can't tell which findings need a fix now and whi — AWS What's New / score: 60 (AWS脆弱性管理とOpenAI Daybreakの統合)</description>
+</item>
+<item>
 <title>[60] AWS Greenlight (Preview)</title>
 <link>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview</link>
 <guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview</guid>
@@ -791,20 +783,28 @@
 <description>Today, AWS announces the gated preview of the AWS Continuum web app, a unified agentic experience that brings your security findings and Continuum actions together. It gives security teams one interface to engage with Continuum, investigate security findings, and respond to security issues across their Continuum capabilities. Security teams can understand and act on risk in one place, without switching between tools. With the Continuum web app, you can ask security questions in natural language, — AWS What's New / score: 60 (AWS Continuum Webアプリのプレビュー開始)</description>
 </item>
 <item>
-<title>[60] AWS Continuum for code vulnerabilities now integrates with OpenAI Daybreak</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-integrates-openai-daybreak/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-integrates-openai-daybreak/</guid>
-<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Today, AWS announces that AWS Continuum for code vulnerabilities integrates with OpenAI Daybreak. Continuum validates and prioritizes Daybreak findings against your AWS environment, so developers can fix the vulnerabilities that matter without leaving Codex. A vulnerability can be unreachable in one deployment while it can expose customer data in another, depending on network exposure and access permissions. Without environment context, developers can't tell which findings need a fix now and whi — AWS What's New / score: 60 (AWS脆弱性管理とOpenAI Daybreakの統合)</description>
-</item>
-<item>
 <title>[60] State of Open Source on Hugging Face: Fall 2026</title>
 <link>https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</link>
 <guid isPermaLink="true">https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</guid>
 <pubDate>Mon, 30 Nov 2026 22:15:02 +0000</pubDate>
 <category>Hugging Face Blog</category>
 <description> — Hugging Face Blog / score: 60 (Hugging Faceにおけるオープンソースの現状レポート)</description>
+</item>
+<item>
+<title>[60] Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion</title>
+<link>https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models</link>
+<guid isPermaLink="true">https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models</guid>
+<pubDate>Mon, 30 Nov 2026 15:10:01 +0000</pubDate>
+<category>Hugging Face Blog</category>
+<description> — Hugging Face Blog / score: 60 (軽量ビジョン言語モデルGranite Docling V2の登場)</description>
+</item>
+<item>
+<title>[60] Netomi unlocks the agentic web for the enterprise</title>
+<link>https://openai.com/business/customer-stories/netomi-2026</link>
+<guid isPermaLink="true">https://openai.com/business/customer-stories/netomi-2026</guid>
+<pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
+<category>OpenAI News</category>
+<description>Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it. — OpenAI News / score: 60 (OpenAI技術を活用したエンタープライズ向け事例)</description>
 </item>
 </channel>
 </rss>
