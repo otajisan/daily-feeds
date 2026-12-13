@@ -4,7 +4,7 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Sun, 13 Dec 2026 14:07:27 +0000</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 16:07:36 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>[95] Upcoming Next.js December Security Release</title>
@@ -87,22 +87,6 @@
 <description>Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートにおいて、ソフトウェア開発やAIエージェ... — Publickey / score: 85 (AWS独自のAIモデル公開で業界に大きな影響を与える)</description>
 </item>
 <item>
-<title>[85] ［速報］AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証</title>
-<link>https://www.publickey1.jp/blog/26/awsproject_c2ailean.html</link>
-<guid isPermaLink="true">https://www.publickey1.jp/blog/26/awsproject_c2ailean.html</guid>
-<pubDate>Tue, 01 Dec 2026 06:09:38 +0000</pubDate>
-<category>Publickey</category>
-<description>Amazon Web Servicesは、米ラスベガスで11月30日から開催中の年次イベント「AWS re:Invent 2026」で、AIエージェントと数学的な論理の検証を用いて、非常に稀にしか発生しないようなバグであっても発見し修正する... — Publickey / score: 85 (AWSのAIと形式検証を組み合わせた新デバッグ技術)</description>
-</item>
-<item>
-<title>[85] ［速報］AWSがAIネイティブなOffice製品群「Quick Docs」「Quick Sheets」「Quick Slides」発表</title>
-<link>https://www.publickey1.jp/blog/26/awsaiofficequick_docsquick_sheetsquick_slides.html</link>
-<guid isPermaLink="true">https://www.publickey1.jp/blog/26/awsaiofficequick_docsquick_sheetsquick_slides.html</guid>
-<pubDate>Mon, 30 Nov 2026 15:38:48 +0000</pubDate>
-<category>Publickey</category>
-<description>Amazon Web Servicesは、AIネイティブなOffice製品群として、ワードプロセッサの「Quick Docs」、スプレッドシートの「Quick Sheets」、プレゼンテーションツールの「Quick Slides」を発表しま... — Publickey / score: 85 (AWSによるAIネイティブなOffice製品群の発表)</description>
-</item>
-<item>
 <title>[82] ［速報］AWS、「DuckDB SQL」をAWS共通のデータ分析言語に採用。Amazon Athena、Amazon EMR、Amazon Redshiftが同じクエリ言語に</title>
 <link>https://www.publickey1.jp/blog/26/awsduckdb_sqlawsamazon_athenaamazon_emramazon_redshift.html</link>
 <guid isPermaLink="true">https://www.publickey1.jp/blog/26/awsduckdb_sqlawsamazon_athenaamazon_emramazon_redshift.html</guid>
@@ -175,20 +159,20 @@
 <description>Today, AWS announces the preview of AWS Continuum for software supply chain, a capability of AWS Continuum that helps protect developers and AI agents from supply chain attacks, so teams can build on open source with confidence. Its blocking capability is now available in public preview and checks open-source packages and MCP servers before they are installed, blocking those identified as malicious. As developers and AI coding agents adopt open source quickly, vetting each package by hand is har — AWS What's New / score: 80 (ソフトウェアサプライチェーン保護のためのAWSの新機能)</description>
 </item>
 <item>
-<title>[80] Claude Managed Agents for Amazon Bedrock is now available in preview</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</guid>
-<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the model behaves. You can build long-running autonomous Claude agents that plan, write and run code, call tools, and work through long, multi-step tasks, with your agentic input and output data kept within AWS and access go — AWS What's New / score: 80 (BedrockでのClaude Managed Agentsプレビュー提供)</description>
-</item>
-<item>
 <title>[80] Amazon Ergo open weight foundation model is now available on Amazon Bedrock</title>
 <link>https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</link>
 <guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</guid>
 <pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
 <category>AWS What's New</category>
 <description>Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon Bedrock’s enterprise-grade security and data privacy protections. Developers can use Amazon Ergo to build new features, debug and modernize code, and automate multistep workflows. Fast responses help agents spend less time waiting, while low cost per task helps customers complete more work within the — AWS What's New / score: 80 (Amazon ErgoモデルのBedrockでの利用開始)</description>
+</item>
+<item>
+<title>[80] Claude Managed Agents for Amazon Bedrock is now available in preview</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</guid>
+<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the model behaves. You can build long-running autonomous Claude agents that plan, write and run code, call tools, and work through long, multi-step tasks, with your agentic input and output data kept within AWS and access go — AWS What's New / score: 80 (BedrockでのClaude Managed Agentsプレビュー提供)</description>
 </item>
 <item>
 <title>[80] 2026-11-30, Version 26.14.0 'Lithium' (LTS), @aduh95</title>
@@ -349,6 +333,14 @@
 <pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
 <category>AWS What's New</category>
 <description>Today, AWS announces the general availability of Amazon Elastic Compute Cloud (Amazon EC2) P7-VeraRubin UltraServers, accelerated by NVIDIA Vera Rubin NVL72, and Amazon EC2 P7-Rubin instances, accelerated by NVIDIA Rubin GPUs. Together, they offer the highest GPU performance in Amazon EC2 for AI training and inference. Each P7-VeraRubin UltraServer connects 72 NVIDIA Rubin GPUs in a single NVLink domain, delivering 2.3x the GPU compute and 2.4x the GPU memory bandwidth of P6e-GB300 UltraServers. — AWS What's New / score: 75 (NVIDIA Vera Rubin搭載のEC2インスタンスがGA)</description>
+</item>
+<item>
+<title>[75] AWS Identity and Access Management (IAM) announces support for agent and workload identity (preview)</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Today, AWS Identity and Access Management (IAM) announces support for verifiable AI agent and workload identities, now in preview. Each agent or workload (a non-human caller, such as an application, service, or automated workflow) gets its own identity that builds on your existing IAM roles. The role defines what it can do. The identity shows exactly which agent made each request. You can reference the identity in IAM policies and audit it in AWS CloudTrail. With this, you can define identities  — AWS What's New / score: 75 (IAMのAIエージェント・ワークロードID対応プレビュー)</description>
 </item>
 <item>
 <title>[75] OpenAIが超知能の能力に見直し可能な上限を提案、Anthropic CEOは再帰的自己改善の待機期間を法律で定める案を示す</title>
@@ -591,6 +583,14 @@
 <description>Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours. — Google AI Blog / score: 70 (Google検索等の履歴におけるAI学習オプトアウト機能)</description>
 </item>
 <item>
+<title>[65] AIエージェントにWebのファイルを取得させるリスクについて考える</title>
+<link>https://zenn.dev/layerx/articles/65b4828efcaee2</link>
+<guid isPermaLink="true">https://zenn.dev/layerx/articles/65b4828efcaee2</guid>
+<pubDate>Sun, 13 Dec 2026 12:41:30 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>こんにちは、LayerX Ai Workforce事業部でFDE（Forward Deployed Engineer）をしている工藤です。 AIエージェントに仕事を任せると、「Webにある資料を読ませたい」という要望が出てきます。例えば、IR資料、開示資料、業界レポートといったものです。人間なら検索してPDFを開くだけの作業です。 ところが、エージェント... — はてなブックマーク テクノロジー / score: 65 (AIエージェントの実装におけるセキュリティリスク)</description>
+</item>
+<item>
 <title>[65] 障害調査はなぜ迷子になるのか  ～仮説駆動の調査ループ、レイヤーごとの観るべき指標</title>
 <link>https://gihyo.jp/article/2026/12/system-fault-isolation-guide?utm_source=feed</link>
 <guid isPermaLink="true">https://gihyo.jp/article/2026/12/system-fault-isolation-guide?utm_source=feed</guid>
@@ -735,14 +735,6 @@
 <description>Today, AWS announces the gated preview of Continuum for agents, a capability of AWS Continuum that finds the AI agents running across AWS, Microsoft Azure, and Google Cloud, including the shadow agents no one registered, and flags access that goes beyond each agent's intended job. As developers build and deploy AI agents quickly, some run inside containers or serverless functions, where they look like any other application. Security teams need visibility into which agents are running in their en — AWS What's New / score: 60 (AIエージェント検出機能AWS Continuumのプレビュー)</description>
 </item>
 <item>
-<title>[60] AWS Continuum for code vulnerabilities now integrates with OpenAI Daybreak</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-integrates-openai-daybreak/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-integrates-openai-daybreak/</guid>
-<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Today, AWS announces that AWS Continuum for code vulnerabilities integrates with OpenAI Daybreak. Continuum validates and prioritizes Daybreak findings against your AWS environment, so developers can fix the vulnerabilities that matter without leaving Codex. A vulnerability can be unreachable in one deployment while it can expose customer data in another, depending on network exposure and access permissions. Without environment context, developers can't tell which findings need a fix now and whi — AWS What's New / score: 60 (AWS脆弱性管理とOpenAI Daybreakの統合)</description>
-</item>
-<item>
 <title>[60] AWS Greenlight (Preview)</title>
 <link>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview</link>
 <guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview</guid>
@@ -759,12 +751,12 @@
 <description>Today, AWS announces the gated preview of the AWS Continuum web app, a unified agentic experience that brings your security findings and Continuum actions together. It gives security teams one interface to engage with Continuum, investigate security findings, and respond to security issues across their Continuum capabilities. Security teams can understand and act on risk in one place, without switching between tools. With the Continuum web app, you can ask security questions in natural language, — AWS What's New / score: 60 (AWS Continuum Webアプリのプレビュー開始)</description>
 </item>
 <item>
-<title>[60] ​Introducing AWS Continuum for threats (Gated Preview)</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-threats-gated-preview/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-threats-gated-preview/</guid>
+<title>[60] AWS Continuum for code vulnerabilities now integrates with OpenAI Daybreak</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-integrates-openai-daybreak/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-integrates-openai-daybreak/</guid>
 <pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
 <category>AWS What's New</category>
-<description>​Today, AWS announces the gated preview of Continuum for threats, a capability of AWS Continuum that autonomously detects, investigates, and responds to threats in your AWS environment. It combines security findings with your infrastructure context to deliver high-fidelity detections, investigate them, and recommend or take response actions within the guardrails you define. Security teams can confirm which threats are real and respond with confidence. ​Continuum for threats integrates with Amazo — AWS What's New / score: 60 (AWS環境向け脅威検出機能のプレビュー発表)</description>
+<description>Today, AWS announces that AWS Continuum for code vulnerabilities integrates with OpenAI Daybreak. Continuum validates and prioritizes Daybreak findings against your AWS environment, so developers can fix the vulnerabilities that matter without leaving Codex. A vulnerability can be unreachable in one deployment while it can expose customer data in another, depending on network exposure and access permissions. Without environment context, developers can't tell which findings need a fix now and whi — AWS What's New / score: 60 (AWS脆弱性管理とOpenAI Daybreakの統合)</description>
 </item>
 <item>
 <title>[60] State of Open Source on Hugging Face: Fall 2026</title>
@@ -805,6 +797,14 @@
 <pubDate>Thu, 03 Dec 2026 17:00:00 +0000</pubDate>
 <category>Google AI Blog</category>
 <description>iframe showing a hero asset moving through image cards depicting different AI news updates — Google AI Blog / score: 55 (GoogleのAI関連の月次ニュースまとめ)</description>
+</item>
+<item>
+<title>[55] Pillsbury is rethinking access to its collective legal knowledge</title>
+<link>https://openai.com/business/customer-stories/pillsbury</link>
+<guid isPermaLink="true">https://openai.com/business/customer-stories/pillsbury</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+<category>OpenAI News</category>
+<description>Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands. — OpenAI News / score: 55 (法律事務所でのAI活用事例の紹介)</description>
 </item>
 </channel>
 </rss>
