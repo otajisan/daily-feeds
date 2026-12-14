@@ -4,7 +4,7 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Sun, 13 Dec 2026 22:07:24 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 00:19:52 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>[95] Upcoming Next.js December Security Release</title>
@@ -335,14 +335,6 @@
 <description>Today, AWS announces the general availability of Amazon Elastic Compute Cloud (Amazon EC2) P7-VeraRubin UltraServers, accelerated by NVIDIA Vera Rubin NVL72, and Amazon EC2 P7-Rubin instances, accelerated by NVIDIA Rubin GPUs. Together, they offer the highest GPU performance in Amazon EC2 for AI training and inference. Each P7-VeraRubin UltraServer connects 72 NVIDIA Rubin GPUs in a single NVLink domain, delivering 2.3x the GPU compute and 2.4x the GPU memory bandwidth of P6e-GB300 UltraServers. — AWS What's New / score: 75 (NVIDIA Vera Rubin搭載のEC2インスタンスがGA)</description>
 </item>
 <item>
-<title>[75] AWS Identity and Access Management (IAM) announces support for agent and workload identity (preview)</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/</guid>
-<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Today, AWS Identity and Access Management (IAM) announces support for verifiable AI agent and workload identities, now in preview. Each agent or workload (a non-human caller, such as an application, service, or automated workflow) gets its own identity that builds on your existing IAM roles. The role defines what it can do. The identity shows exactly which agent made each request. You can reference the identity in IAM policies and audit it in AWS CloudTrail. With this, you can define identities  — AWS What's New / score: 75 (IAMのAIエージェント・ワークロードID対応プレビュー)</description>
-</item>
-<item>
 <title>[75] OpenAIが超知能の能力に見直し可能な上限を提案、Anthropic CEOは再帰的自己改善の待機期間を法律で定める案を示す</title>
 <link>https://gihyo.jp/article/2026/11/openai-anthropic-ai-development-limits?utm_source=feed</link>
 <guid isPermaLink="true">https://gihyo.jp/article/2026/11/openai-anthropic-ai-development-limits?utm_source=feed</guid>
@@ -357,22 +349,6 @@
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <category>Inside Java</category>
 <description>Explore how Valhalla, Leyden, Babylon, Panama, Amber, Loom, and Detroit are shaping Java's future through language, runtime, and interoperability improvements. — Inside Java / score: 75 (Javaの将来を担う各プロジェクトの動向)</description>
-</item>
-<item>
-<title>[75] AIガバナンスの運用モデルを見直す［前編］  ―IT部門が把握できないAI活用が生むリスク</title>
-<link>https://gihyo.jp/article/2026/11/ai-governance-model-01?utm_source=feed</link>
-<guid isPermaLink="true">https://gihyo.jp/article/2026/11/ai-governance-model-01?utm_source=feed</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-<category>gihyo.jp</category>
-<description>本稿では前後編の2回にわたり、この状況に対応するためのAIガバナンスの運用モデルを解説します。前編となる今回は、IT部門が把握できないツールが増える背景と、そこでリスクが蓄積していく構造を取り上げます。 — gihyo.jp / score: 75 (企業におけるAIガバナンスとリスク管理の解説)</description>
-</item>
-<item>
-<title>[75] People must remain in control of the future</title>
-<link>https://openai.com/index/people-must-remain-in-control-of-the-future</link>
-<guid isPermaLink="true">https://openai.com/index/people-must-remain-in-control-of-the-future</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-<category>OpenAI News</category>
-<description>OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable. — OpenAI News / score: 75 (AIの安全性と標準化に関する重要な提言)</description>
 </item>
 <item>
 <title>[72] Announcing database cluster groups for Amazon Aurora MySQL (Preview)</title>
@@ -759,6 +735,14 @@
 <description>Today, AWS announces the gated preview of the AWS Continuum web app, a unified agentic experience that brings your security findings and Continuum actions together. It gives security teams one interface to engage with Continuum, investigate security findings, and respond to security issues across their Continuum capabilities. Security teams can understand and act on risk in one place, without switching between tools. With the Continuum web app, you can ask security questions in natural language, — AWS What's New / score: 60 (AWS Continuum Webアプリのプレビュー開始)</description>
 </item>
 <item>
+<title>[60] ​Introducing AWS Continuum for threats (Gated Preview)</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-threats-gated-preview/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-threats-gated-preview/</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>​Today, AWS announces the gated preview of Continuum for threats, a capability of AWS Continuum that autonomously detects, investigates, and responds to threats in your AWS environment. It combines security findings with your infrastructure context to deliver high-fidelity detections, investigate them, and recommend or take response actions within the guardrails you define. Security teams can confirm which threats are real and respond with confidence. ​Continuum for threats integrates with Amazo — AWS What's New / score: 60 (AWS環境向け脅威検出機能のプレビュー発表)</description>
+</item>
+<item>
 <title>[60] State of Open Source on Hugging Face: Fall 2026</title>
 <link>https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</link>
 <guid isPermaLink="true">https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</guid>
@@ -805,6 +789,22 @@
 <pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
 <category>OpenAI News</category>
 <description>Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands. — OpenAI News / score: 55 (法律事務所でのAI活用事例の紹介)</description>
+</item>
+<item>
+<title>[55] Handling Irreducibility in a Just-in-Time Compiler</title>
+<link>https://inside.java/2026/12/03/irreducibility-in-jit/</link>
+<guid isPermaLink="true">https://inside.java/2026/12/03/irreducibility-in-jit/</guid>
+<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+<category>Inside Java</category>
+<description>This article discusses a thesis on how to handle irreducible control flow in the JVM's C2 compiler. — Inside Java / score: 55 (JVMのJITコンパイラに関する技術解説)</description>
+</item>
+<item>
+<title>[55] See what 14 builders are making with Gemini 4 models</title>
+<link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/</link>
+<guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/</guid>
+<pubDate>Wed, 02 Dec 2026 17:00:00 +0000</pubDate>
+<category>Gemini (Google Blog)</category>
+<description>Collage of a neon skyline, pixel-art switch, red butterfly, basketball shot chart, sailboat, and stained-glass block tower. — Gemini (Google Blog) / score: 55 (Gemini 4モデルを活用したビルダー事例の紹介。)</description>
 </item>
 </channel>
 </rss>
