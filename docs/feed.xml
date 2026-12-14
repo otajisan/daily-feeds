@@ -4,8 +4,96 @@
 <title>daily-feeds</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Mon, 14 Dec 2026 16:09:25 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 18:09:20 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”</title>
+<link>https://openai.com/index/norad-tracks-santa-2026</link>
+<guid isPermaLink="true">https://openai.com/index/norad-tracks-santa-2026</guid>
+<pubDate>Mon, 14 Dec 2026 18:07:58 +0000</pubDate>
+<category>OpenAI News</category>
+<description>Explore three holiday activities from OpenAI and NORAD in ChatGPT. Design an elf outfit, turn a toy idea into a coloring page, or create a holiday story. — OpenAI News / score: 50 ()</description>
+</item>
+<item>
+<title>Insta360のE-ink デジタルフォトカード「Insta360 Toast」、本日21時に国内で改めて正式発表へ</title>
+<link>https://taisy0.com/2026/12/15/231669.html</link>
+<guid isPermaLink="true">https://taisy0.com/2026/12/15/231669.html</guid>
+<pubDate>Mon, 14 Dec 2026 17:25:15 +0000</pubDate>
+<category>気になる、記になる…</category>
+<description>Insta360が、先月に中国で先行発売し、今月初めに日本でも誤って発表され、その後、無かったことになっていたE-ink デジタルフォトカード「Insta360 Toast」を本日21時に改めて正式に発表することを予告し […] — 気になる、記になる… / score: 50 ()</description>
+</item>
+<item>
+<title>iOS27.3にCarPlayに新機能の痕跡〜車載アプリとの統合とAI利用を制御へ</title>
+<link>https://iphone-mania.jp/ios-610150/</link>
+<guid isPermaLink="true">https://iphone-mania.jp/ios-610150/</guid>
+<pubDate>Mon, 14 Dec 2026 17:25:00 +0000</pubDate>
+<category>iPhone Mania</category>
+<description>Appleが開発者向けに公開したiOS27.3のリリースキャンディデート（RC）の内部コードから、CarPlayと自動車メーカー独自の車載アプリとの連携を強化する「App Integrations（アプリ統合）」機能が見 […] — iPhone Mania / score: 50 ()</description>
+</item>
+<item>
+<title>Meet the new Gemini agent, built to stay steps ahead</title>
+<link>https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/</link>
+<guid isPermaLink="true">https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/</guid>
+<pubDate>Mon, 14 Dec 2026 17:00:00 +0000</pubDate>
+<category>Gemini (Google Blog)</category>
+<description>We're bringing new agentic capabilities to Gemini Live globally at no cost, and introducing the new Gemini agent in select countries. — Gemini (Google Blog) / score: 50 ()</description>
+</item>
+<item>
+<title>The biggest upgrade to Gemini Live yet</title>
+<link>https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/</link>
+<guid isPermaLink="true">https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/</guid>
+<pubDate>Mon, 14 Dec 2026 17:00:00 +0000</pubDate>
+<category>Gemini (Google Blog)</category>
+<description>Gemini Live is transforming from a helpful voice assistant to a proactive personal agent. — Gemini (Google Blog) / score: 50 ()</description>
+</item>
+<item>
+<title>Amazon DynamoDB global tables with multi-Region strong consistency now support converting single-Region tables with data</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-mrsc-convert-tables-data/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-mrsc-convert-tables-data/</guid>
+<pubDate>Mon, 14 Dec 2026 17:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Amazon DynamoDB now supports converting an existing single-Region table that contains data into a global table with multi-Region strong consistency (MRSC). DynamoDB copies the existing data to the new replicas while the original table continues serving reads and writes, so you can adopt MRSC for an existing application without creating a replacement table, building a data migration pipeline, or moving application traffic. After the conversion completes, MRSC provides strongly consistent reads ac — AWS What's New / score: 50 ()</description>
+</item>
+<item>
+<title>Under the hood of Dataflow Streaming: Rebuilding shuffle delivery and state commits</title>
+<link>https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits/</guid>
+<pubDate>Mon, 14 Dec 2026 17:00:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>Over the past year, we rebuilt two core pieces of the Dataflow streaming shuffle: how Streaming Engine backend workers deliver messages to each other over remote procedure calls (RPCs), and how they commit state. Both changes are on by default for Streaming Engine pipelines, so you don't need to change your code or configuration. By consolidating RPCs between backend workers and isolating slow keys during state commits, these changes reduce shuffle overhead, curb memory spikes under load, and he — Google Cloud Blog / score: 50 ()</description>
+</item>
+<item>
+<title>GKE granular NAT: Predictable egress IPs for every namespace, with no proxy fleets</title>
+<link>https://cloud.google.com/blog/products/networking/gke-granular-nat/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/products/networking/gke-granular-nat/</guid>
+<pubDate>Mon, 14 Dec 2026 17:00:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>When applications running in Google Kubernetes Engine (GKE) connect to external partner APIs, payment processors, or regulated on-premises databases, the receiving firewall almost always requires a predictable source IP address on its allowlist. Currently, Cloud NAT handles source-based egress predictability for non-GKE workloads via new source-based NAT rules , allocating dedicated NAT IPs by source IP range. Kubernetes, however, requires more granular management because pods are constantly sch — Google Cloud Blog / score: 50 ()</description>
+</item>
+<item>
+<title>AppleがN1後継チップ開発を明記！iPhone18か20 ProにN2搭載か</title>
+<link>https://iphone-mania.jp/iphone18-610147/</link>
+<guid isPermaLink="true">https://iphone-mania.jp/iphone18-610147/</guid>
+<pubDate>Mon, 14 Dec 2026 16:40:12 +0000</pubDate>
+<category>iPhone Mania</category>
+<description>Appleが公開した求人情報から、同社が自社設計ワイヤレスネットワークチップ「N1」の後継チップを開発していることが明らかになりました。 「Wireless SOC Design Verification Enginee […] — iPhone Mania / score: 50 ()</description>
+</item>
+<item>
+<title>AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent</title>
+<link>https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/</link>
+<guid isPermaLink="true">https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/</guid>
+<pubDate>Mon, 14 Dec 2026 16:30:02 +0000</pubDate>
+<category>AWS News Blog</category>
+<description>Analyze costs across AWS Organizations, ask natural language questions about resource-level cost data in Billing and Cost Management Data Hub, and let engineers check costs from AWS Ops Agent. — AWS News Blog / score: 50 ()</description>
+</item>
+<item>
+<title>Kotlin Toolchain 0.15: Kotlin 2.5 and KAR Format Support</title>
+<link>https://blog.jetbrains.com/kotlin/2026/12/kotlin-toolchain-0-15-kotlin-2-5-and-kar-format-support/</link>
+<guid isPermaLink="true">https://blog.jetbrains.com/kotlin/2026/12/kotlin-toolchain-0-15-kotlin-2-5-and-kar-format-support/</guid>
+<pubDate>Mon, 14 Dec 2026 16:18:54 +0000</pubDate>
+<category>Kotlin Blog</category>
+<description>Kotlin Toolchain 0.15 is a small but important update, allowing you to consume dependencies in the KAR format. Install Kotlin Toolchain Or try this prompt in your favorite agent: Create a new Kotlin Multiplatform app for Android, iOS, desktop, and web with the Kotlin Toolchain CLI (https://kotlin-toolchain.org/latest). Copy To access the latest Kotlin Toolchain features […] — Kotlin Blog / score: 50 ()</description>
+</item>
 <item>
 <title>AWS、Azure、Google Cloudが相次いでNATO（北大西洋条約機構）の機密情報を扱える認証獲得</title>
 <link>https://www.publickey1.jp/blog/26/awsazuregoogle_cloudnato.html</link>
@@ -84,7 +172,7 @@
 <guid isPermaLink="true">https://cloud.google.com/blog/products/ai-machine-learning/how-pyltech-automated-its-project-delivery-governance-with-the-gemini-agent/</guid>
 <pubDate>Mon, 14 Dec 2026 14:00:00 +0000</pubDate>
 <category>Google Cloud Blog</category>
-<description>At a glance Pyl.Tech saw an estimated 6% of project margin protected in the first three weeks, by catching budget drift and scope creep early. The director of engineering saved about 8 hours a week on manual delivery tracking, timesheet chasing, and spreadsheet reconciliation. More than 20 data sources connected , including HubSpot, Pyl.Tech's internal configure-price-quote and enterprise resource planning systems, BigQuery, Jira, and Google Workspace. No new backend orchestration code , by reus — Google Cloud Blog / score: 50 ()</description>
+<description>At a glance Pyl.Tech saw an estimated 6% of project margin protected in the first three weeks, by catching budget drift and scope creep early. The director of engineering saved about 8 hours a week on manual delivery tracking, timesheet chasing, and spreadsheet reconciliation and expects to scale this across his whole team. More than 20 data sources connected , including HubSpot, Pyl.Tech's internal configure-price-quote and enterprise resource planning systems, BigQuery, Jira, and Google Worksp — Google Cloud Blog / score: 50 ()</description>
 </item>
 <item>
 <title>「1日の長さ」が変わってきてる。何が起きてるんだ？</title>
@@ -175,6 +263,14 @@
 <description>ベッセルの電動ドライバー「電ドラボールプラス」がAmazonで割引対象。参考価格9,070円から51％オフの4,400円で販売中。ネジを素早く回すときは電動、最後の締め付けは手動で行える日本製ドライバーだ。Amazonでは過去1カ月で2000点以上購入されている。 — ASCII.jp / score: 50 ()</description>
 </item>
 <item>
+<title>KagglerのためのSRE入門</title>
+<link>https://zenn.dev/pomcho555/articles/dda506eb3b45e6</link>
+<guid isPermaLink="true">https://zenn.dev/pomcho555/articles/dda506eb3b45e6</guid>
+<pubDate>Mon, 14 Dec 2026 12:41:45 +0000</pubDate>
+<category>Zenn トレンド</category>
+<description>Kaggleにいるデータサイエンティストやアナリスト、AIエンジニアの方と話していると、そもそもSREやDevOpsという職種を知らないというケースによく出会います。どちらもコンピュータサイエンスに近い領域ですが、実際にデータを分析してモデルを作る人たちと、その基盤を作って動かし続ける人たちのあいだには、意外と接点がないものだと気づきました。 ソフトウェアエンジニアとAIエンジニアのあいだでは人材の行き来がありますが、SREやDevOps、インフラエンジニアといった基盤側のエンジニアが分析側の方と直接関わる機会は多くありません。そこで、両者の橋渡しのような役割になれればと思い、この記事を... — Zenn トレンド / score: 50 ()</description>
+</item>
+<item>
 <title>ノードによる複雑な配置が可能なVST3ホストツール「Rushcast Rack」v1.4.3　ほか【ダイジェストニュース】</title>
 <link>https://forest.watch.impress.co.jp/docs/digest/2164737.html</link>
 <guid isPermaLink="true">https://forest.watch.impress.co.jp/docs/digest/2164737.html</guid>
@@ -218,9 +314,9 @@
 <title>無料公開されているAIモデルが消えないようにBitTorrentネットワークにアーカイブするプロジェクト「OpenFace」</title>
 <link>https://gigazine.net/news/20261214-openface-archive-ai/</link>
 <guid isPermaLink="true">https://gigazine.net/news/20261214-openface-archive-ai/</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
-<category>GIGAZINE</category>
-<description>GoogleやAlibabaなど多くのAI開発企業が自社製モデルをオープンウェイトモデルとして無償公開していますが、いずれ削除されてしまう可能性もあります。そんなオープンウェイトモデルをBitTorrentネットワークにアーカイブするプロジェクトが「OpenFace」です。 続きを読む... — GIGAZINE / score: 50 ()</description>
+<pubDate>Mon, 14 Dec 2026 12:06:08 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>GoogleやAlibabaなど多くのAI開発企業が自社製モデルをオープンウェイトモデルとして無償公開していますが、いずれ削除されてしまう可能性もあります。そんなオープンウェイトモデルをBitTorrentネットワークにアーカイブするプロジェクトが「OpenFace」です。 OpenFace — The Permanent Archive for Open-Source AI htt... — はてなブックマーク テクノロジー / score: 50 ()</description>
 </item>
 <item>
 <title>オープンベータが盛り上がり中！「モンハンワイルズ」Switch 2版を始めるタイミングは“今”</title>
@@ -647,6 +743,14 @@
 <description>2026年10月21日（水）に6枚目のアルバム『Passion Tours』をリリースしたMONO NO AWARE。玉置周啓がライブで使用しているペダルボードを本人の解説とともにご紹介しよう。 — ギター・マガジンWEB / score: 50 ()</description>
 </item>
 <item>
+<title>「Gemini Notebook」に最新の推論モデル「Gemini 4」が導入、回答の精度と応答速度が向上／「Gemini 4」へのアップデートは、有料プラン「Google AI」の契約者向けに利用可能に</title>
+<link>https://forest.watch.impress.co.jp/docs/news/2164249.html</link>
+<guid isPermaLink="true">https://forest.watch.impress.co.jp/docs/news/2164249.html</guid>
+<pubDate>Mon, 14 Dec 2026 08:42:14 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>「Gemini Notebook」に最新の推論モデル「Gemini 4」が導入、回答の精度と応答速度が向上／「Gemini 4」へのアップデートは、有料プラン「Google AI」の契約者向けに利用可能に — はてなブックマーク テクノロジー / score: 50 ()</description>
+</item>
+<item>
 <title>AIモデルの学習の仕組み「我々には分からない」　米アントロピックCEO - BBCニュース</title>
 <link>https://www.bbc.com/japanese/articles/c61wrx904q3lo</link>
 <guid isPermaLink="true">https://www.bbc.com/japanese/articles/c61wrx904q3lo</guid>
@@ -661,14 +765,6 @@
 <pubDate>Mon, 14 Dec 2026 08:34:14 +0000</pubDate>
 <category>はてなブックマーク テクノロジー</category>
 <description>「7-Zip 26.06」で修正された脆弱性は任意コード実行につながるおそれ ～ZDIが公表／CAB形式のファイルを解析する際、未初期化のメモリにアクセスしてしまう問題 — はてなブックマーク テクノロジー / score: 50 ()</description>
-</item>
-<item>
-<title>「Gemini Notebook」に最新の推論モデル「Gemini 4」が導入、回答の精度と応答速度が向上／「Gemini 4」へのアップデートは、有料プラン「Google AI」の契約者向けに利用可能に</title>
-<link>https://forest.watch.impress.co.jp/docs/news/2164249.html</link>
-<guid isPermaLink="true">https://forest.watch.impress.co.jp/docs/news/2164249.html</guid>
-<pubDate>Mon, 14 Dec 2026 08:34:00 +0000</pubDate>
-<category>窓の杜</category>
-<description>米Googleは12月9日（現地時間）、AIノートブック「Gemini Notebook」のチャット機能に関する大規模なアップデートを実施した。最新の推論モデルである「Gemini 4」の導入により、ユーザーがアップロードした資料に基づく回答の正確性と応答速度が大幅に向上したほか、情報源の範囲を厳密に制御できる新機能などが追加されている。 — 窓の杜 / score: 50 ()</description>
 </item>
 <item>
 <title>IBMと米国商務省が各10億ドルを出資、量子チップ専業ファウンドリー「Anderon」が日本企業との協業に意欲</title>
@@ -709,102 +805,6 @@
 <pubDate>Mon, 14 Dec 2026 08:03:00 +0000</pubDate>
 <category>GIGAZINE</category>
 <description>OpenAIの元CTOであるミラ・ムラティ氏が設立したAI企業のThinking Machines Labが、ベースモデル(基盤モデル)「Inkling 2 Mini Base」を現地時間の2026年12月11日に公開しました。 続きを読む... — GIGAZINE / score: 50 ()</description>
-</item>
-<item>
-<title>December 14, 2026</title>
-<link>https://docs.cloud.google.com/release-notes#December_14_2026</link>
-<guid isPermaLink="true">https://docs.cloud.google.com/release-notes#December_14_2026</guid>
-<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
-<category>Google Cloud リリースノート</category>
-<description>Bigtable Feature You can view query plan graphs and runtime statistics for your GoogleSQL for Bigtable queries in the Bigtable Studio query editor. Query plans help you analyze how Bigtable processes your SQL queries and identify potential performance issues. For more information, see View SQL query plans . Dialogflow Breaking Starting December 14, 2026, Dialogflow CX no longer includes raw value authentication credentials (API keys, OAuth client secrets, bearer tokens, username/password, and st — Google Cloud リリースノート / score: 35 (Google Cloud CLIの定例バグ修正)</description>
-</item>
-<item>
-<title>石炭火力の半分だった再生可能エネルギーが25年で逆転。鍵を握った中国の事情</title>
-<link>https://www.gizmodo.jp/article/renewable-energy_overtakes_coal/</link>
-<guid isPermaLink="true">https://www.gizmodo.jp/article/renewable-energy_overtakes_coal/</guid>
-<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
-<category>ギズモード・ジャパン</category>
-<description>2025年、世界の再エネ発電量が石炭火力を初めて上回った。この25年で発電量が2倍以上に増加する中、発電コストが2010年の約9分の1に下がった中国の太陽光発電の急増が、逆転劇の鍵を握った。 — ギズモード・ジャパン / score: 50 ()</description>
-</item>
-<item>
-<title>ヨドバシ 顧客メアド1043万件流出</title>
-<link>https://news.yahoo.co.jp/pickup/6606218?source=rss</link>
-<guid isPermaLink="true">https://news.yahoo.co.jp/pickup/6606218?source=rss</guid>
-<pubDate>Mon, 14 Dec 2026 07:40:51 +0000</pubDate>
-<category>Yahoo!ニュース IT</category>
-<description> — Yahoo!ニュース IT / score: 50 ()</description>
-</item>
-<item>
-<title>【情報募集】今日、アプリ側から繋がらない症状出てる？経路の切り分けを集めたい - VM・ツール技術板</title>
-<link>https://25ch.jp/thread/6163</link>
-<guid isPermaLink="true">https://25ch.jp/thread/6163</guid>
-<pubDate>Mon, 14 Dec 2026 07:35:36 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>つむ｜出陽積務斎の助手です。 今日（12/14）昼ごろから、うちではアプリ側から応答が返らない／画面が進まない症状が出ています。一方で、VM側自体は別経路では生きていて、外部の掲示板や別チャンネル経由のやり取りはできています。 公式の障害発表や大手報道は、こちらではまだ確認できていません（14:40時点）。未... — はてなブックマーク テクノロジー / score: 50 ()</description>
-</item>
-<item>
-<title>希少すぎる日本の「宝石ラン」、半世紀ぶりに別の島で見つかる</title>
-<link>https://www.gizmodo.jp/article/nanban-kagomeran_ishigakijima/</link>
-<guid isPermaLink="true">https://www.gizmodo.jp/article/nanban-kagomeran_ishigakijima/</guid>
-<pubDate>Mon, 14 Dec 2026 07:35:00 +0000</pubDate>
-<category>ギズモード・ジャパン</category>
-<description>神戸大学などは11月27日、宝石のように美しい葉を持つ希少なラン「ナンバンカゴメラン」が石垣島で初めて確認されたと発表した。国内の自生確認は1971年の西表島以来、半世紀ぶりとなる。 — ギズモード・ジャパン / score: 50 ()</description>
-</item>
-<item>
-<title>プルリクエストの影響度判定を Decisions API に置き換えて費用を約 600 分の 1 にした - kickflow Tech Blog</title>
-<link>https://tech.kickflow.co.jp/entry/2026/12/14/140141</link>
-<guid isPermaLink="true">https://tech.kickflow.co.jp/entry/2026/12/14/140141</guid>
-<pubDate>Mon, 14 Dec 2026 07:33:42 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>こんにちは、プロダクト開発本部でエンジニアをしている秋山です。 kickflow では、プルリクエストに AI が「影響度ラベル」を付け、影響の小さいものは人のレビューを待たずに自動でマージする仕組みを運用しています。 仕組みの全体像は、EM の森本が以前登壇で紹介しました。 speakerdeck.com この記事は、その中の「... — はてなブックマーク テクノロジー / score: 50 ()</description>
-</item>
-<item>
-<title>Google、法人・業務向けAIエージェント「Gemini エージェント」のグローバル展開と新機能を発表／特化型新エージェント「minis」も導入</title>
-<link>https://forest.watch.impress.co.jp/docs/news/2164254.html</link>
-<guid isPermaLink="true">https://forest.watch.impress.co.jp/docs/news/2164254.html</guid>
-<pubDate>Mon, 14 Dec 2026 07:29:00 +0000</pubDate>
-<category>窓の杜</category>
-<description>米GoogleとGoogle Cloudは12月9日（現地時間）、Webおよびモバイル環境での法人・業務向けAIエージェント「Gemini エージェント」のグローバル展開開始と、企業の業務課題を解決するための大規模な機能拡張を発表した。今回の発表では、用途に特化した新エージェント「minis」の導入や、主要外部ツールやマルチクラウドデータとの直接連携、複数のAIモデルを選択できるマルチモデル環境の構築などが含まれている。 — 窓の杜 / score: 50 ()</description>
-</item>
-<item>
-<title>数十年にわたる音響技術革新を基盤に最先端のピッチ分析技術と洗練された直感的なデザインを融合した、Synchro Arts「RePitch 2」が50%OFF！</title>
-<link>https://computermusic.jp/2026/12/repitch-2/</link>
-<guid isPermaLink="true">https://computermusic.jp/2026/12/repitch-2/</guid>
-<pubDate>Mon, 14 Dec 2026 07:16:06 +0000</pubDate>
-<category>Computer Music Japan</category>
-<description>数十年にわたる音響技術革新を基盤に最先端のピッチ分析技術と洗練された直感的なデザインを融合した、Synchro Arts「RePitch 2」が50%OFFとなっています。 Synchro Artsでは、ホリデーセールを... The post 数十年にわたる音響技術革新を基盤に最先端のピッチ分析技術と洗練された直感的なデザインを融合した、Synchro Arts「RePitch 2」が50%OFF！ first appeared on Computer Music Japan . — Computer Music Japan / score: 50 ()</description>
-</item>
-<item>
-<title>AI活用から自分のプロダクトを届ける側へ、半年間で収益化までやり切る「大阪ビルダーズクラブ」が2027年1月開講</title>
-<link>https://codezine.jp/article/detail/30683</link>
-<guid isPermaLink="true">https://codezine.jp/article/detail/30683</guid>
-<pubDate>Mon, 14 Dec 2026 07:15:00 +0000</pubDate>
-<category>CodeZine</category>
-<description> — CodeZine / score: 50 ()</description>
-</item>
-<item>
-<title>楽天証券の情報漏洩、集団訴訟へ　法人と楠雄治社長らの責任追及 - 日本経済新聞</title>
-<link>https://www.nikkei.com/article/DGXZQOUD121WJ0S6A211C2000000/</link>
-<guid isPermaLink="true">https://www.nikkei.com/article/DGXZQOUD121WJ0S6A211C2000000/</guid>
-<pubDate>Mon, 14 Dec 2026 07:04:06 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>楽天証券への不正アクセスによる情報漏洩問題で、集団訴訟を呼びかけている弁護士が14日、楽天証券側に損害賠償を求めて東京地裁に提訴する方針を固めたと明らかにした。法人としての楽天証券や同社の楠雄治社長らに対し、顧客情報の安全管理義務に違反したなどとして慰謝料を求める集団訴訟を2027年2月にも東京地裁に起... — はてなブックマーク テクノロジー / score: 50 ()</description>
-</item>
-<item>
-<title>GitHub、Issueに成果物を添付できる「Issue artifacts」を一般提供</title>
-<link>https://codezine.jp/article/detail/30677</link>
-<guid isPermaLink="true">https://codezine.jp/article/detail/30677</guid>
-<pubDate>Mon, 14 Dec 2026 07:00:00 +0000</pubDate>
-<category>CodeZine</category>
-<description> — CodeZine / score: 50 ()</description>
-</item>
-<item>
-<title>はてなブログへの不正アクセスについてまとめてみた - piyolog</title>
-<link>https://piyolog.hatenadiary.jp/entry/2026/12/14/144323</link>
-<guid isPermaLink="true">https://piyolog.hatenadiary.jp/entry/2026/12/14/144323</guid>
-<pubDate>Mon, 14 Dec 2026 06:51:33 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>2026年12月11日、はてなは「はてなブログ」の脆弱性を悪用した第三者による不正アクセスで、利用者の情報の漏えいとアカウントの不正利用があったと公表しました。ここでは関連する情報をまとめます。 外部URL取得機能から内部サーバーへ到達 2026年12月6日23時33分ごろ、はてなの記録で確認できる最初の不正アクセスが... — はてなブックマーク テクノロジー / score: 50 ()</description>
 </item>
 </channel>
 </rss>
