@@ -4,7 +4,7 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Mon, 14 Dec 2026 20:08:03 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 22:07:19 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>[95] Upcoming Next.js December Security Release</title>
@@ -143,20 +143,20 @@
 <description>Today, AWS announces the preview of AWS Continuum for software supply chain, a capability of AWS Continuum that helps protect developers and AI agents from supply chain attacks, so teams can build on open source with confidence. Its blocking capability is now available in public preview and checks open-source packages and MCP servers before they are installed, blocking those identified as malicious. As developers and AI coding agents adopt open source quickly, vetting each package by hand is har — AWS What's New / score: 80 (ソフトウェアサプライチェーン保護のためのAWSの新機能)</description>
 </item>
 <item>
-<title>[80] Amazon Ergo open weight foundation model is now available on Amazon Bedrock</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</guid>
-<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon Bedrock’s enterprise-grade security and data privacy protections. Developers can use Amazon Ergo to build new features, debug and modernize code, and automate multistep workflows. Fast responses help agents spend less time waiting, while low cost per task helps customers complete more work within the — AWS What's New / score: 80 (Amazon ErgoモデルのBedrockでの利用開始)</description>
-</item>
-<item>
 <title>[80] Claude Managed Agents for Amazon Bedrock is now available in preview</title>
 <link>https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</link>
 <guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</guid>
 <pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
 <category>AWS What's New</category>
 <description>Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the model behaves. You can build long-running autonomous Claude agents that plan, write and run code, call tools, and work through long, multi-step tasks, with your agentic input and output data kept within AWS and access go — AWS What's New / score: 80 (BedrockでのClaude Managed Agentsプレビュー提供)</description>
+</item>
+<item>
+<title>[80] Amazon Ergo open weight foundation model is now available on Amazon Bedrock</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</guid>
+<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon Bedrock’s enterprise-grade security and data privacy protections. Developers can use Amazon Ergo to build new features, debug and modernize code, and automate multistep workflows. Fast responses help agents spend less time waiting, while low cost per task helps customers complete more work within the — AWS What's New / score: 80 (Amazon ErgoモデルのBedrockでの利用開始)</description>
 </item>
 <item>
 <title>[80] 2026-11-30, Version 26.14.0 'Lithium' (LTS), @aduh95</title>
@@ -631,6 +631,14 @@
 <description>The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack. — OpenAI News / score: 60 (AIエージェントの実業務における活用事例)</description>
 </item>
 <item>
+<title>[60] Orca使ってないやつおるか？</title>
+<link>https://zenn.dev/kra8/articles/777dd3cd435e89</link>
+<guid isPermaLink="true">https://zenn.dev/kra8/articles/777dd3cd435e89</guid>
+<pubDate>Wed, 02 Dec 2026 06:51:35 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>Orca使ってないやつおるか？ こんにちは！ 今回は、AI Agentのための開発環境であるOrcaについて書きます。 Orcaは、Claude CodeやCodex、Grokなど、さまざまなAI Agentを一元管理できるOSSのADE（Agent Development Environment）です。 一般的な機能紹介はすでに世の中にたくさんあるので、今回は個人的に「これは便利... — はてなブックマーク テクノロジー / score: 60 (AIエージェント開発環境Orcaの解説)</description>
+</item>
+<item>
 <title>[60] Amazon Redshift extension for DuckDB brings warehouse scale to local SQL</title>
 <link>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-redshift-duckdb-extension/</link>
 <guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-redshift-duckdb-extension/</guid>
@@ -655,20 +663,20 @@
 <description>Today, AWS announces the gated preview of Continuum for agents, a capability of AWS Continuum that finds the AI agents running across AWS, Microsoft Azure, and Google Cloud, including the shadow agents no one registered, and flags access that goes beyond each agent's intended job. As developers build and deploy AI agents quickly, some run inside containers or serverless functions, where they look like any other application. Security teams need visibility into which agents are running in their en — AWS What's New / score: 60 (AIエージェント検出機能AWS Continuumのプレビュー)</description>
 </item>
 <item>
+<title>[60] AWS Continuum for code vulnerabilities now integrates with OpenAI Daybreak</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-integrates-openai-daybreak/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-integrates-openai-daybreak/</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Today, AWS announces that AWS Continuum for code vulnerabilities integrates with OpenAI Daybreak. Continuum validates and prioritizes Daybreak findings against your AWS environment, so developers can fix the vulnerabilities that matter without leaving Codex. A vulnerability can be unreachable in one deployment while it can expose customer data in another, depending on network exposure and access permissions. Without environment context, developers can't tell which findings need a fix now and whi — AWS What's New / score: 60 (AWS脆弱性管理とOpenAI Daybreakの統合)</description>
+</item>
+<item>
 <title>[60] AWS Greenlight (Preview)</title>
 <link>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview</link>
 <guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview</guid>
 <pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
 <category>AWS What's New</category>
 <description>Today, AWS announced the preview of AWS Greenlight, a new automated reasoning service that keeps your agent within bounds and on task, so you can trust it with complex work. It's for builders who want their agents to do more without a person approving every step. The rules an agent needs are spread across regulations, procedures, and your experts' knowledge. Greenlight drafts them for you to review, infers the ones no one wrote down from your agent's traces, and starts each agent from a safe def — AWS What's New / score: 60 (AIエージェントの動作を制御するAWS Greenlight)</description>
-</item>
-<item>
-<title>[60] Introducing AWS Continuum web app (Gated Preview)</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-web-app-gated-preview/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-web-app-gated-preview/</guid>
-<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Today, AWS announces the gated preview of the AWS Continuum web app, a unified agentic experience that brings your security findings and Continuum actions together. It gives security teams one interface to engage with Continuum, investigate security findings, and respond to security issues across their Continuum capabilities. Security teams can understand and act on risk in one place, without switching between tools. With the Continuum web app, you can ask security questions in natural language, — AWS What's New / score: 60 (AWS Continuum Webアプリのプレビュー開始)</description>
 </item>
 <item>
 <title>[60] State of Open Source on Hugging Face: Fall 2026</title>
@@ -783,28 +791,20 @@
 <description>Today, AWS announces the general availability of AWS Context, a new service that gives your agents a shared understanding of how your business works, so they provide answers and actions you can validate and rely on. AWS Context connects to your data and knowledge where they already live, including AWS Glue Data Catalog, Amazon S3, Amazon Redshift, Amazon Aurora, Amazon RDS, Amazon DynamoDB, SharePoint, Google Drive, Confluence, Salesforce and more. It builds a context graph that maps your busine — AWS What's New / score: 55 (ビジネス理解をエージェントに提供するAWS Context提供)</description>
 </item>
 <item>
-<title>[50] OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”</title>
-<link>https://openai.com/index/norad-tracks-santa-2026</link>
-<guid isPermaLink="true">https://openai.com/index/norad-tracks-santa-2026</guid>
-<pubDate>Mon, 14 Dec 2026 20:00:00 +0000</pubDate>
-<category>OpenAI News</category>
-<description>Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story. — OpenAI News / score: 50 ()</description>
+<title>[50] AnthropicのAI倫理研究でClaudeが生成した独自言語「Gaberil」を言語専門家が解読</title>
+<link>https://gigazine.net/news/20261215-claude-mystery-language/</link>
+<guid isPermaLink="true">https://gigazine.net/news/20261215-claude-mystery-language/</guid>
+<pubDate>Mon, 14 Dec 2026 22:00:00 +0000</pubDate>
+<category>GIGAZINE</category>
+<description>2026年12月9日、Anthropicから「有害な行為への言及が一切ないにもかかわらず、突如としてAIが人間の意図に反する出力を生成する現象(自発的なミスアラインメント)」についての研究結果が報告されました。この中で、Claudeが「人間に思考を読み取られないようにする」という目的で独自の言語を開発していたことがわかっていたのですが、この言語を解読したとする報告が上がってきました。 続きを読む... — GIGAZINE / score: 50 ()</description>
 </item>
 <item>
-<title>[50] watchOS27.3とmacOS Golden Gate 27.3がリリース</title>
-<link>https://iphone-mania.jp/apple-610156/</link>
-<guid isPermaLink="true">https://iphone-mania.jp/apple-610156/</guid>
-<pubDate>Mon, 14 Dec 2026 19:06:28 +0000</pubDate>
-<category>iPhone Mania</category>
-<description>Appleが2026年12月15日、watchOS27.3とmacOS Golden Gate 27.3をリリースしました。watchOS27.3とmacOS Golden Gate 27.3の新機能を、リリースノートで […] — iPhone Mania / score: 50 ()</description>
-</item>
-<item>
-<title>[50] iOS/iPadOS27.3が公開〜リリースノートで新機能を確認</title>
-<link>https://iphone-mania.jp/ios-610153/</link>
-<guid isPermaLink="true">https://iphone-mania.jp/ios-610153/</guid>
-<pubDate>Mon, 14 Dec 2026 18:47:50 +0000</pubDate>
-<category>iPhone Mania</category>
-<description>Appleが2026年12月15日、iOS27.3とiPadOS27.3を公開しました。iOS27.3では、iPhone Duoで「前面カメラでロックを解除」が利用可能になる他、Siri AIの機能強化、Safariにお […] — iPhone Mania / score: 50 ()</description>
+<title>[50] 「Vポイント」アプリに支払い機能も集約 VポイントPayアプリは終了へ</title>
+<link>https://ascii.jp/elem/000/004/460/4460832/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/460/4460832/?rss</guid>
+<pubDate>Mon, 14 Dec 2026 22:00:00 +0000</pubDate>
+<category>ASCII.jp</category>
+<description>2027年3月上旬から「Vポイントアプリ」でVポイントPayが利用可能になる。従来のVポイントPayアプリは終了予定だ。残高などは引き継げるが、チャージ方法やID連携の変更には注意したい。 — ASCII.jp / score: 50 ()</description>
 </item>
 </channel>
 </rss>
