@@ -4,7 +4,7 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Tue, 15 Dec 2026 18:10:03 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 20:08:23 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>[90] [AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now</title>
@@ -343,12 +343,12 @@
 <description>Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work. — OpenAI News / score: 65 (ChatGPTの新機能提供拡大に関する公式ニュース)</description>
 </item>
 <item>
-<title>[60] Claude Platform release notes — December 14, 2026</title>
-<link>https://platform.claude.com/docs/en/release-notes/overview#plugins-api-out-of-beta</link>
-<guid isPermaLink="true">https://platform.claude.com/docs/en/release-notes/overview#plugins-api-out-of-beta</guid>
-<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<title>[60] Claude Platform release notes — December 15, 2026</title>
+<link>https://platform.claude.com/docs/en/release-notes/overview#managed-agents-limited-sandbox-api-calls</link>
+<guid isPermaLink="true">https://platform.claude.com/docs/en/release-notes/overview#managed-agents-limited-sandbox-api-calls</guid>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
 <category>Claude リリースノート</category>
-<description>The Plugins API is out of beta and no longer requires the ce-plugins-2026-09-01 beta header. A request without the header must include a valid anthropic-version header. Its response has content_scan.reason values with underscores in place of hyphens, such as credential_exposure for credential-exposure . SDK and ant CLI releases that send the header get hyphens, so check code that compares these values before you upgrade. Claude Enterprise organizations can use the API to inventory their plugins, — Claude リリースノート / score: 60 (Claudeプラットフォームのベータ機能リリースノート)</description>
+<description>The Claude API has started to reject more calls from Claude Managed Agents cloud sandboxes with limited network access, such as calls with another organization’s API key or token. The errors reach sandboxes in stages. For the calls and how to move them, see Claude API restrictions in limited sandboxes . — Claude リリースノート / score: 60 (Claudeプラットフォームのベータ機能リリースノート)</description>
 </item>
 <item>
 <title>[60] Python 3.15で追加されたイミュータブルな辞書frozendictの紹介</title>
@@ -455,6 +455,14 @@
 <description>Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build. — OpenAI News / score: 55 (AIを活用した適応型ソフトウェアテストの事例)</description>
 </item>
 <item>
+<title>[50] Amazon Connect Customer now provides an event stream for agent time-off events</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-event-stream/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-event-stream/</guid>
+<pubDate>Tue, 15 Dec 2026 19:04:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Amazon Connect Customer now provides an event stream for agent time-off events, enabling you to keep your human resource (HR) systems in sync with time-off request activity in Connect Customer. Time-off request events including creation, approval, rejection, and cancellation, are published to Amazon EventBridge. You can use these events to update your HR systems automatically and to notify agents as soon as a request is updated. This eliminates duplicate data entry and cross-system lookups, redu — AWS What's New / score: 50 ()</description>
+</item>
+<item>
 <title>[50] Lyria 4: Evolving music generation into co-production</title>
 <link>https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/</link>
 <guid isPermaLink="true">https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/</guid>
@@ -469,6 +477,30 @@
 <pubDate>Tue, 15 Dec 2026 18:00:53 +0000</pubDate>
 <category>Hugging Face Blog</category>
 <description> — Hugging Face Blog / score: 50 ()</description>
+</item>
+<item>
+<title>[50] The judgement bubble</title>
+<link>https://openai.com/index/the-judgement-bubble</link>
+<guid isPermaLink="true">https://openai.com/index/the-judgement-bubble</guid>
+<pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
+<category>OpenAI News</category>
+<description>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI. — OpenAI News / score: 50 ()</description>
+</item>
+<item>
+<title>[50] Dynamic Weird Machine Programming</title>
+<link>https://openai.com/index/dynamic-weird-machine-programming</link>
+<guid isPermaLink="true">https://openai.com/index/dynamic-weird-machine-programming</guid>
+<pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
+<category>OpenAI News</category>
+<description>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought. — OpenAI News / score: 50 ()</description>
+</item>
+<item>
+<title>[50] A more helpful creative agent in Google Flow</title>
+<link>https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/</link>
+<guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/</guid>
+<pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
+<category>Google AI Blog</category>
+<description>Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace. — Google AI Blog / score: 50 ()</description>
 </item>
 <item>
 <title>[50] How Kotlin developers are using AI today</title>
@@ -493,6 +525,14 @@
 <pubDate>Tue, 15 Dec 2026 17:30:00 +0000</pubDate>
 <category>Google AI Blog</category>
 <description>Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background. — Google AI Blog / score: 50 ()</description>
+</item>
+<item>
+<title>[50] AWS Deadline Cloud now supports multi-region fleets</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-multi-region-fleets/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-multi-region-fleets/</guid>
+<pubDate>Tue, 15 Dec 2026 17:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>AWS Deadline Cloud now supports multi-region Service-Managed Fleets, allowing one fleet to run workers across multiple AWS Regions. Deadline Cloud is a fully managed service that helps teams run compute-intensive workloads for visual effects, animation, product design, simulation, and gaming. When a deadline moves up or a project grows, teams need to scale fast and get the compute they need, including in-demand CPU and GPU instance types. Multi-region fleets let your fleet draw on capacity acros — AWS What's New / score: 50 ()</description>
 </item>
 <item>
 <title>[50] Is your website AI-crawler ready? How to optimize content so bots can read it</title>
@@ -557,6 +597,14 @@
 <pubDate>Tue, 15 Dec 2026 16:16:01 +0000</pubDate>
 <category>CPython リリース</category>
 <description>Python 3.16.0a3 — CPython リリース / score: 50 ()</description>
+</item>
+<item>
+<title>[50] Ask HN: How do I stop getting dumber</title>
+<link>https://simonwillison.net/2026/Dec/15/hn-50906511/</link>
+<guid isPermaLink="true">https://simonwillison.net/2026/Dec/15/hn-50906511/</guid>
+<pubDate>Tue, 15 Dec 2026 15:58:40 +0000</pubDate>
+<category>Simon Willison</category>
+<description>My comment on Ask HN: How do I stop getting dumber — Hacker News. Stay curious. One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more). In an interview in the "Coders at Work" book he said (paraphrasing) that he kept on finding that learning new, lower layers of the stack paid off. At LiveJournal understanding how data was arranged on spinning hard drive platters helped him figure out new ways to opti — Simon Willison / score: 50 ()</description>
 </item>
 <item>
 <title>[50] iPhone Duoは開くと本当に便利？LINEなど定番アプリ15本で実機検証</title>
@@ -757,54 +805,6 @@
 <pubDate>Tue, 15 Dec 2026 13:00:00 +0000</pubDate>
 <category>ギズモード・ジャパン</category>
 <description>OpenAIの第4四半期の法人向け製品の売上目標が、内部資料で42％下回っていたことがWSJの報道で判明。法人向け、個人向けの両方が不調だったようです。 — ギズモード・ジャパン / score: 50 ()</description>
-</item>
-<item>
-<title>[50] トレンドマイクロ、「.NET Framework」の脆弱性「NemesIIS」を悪用した攻撃でパートナーポータルの情報一部漏えいを発表</title>
-<link>https://internet.watch.impress.co.jp/docs/news/2165089.html</link>
-<guid isPermaLink="true">https://internet.watch.impress.co.jp/docs/news/2165089.html</guid>
-<pubDate>Tue, 15 Dec 2026 12:55:21 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>トレンドマイクロ、「.NET Framework」の脆弱性「NemesIIS」を悪用した攻撃でパートナーポータルの情報一部漏えいを発表 — はてなブックマーク テクノロジー / score: 50 ()</description>
-</item>
-<item>
-<title>[50] スマウォ買うなら健康に投資せよ。1日27回以上も血圧を測れるHUAWEIの新作</title>
-<link>https://www.gizmodo.jp/article/2612-huawei-watch-d3-blood-pressure-smartwatch/</link>
-<guid isPermaLink="true">https://www.gizmodo.jp/article/2612-huawei-watch-d3-blood-pressure-smartwatch/</guid>
-<pubDate>Tue, 15 Dec 2026 12:45:00 +0000</pubDate>
-<category>ギズモード・ジャパン</category>
-<description>HUAWEI WATCH D3は、エアバッグを内蔵し手首を圧迫して正確な測定ができる血圧計機能付きスマートウォッチ。Makuakeでの一般販売予定価格は7万6,780円（税込）で、12月15日より先行販売が開始されています。 — ギズモード・ジャパン / score: 50 ()</description>
-</item>
-<item>
-<title>[50] iPad AirがAmazonでひっそり値下げ中！ M4搭載の11インチ・128GBモデルが6500円引き</title>
-<link>https://ascii.jp/elem/000/004/460/4460845/?rss</link>
-<guid isPermaLink="true">https://ascii.jp/elem/000/004/460/4460845/?rss</guid>
-<pubDate>Tue, 15 Dec 2026 12:30:00 +0000</pubDate>
-<category>ASCII.jp</category>
-<description>Appleの11インチiPad Air（M4）がAmazonで割引対象。128GBのWi-Fiモデルが参考価格129,800円から5％オフの123,300円で販売中。M4チップとLiquid Retinaディスプレーを搭載し、Wi-Fi 7にも対応。厚さ6.1mm、重量464gと持ち運びやすいサイズも魅力のひとつ。 — ASCII.jp / score: 50 ()</description>
-</item>
-<item>
-<title>[50] なぜNVIDIAにジェンスン・フアンが必要なのか。「王の帰還」の裏側を専門家に訊く</title>
-<link>https://www.gizmodo.jp/article/2612-why-nvidia-needs-jensen-huang/</link>
-<guid isPermaLink="true">https://www.gizmodo.jp/article/2612-why-nvidia-needs-jensen-huang/</guid>
-<pubDate>Tue, 15 Dec 2026 12:30:00 +0000</pubDate>
-<category>ギズモード・ジャパン</category>
-<description>ジェンスンCEO復帰劇や中国市場をめぐる輸出規制の背景について、元インテルで工学博士の安生健一朗氏が解説。GPUに留まらない、NVIDIAのビジネスモデルの特性とは。 — ギズモード・ジャパン / score: 50 ()</description>
-</item>
-<item>
-<title>[50] ソフトバンク年末セール、MNPで最大43,992円割引〜12月25日午後3時まで</title>
-<link>https://iphone-mania.jp/carrier-610184/</link>
-<guid isPermaLink="true">https://iphone-mania.jp/carrier-610184/</guid>
-<pubDate>Tue, 15 Dec 2026 12:01:22 +0000</pubDate>
-<category>iPhone Mania</category>
-<description>ソフトバンクは12月14日、公式オンラインショップで「年末大感謝 モバイルセール」を開始しました。他社からの乗り換え（MNP）で対象スマートフォンを購入すると、機種代金が最大43,992円割り引かれます。期間は12月25 […] — iPhone Mania / score: 50 ()</description>
-</item>
-<item>
-<title>[50] 身軽すぎ。サコッシュで出社する編集部員。いったい何が入ってる？</title>
-<link>https://www.gizmodo.jp/article/2612-bitplay-sacoche-work-style/</link>
-<guid isPermaLink="true">https://www.gizmodo.jp/article/2612-bitplay-sacoche-work-style/</guid>
-<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-<category>ギズモード・ジャパン</category>
-<description>サコッシュひとつで「ミニ出社」するギズモード編集部のマエノ。サコッシュには、一体何が入っているのか!? 彼は本当に仕事をする気があるのか!? — ギズモード・ジャパン / score: 50 ()</description>
 </item>
 </channel>
 </rss>
