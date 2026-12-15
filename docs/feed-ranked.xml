@@ -4,7 +4,7 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Tue, 15 Dec 2026 04:09:47 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 06:13:38 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>[95] Upcoming Next.js December Security Release</title>
@@ -143,20 +143,20 @@
 <description>Today, AWS announces the preview of AWS Continuum for software supply chain, a capability of AWS Continuum that helps protect developers and AI agents from supply chain attacks, so teams can build on open source with confidence. Its blocking capability is now available in public preview and checks open-source packages and MCP servers before they are installed, blocking those identified as malicious. As developers and AI coding agents adopt open source quickly, vetting each package by hand is har — AWS What's New / score: 80 (ソフトウェアサプライチェーン保護のためのAWSの新機能)</description>
 </item>
 <item>
-<title>[80] Claude Managed Agents for Amazon Bedrock is now available in preview</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</guid>
-<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the model behaves. You can build long-running autonomous Claude agents that plan, write and run code, call tools, and work through long, multi-step tasks, with your agentic input and output data kept within AWS and access go — AWS What's New / score: 80 (BedrockでのClaude Managed Agentsプレビュー提供)</description>
-</item>
-<item>
 <title>[80] Amazon Ergo open weight foundation model is now available on Amazon Bedrock</title>
 <link>https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</link>
 <guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</guid>
 <pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
 <category>AWS What's New</category>
 <description>Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock. It combines fast task completion and low cost per task with Amazon Bedrock’s enterprise-grade security and data privacy protections. Developers can use Amazon Ergo to build new features, debug and modernize code, and automate multistep workflows. Fast responses help agents spend less time waiting, while low cost per task helps customers complete more work within the — AWS What's New / score: 80 (Amazon ErgoモデルのBedrockでの利用開始)</description>
+</item>
+<item>
+<title>[80] Claude Managed Agents for Amazon Bedrock is now available in preview</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</guid>
+<pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude, so tool calls, context handling, and retries match how the model behaves. You can build long-running autonomous Claude agents that plan, write and run code, call tools, and work through long, multi-step tasks, with your agentic input and output data kept within AWS and access go — AWS What's New / score: 80 (BedrockでのClaude Managed Agentsプレビュー提供)</description>
 </item>
 <item>
 <title>[75] [AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!</title>
@@ -301,14 +301,6 @@
 <pubDate>Tue, 01 Dec 2026 16:00:00 +0000</pubDate>
 <category>AWS What's New</category>
 <description>Today, AWS announces third-party guardrails for Amazon Bedrock AgentCore, a new capability in AgentCore policy, in general availability. It lets organizations building AI agents apply security checks from providers they already use. AgentCore then makes consistent allow or deny decisions before selected agent actions proceed. Customers can use guardrails from Check Point Lakera Guard, Netskope AI Guardrails, Rubrik Agent Cloud, SentinelOne Prompt Security, and Zscaler AI Guard, with CrowdStrike  — AWS What's New / score: 75 (AIエージェント向けのサードパーティ製ガードレール対応)</description>
-</item>
-<item>
-<title>[75] OpenAIが超知能の能力に見直し可能な上限を提案、Anthropic CEOは再帰的自己改善の待機期間を法律で定める案を示す</title>
-<link>https://gihyo.jp/article/2026/11/openai-anthropic-ai-development-limits?utm_source=feed</link>
-<guid isPermaLink="true">https://gihyo.jp/article/2026/11/openai-anthropic-ai-development-limits?utm_source=feed</guid>
-<pubDate>Tue, 01 Dec 2026 05:51:26 +0000</pubDate>
-<category>gihyo.jp</category>
-<description>OpenAIは、超知能の能力に人間の知能を基準とする上限を設け、状況に応じて見直す案を示した。Anthropic CEOのDario Amodei氏は、これまでの水準を大きく上回る最先端モデルを次世代の最先端モデルの改良に使うまでの待機期間を法律で定めるよう提案した。 — gihyo.jp / score: 75 (超知能のガバナンスに関するAI企業の提案)</description>
 </item>
 <item>
 <title>[72] Announcing database cluster groups for Amazon Aurora MySQL (Preview)</title>
@@ -477,14 +469,6 @@
 <pubDate>Tue, 01 Dec 2026 14:59:00 +0000</pubDate>
 <category>AWS What's New</category>
 <description>Amazon Athena powered by DuckDB, now in preview, brings the speed and simplicity of DuckDB, the open-source analytical database, to Athena’s serverless, fully managed query service. Queries now run up to 2x faster and cost up to 50% less on large datasets compared to Athena version 3. Athena can spread a single query across many nodes, returning results in seconds on tens of terabytes of data. AI agents often run many exploratory queries before they answer a single question. With Athena powered  — AWS What's New / score: 70 (AthenaでDuckDBが利用可能になり高速化)</description>
-</item>
-<item>
-<title>[70] Cursorが「Grok Build」に ―パフォーマンスが向上、複数エージェントの並列管理が容易に</title>
-<link>https://gihyo.jp/article/2026/12/cursor-becomes-grok-build?utm_source=feed</link>
-<guid isPermaLink="true">https://gihyo.jp/article/2026/12/cursor-becomes-grok-build?utm_source=feed</guid>
-<pubDate>Tue, 01 Dec 2026 05:31:00 +0000</pubDate>
-<category>gihyo.jp</category>
-<description>SpaceXSIは2026年11月30日、コーディングエージェントCursorと同社のAIコーディング製品を統合し、「Grok Build」という名称で提供を開始した。 — gihyo.jp / score: 70 (CursorとGrok Buildの統合による機能強化)</description>
 </item>
 <item>
 <title>[65] 障害調査はなぜ迷子になるのか  ～仮説駆動の調査ループ、レイヤーごとの観るべき指標</title>
@@ -671,140 +655,156 @@
 <description>AWS Private Certificate Authority (AWS Private CA) announces the general availability of a service-affiliated operating mode for certificate authorities (CAs). A service-affiliated CA is a private CA in your account that only a single AWS service can request certificates from, and only for the resources that the CA is associated with. At launch, you can use a service-affiliated CA with AWS IAM for agents, now in preview, to issue short-lived X.509 credentials to your workloads from a CA that you — AWS What's New / score: 55 (AWS Private CAの運用モードが一般提供開始)</description>
 </item>
 <item>
-<title>[50] ソフトバンク、Apple Watch 12が3.8万円オフ</title>
-<link>https://iphone-mania.jp/carrier-610096/</link>
-<guid isPermaLink="true">https://iphone-mania.jp/carrier-610096/</guid>
-<pubDate>Tue, 15 Dec 2026 04:04:56 +0000</pubDate>
+<title>[50] かつてないリアリズムとディテールを実現した次世代バーチャル・オルガン、IK Multimedia「Hammond B-3X」が70％OFF！</title>
+<link>https://computermusic.jp/2026/12/hammond-b-3x-2/</link>
+<guid isPermaLink="true">https://computermusic.jp/2026/12/hammond-b-3x-2/</guid>
+<pubDate>Tue, 15 Dec 2026 06:01:12 +0000</pubDate>
+<category>Computer Music Japan</category>
+<description>かつてないリアリズムとディテールを実現した次世代バーチャル・オルガン、IK Multimedia「Hammond B-3X」が70％OFFとなっています。 Hammond B-3Xは、現在96%OFFとなっているTota... The post かつてないリアリズムとディテールを実現した次世代バーチャル・オルガン、IK Multimedia「Hammond B-3X」が70％OFF！ first appeared on Computer Music Japan . — Computer Music Japan / score: 50 ()</description>
+</item>
+<item>
+<title>[50] 「今後10年以内にAIが全人類を殺す確率は10％を超えるのか？」という疑問にAnthropicのダリオ・アモデイCEOが回答</title>
+<link>https://gigazine.net/news/20261215-anthropic-ceo-dario-amodei-interview/</link>
+<guid isPermaLink="true">https://gigazine.net/news/20261215-anthropic-ceo-dario-amodei-interview/</guid>
+<pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
+<category>GIGAZINE</category>
+<description>Anthropicのダリオ・アモデイCEOが、CBS Newsの看板番組である「60 Minutes」に出演しインタビューに応じました。インタビューの中でアモデイCEOは、「今後10年以内にAIが全人類を殺す確率」や「従来のテクノロジー業界がAIに対して抱いている誤解」などについて語っています。 続きを読む... — GIGAZINE / score: 50 ()</description>
+</item>
+<item>
+<title>[50] Azure環境を自由に使ってもらいたい ― 3つのガバナンスと具体的な制御方法</title>
+<link>https://ascii.jp/elem/000/004/460/4460488/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/460/4460488/?rss</guid>
+<pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
+<category>ASCII.jp</category>
+<description>Amazon S3が2006年に登場してから20年が経過し、多くの企業にクラウドが浸透してきました。本記事ではAzureでのガードレールの整備方法、つまりガバナンス制御の方法を紹介します。 — ASCII.jp / score: 50 ()</description>
+</item>
+<item>
+<title>[50] 電気不要な種まきロボットが爆誕。動力は「カイワレの芽」</title>
+<link>https://www.gizmodo.jp/article/plant_powered_seed_sowing_robot/</link>
+<guid isPermaLink="true">https://www.gizmodo.jp/article/plant_powered_seed_sowing_robot/</guid>
+<pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
+<category>ギズモード・ジャパン</category>
+<description>電気通信大学の新竹純准教授らの研究グループが、2026年10月に学術誌で発表したカイワレの芽を動力源とする環境共生型植物ロボットは、30日間で約24cmを自力で移動し、荒廃地の植生回復や緑化への応用が想定されている。 — ギズモード・ジャパン / score: 50 ()</description>
+</item>
+<item>
+<title>[50] LINEMO「大週穫祭」第2弾、30GBが最大2カ月0円</title>
+<link>https://iphone-mania.jp/carrier-610102/</link>
+<guid isPermaLink="true">https://iphone-mania.jp/carrier-610102/</guid>
+<pubDate>Tue, 15 Dec 2026 05:58:58 +0000</pubDate>
 <category>iPhone Mania</category>
-<description>ソフトバンクは、公式オンラインショップでApple Watch Series 12（GPS + Cellularモデル）を一律38,496円割り引く「オンラインショップ割 for Watch」を実施しています。期間は12 […] — iPhone Mania / score: 50 ()</description>
+<description>ソフトバンクは12月14日、オンライン専用ブランド「LINEMO（ラインモ）」で開催中の5周年キャンペーン「LINEMO5周年大週穫祭」について、12月実施分の第2弾を開始しました。月間データ容量30GBの「LINEMO […] — iPhone Mania / score: 50 ()</description>
 </item>
 <item>
-<title>[50] 6,000種類のインストゥルメントをバランスよく収録した総合マルチ音源、IK Multimedia「SampleTank 4」が85%OFF！</title>
-<link>https://computermusic.jp/2026/12/sampletank-4/</link>
-<guid isPermaLink="true">https://computermusic.jp/2026/12/sampletank-4/</guid>
-<pubDate>Tue, 15 Dec 2026 04:01:50 +0000</pubDate>
+<title>[50] でっか！ ココイチに肉厚「大きいとんかつ」登場！ 衣サクサク、数量限定</title>
+<link>https://ascii.jp/elem/000/004/460/4460915/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/460/4460915/?rss</guid>
+<pubDate>Tue, 15 Dec 2026 05:50:00 +0000</pubDate>
+<category>ASCII.jp</category>
+<description>カレーハウスCoCo壱番屋は12月17日に数量限定で「手仕込大きいとん勝つカレー」（1837円）を販売します。いつもの「手仕込とんかつ」が大きくなった！ — ASCII.jp / score: 50 ()</description>
+</item>
+<item>
+<title>[50] 次期Windows 11/ServerはレガシーBIOSで起動不能 ～UEFIが必須に／2027年1月上旬のWindows Insiderビルドから、第1世代「Hyper-V」仮想マシンにも影響</title>
+<link>https://forest.watch.impress.co.jp/docs/news/2164852.html</link>
+<guid isPermaLink="true">https://forest.watch.impress.co.jp/docs/news/2164852.html</guid>
+<pubDate>Tue, 15 Dec 2026 05:46:00 +0000</pubDate>
+<category>窓の杜</category>
+<description>次期Windows 11およびWindows Serverで、レガシーBIOS（Legacy BIOS）による起動（PC/AT）が廃止されるとのこと。UEFIが必須となる。米Microsoftは12月12日（現地時間）、自社のサポートサイトで明らかにした。 — 窓の杜 / score: 50 ()</description>
+</item>
+<item>
+<title>[50] PRS Custom 24 Artistギターの豊かで洗練されたトーンを実現する、Ample Sound「Ample Guitar Peregrine Falcon」が20%OFF！</title>
+<link>https://computermusic.jp/2026/12/ample-sound-ample-guitar-peregrine-falcon/</link>
+<guid isPermaLink="true">https://computermusic.jp/2026/12/ample-sound-ample-guitar-peregrine-falcon/</guid>
+<pubDate>Tue, 15 Dec 2026 05:36:54 +0000</pubDate>
 <category>Computer Music Japan</category>
-<description>6,000種類のインストゥルメントをバランスよく収録した総合マルチ音源、IK Multimedia「SampleTank 4」が85%OFFとなっています。 SampleTank 4 MAXが、現在96%OFFとなってい... The post 6,000種類のインストゥルメントをバランスよく収録した総合マルチ音源、IK Multimedia「SampleTank 4」が85%OFF！ first appeared on Computer Music Japan . — Computer Music Japan / score: 50 ()</description>
+<description>PRS Custom 24 Artistギターの豊かで洗練されたトーンを実現する、Ample Sound「Ample Guitar Peregrine Falcon」が20%OFFとなっています。 AMPLE SOUND... The post PRS Custom 24 Artistギターの豊かで洗練されたトーンを実現する、Ample Sound「Ample Guitar Peregrine Falcon」が20%OFF！ first appeared on Computer Music Japan . — Computer Music Japan / score: 50 ()</description>
 </item>
 <item>
-<title>[50] 日本にもきてた！ ネットフリックスに月額590円のゲストメンバー機能追加</title>
-<link>https://www.gizmodo.jp/article/netflix-japan-extra-member/</link>
-<guid isPermaLink="true">https://www.gizmodo.jp/article/netflix-japan-extra-member/</guid>
-<pubDate>Tue, 15 Dec 2026 04:00:00 +0000</pubDate>
+<title>[50] ケーブルを「必要最低限」にできる方法があった！</title>
+<link>https://www.gizmodo.jp/article/2612-treedix-usb-cable-tester/</link>
+<guid isPermaLink="true">https://www.gizmodo.jp/article/2612-treedix-usb-cable-tester/</guid>
+<pubDate>Tue, 15 Dec 2026 05:35:00 +0000</pubDate>
 <category>ギズモード・ジャパン</category>
-<description>Netflixに、同居していない人を1人月額590円でゲストメンバーに追加できる機能がやってきた！ 対象プランや合計料金、招待の手順を紹介します。 — ギズモード・ジャパン / score: 50 ()</description>
+<description>TreedixのUSBケーブルテスターは、ケーブルのスペックをわかりやすく表示してくれるアイテム。増えすぎたケーブルの断捨離などに大活躍します。使ってみた感想をお届けします。 — ギズモード・ジャパン / score: 50 ()</description>
 </item>
 <item>
-<title>[50] ロジクールのクラウド障害によりテレビのリモコンが数日間使用不能に</title>
-<link>https://gigazine.net/news/20261215-logitech-harmony-down/</link>
-<guid isPermaLink="true">https://gigazine.net/news/20261215-logitech-harmony-down/</guid>
-<pubDate>Tue, 15 Dec 2026 03:49:00 +0000</pubDate>
-<category>GIGAZINE</category>
-<description>ロジクールが展開するスマートリモコンのクラウドサービス「Logitech Harmony」が障害に見舞われ、多くのユーザーが家電を操作できなくなったことが分かりました。 続きを読む... — GIGAZINE / score: 50 ()</description>
-</item>
-<item>
-<title>[50] ローファイなクラッシュサウンドからアナログの温かみまで幅広い音作りを実現するディストーション・デザイナー、Heavyocity「FURY」が67%OFF！</title>
-<link>https://computermusic.jp/2026/12/fury/</link>
-<guid isPermaLink="true">https://computermusic.jp/2026/12/fury/</guid>
-<pubDate>Tue, 15 Dec 2026 03:46:05 +0000</pubDate>
-<category>Computer Music Japan</category>
-<description>ローファイなクラッシュサウンドからアナログの温かみまで幅広い音作りを実現するディストーション・デザイナー、Heavyocity「FURY」が67%OFFとなっています。 Punish、Punsih Liteユーザーにはク... The post ローファイなクラッシュサウンドからアナログの温かみまで幅広い音作りを実現するディストーション・デザイナー、Heavyocity「FURY」が67%OFF！ first appeared on Computer Music Japan . — Computer Music Japan / score: 50 ()</description>
-</item>
-<item>
-<title>[50] AI時代のマネジメントにある“モヤモヤ”を解く　識者6名が「PROGRESS Leaders Festival 2026」で熱く議論</title>
-<link>https://ascii.jp/elem/000/004/460/4460790/?rss</link>
-<guid isPermaLink="true">https://ascii.jp/elem/000/004/460/4460790/?rss</guid>
-<pubDate>Tue, 15 Dec 2026 03:45:00 +0000</pubDate>
+<title>[50] 【日本初】工事現場の騒音・振動データにおける「透明性・真正性・説明責任」を完全担保。特許群に新特許を積み増し「ブロックチェーン×PQC×QKD」対応を強化、国土交通省「NETIS」へ登録申請</title>
+<link>https://ascii.jp/elem/000/004/461/4461156/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461156/?rss</guid>
+<pubDate>Tue, 15 Dec 2026 05:31:04 +0000</pubDate>
 <category>ASCII.jp</category>
-<description>実務をこなしながらチームの進捗も追う。プレイングマネージャーは、マネージャーでありながら、なぜ実務を手放せないのか？ AIはマネジメント解決の鍵になるのか？ ヌーラボのオンラインイベント「PROGRESS Leaders Festival by Backlog 2026」では、「プレイングマネージャー」「会議」「AI」の課題が議論された。 — ASCII.jp / score: 50 ()</description>
+<description>【日本初】工事現場の騒音・振動データにおける「透明性・真正性・説明責任」を完全担保。特許群に新特許を積み増し「ブロックチェーン×PQC×QKD」対応を強化、国土交通省「NETIS」へ登録申請 — ASCII.jp / score: 50 ()</description>
 </item>
 <item>
-<title>[50] 味噌バターコーンに8種の野菜も！ トナリの冬限定タンメンがうまそすぎ</title>
-<link>https://ascii.jp/elem/000/004/460/4460725/?rss</link>
-<guid isPermaLink="true">https://ascii.jp/elem/000/004/460/4460725/?rss</guid>
-<pubDate>Tue, 15 Dec 2026 03:45:00 +0000</pubDate>
-<category>ASCII.jp</category>
-<description>タンメン専門店「タンメン トナリ」にて、12月16日より「味噌バターコーンタンメン」（990円）を販売します。コーンたっぷり、これは間違いない！ — ASCII.jp / score: 50 ()</description>
-</item>
-<item>
-<title>[50] Kindleストアで「インプレスグループ年末年始大感謝祭 第1弾」開催中——IT関連本やデザイン本などが999円均一に</title>
-<link>https://taisy0.com/2026/12/15/231713.html</link>
-<guid isPermaLink="true">https://taisy0.com/2026/12/15/231713.html</guid>
-<pubDate>Tue, 15 Dec 2026 03:36:12 +0000</pubDate>
+<title>[50] Anker、ノートPC向け新型充電器｢Anker Laptop Charger Pro｣を今月下旬以降に発売へ——バッテリー寿命を最大40％延ばすことが可能</title>
+<link>https://taisy0.com/2026/12/15/231716.html</link>
+<guid isPermaLink="true">https://taisy0.com/2026/12/15/231716.html</guid>
+<pubDate>Tue, 15 Dec 2026 05:30:03 +0000</pubDate>
 <category>気になる、記になる…</category>
-<description>現在、AmazonのKindleストアにおいて、「インプレスグループ年末年始大感謝祭 第1弾」が開催中。 本セールは、インプレスグループの対象のKindle本が999円均一で販売されています。 対象のタイトル数は314冊 […] — 気になる、記になる… / score: 50 ()</description>
+<description>Ankerが、ノートPC向けの新型USB充電器「Anker Laptop Charger Pro」を国内では12月下旬以降に発売することを案内しています。 「Anker Laptop Charger Pro」は米国では今 […] — 気になる、記になる… / score: 50 ()</description>
 </item>
 <item>
-<title>[50] エレクトロニック系音楽制作に特化したエレキギター音源、Native Instruments「Session Guitarist – Electric Neon Essentials」が50%OFF！</title>
-<link>https://computermusic.jp/2026/12/session-guitarist-electric-neon-essentials-2/</link>
-<guid isPermaLink="true">https://computermusic.jp/2026/12/session-guitarist-electric-neon-essentials-2/</guid>
-<pubDate>Tue, 15 Dec 2026 03:31:45 +0000</pubDate>
-<category>Computer Music Japan</category>
-<description>エレクトロニック系音楽制作に特化したエレキギター音源、Native Instruments「Session Guitarist – Electric Neon Essentials」が50%OFFとなっていま... The post エレクトロニック系音楽制作に特化したエレキギター音源、Native Instruments「Session Guitarist – Electric Neon Essentials」が50%OFF！ first appeared on Computer Music Japan . — Computer Music Japan / score: 50 ()</description>
+<title>[50] AI根本原因分析がモデル推論からコンテキストエンジニアリングにシフト</title>
+<link>https://www.infoq.com/jp/news/2026/12/ai-rca-context-engineering/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</link>
+<guid isPermaLink="true">https://www.infoq.com/jp/news/2026/12/ai-rca-context-engineering/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</guid>
+<pubDate>Tue, 15 Dec 2026 05:30:00 +0000</pubDate>
+<category>InfoQ Japan</category>
+<description>オブザーバビリティエンジニアの間で大規模言語モデルの推論能力は、もはやAI支援による根本原因分析のボトルネックではなく、現在より困難な課題は、どのデータをモデルに供給するかを決定するパイプラインにあるという見方が広がっている。 By Mark Silvester Translated by 杉村 博章 — InfoQ Japan / score: 50 ()</description>
 </item>
 <item>
-<title>[50] ヤフオク、出品取り消し手数料を値上げ　最高入札価格の10％に</title>
-<link>https://ascii.jp/elem/000/004/461/4461026/?rss</link>
-<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461026/?rss</guid>
-<pubDate>Tue, 15 Dec 2026 03:30:00 +0000</pubDate>
+<title>[50] Googleカレンダー、会議室をフロアや管理者登録の設備で絞り込み・検索可能に</title>
+<link>https://codezine.jp/article/detail/30688</link>
+<guid isPermaLink="true">https://codezine.jp/article/detail/30688</guid>
+<pubDate>Tue, 15 Dec 2026 05:30:00 +0000</pubDate>
+<category>CodeZine</category>
+<description> — CodeZine / score: 50 ()</description>
+</item>
+<item>
+<title>[50] XAION DATA、企業・人物データと商談データをAIから直接活用できる「XAION Sales MCP機能」を提供開始。営業現場に、AI Nativeな環境を。</title>
+<link>https://ascii.jp/elem/000/004/461/4461158/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461158/?rss</guid>
+<pubDate>Tue, 15 Dec 2026 05:30:00 +0000</pubDate>
 <category>ASCII.jp</category>
-<description>LINEヤフーは12月15日、Yahoo!オークション（ヤフオク）における「出品取消システム利用料」の値上げを改めて案内した。 — ASCII.jp / score: 50 ()</description>
+<description>XAION DATA、企業・人物データと商談データをAIから直接活用できる「XAION Sales MCP機能」を提供開始。営業現場に、AI Nativeな環境を。 — ASCII.jp / score: 50 ()</description>
 </item>
 <item>
-<title>[50] 【GPS10】12月19日はアキバで謎を解け！ PCショップを巡る無料イベント「アキバクエストウォーク」開催</title>
-<link>https://ascii.jp/elem/000/004/460/4460686/?rss</link>
-<guid isPermaLink="true">https://ascii.jp/elem/000/004/460/4460686/?rss</guid>
-<pubDate>Tue, 15 Dec 2026 03:30:00 +0000</pubDate>
+<title>[50] TRUSTART、東京23区の土地所有者を登記データで分析。</title>
+<link>https://ascii.jp/elem/000/004/461/4461157/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461157/?rss</guid>
+<pubDate>Tue, 15 Dec 2026 05:30:00 +0000</pubDate>
 <category>ASCII.jp</category>
-<description>12月19日（土）、秋葉原のPCパーツショップを巡りながらキーワードを集める謎解きイベント「謎解き アキバクエストウォーク」を実施いたします。 — ASCII.jp / score: 50 ()</description>
+<description>TRUSTART、東京23区の土地所有者を登記データで分析。 — ASCII.jp / score: 50 ()</description>
 </item>
 <item>
-<title>[50] 車の事故が減るかも。路面状況にあわせ“事前”にシャシー制御する「AIロードセンス」</title>
-<link>https://www.gizmodo.jp/article/ai-road-sense_chassis-control/</link>
-<guid isPermaLink="true">https://www.gizmodo.jp/article/ai-road-sense_chassis-control/</guid>
-<pubDate>Tue, 15 Dec 2026 03:30:00 +0000</pubDate>
-<category>ギズモード・ジャパン</category>
-<description>独ZF社が開発したAIロードセンスは、カメラやセンサーのデータから路面状況をAIが解析し、0.001秒単位でシャシー制御を事前に最適化するシステムで、中国のチェリー・ジャガーランドローバー製「フリーランダー8」への搭載が発表された。 — ギズモード・ジャパン / score: 50 ()</description>
+<title>[50] ビデオカードの冷却ファン、工具なしで外せたらめちゃくちゃ楽じゃないですか？</title>
+<link>https://ascii.jp/elem/000/004/459/4459926/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/459/4459926/?rss</guid>
+<pubDate>Tue, 15 Dec 2026 05:30:00 +0000</pubDate>
+<category>ASCII.jp</category>
+<description>この記事では、展示する自作PCパーツの中から、冷却ファンを簡単に取り外せるユニークなグラフィックボード「XFX Mercury AMD Radeon RX 9070XT OC Magnetic Air Edition with RGB 16GB GDDR6」をご紹介します。 — ASCII.jp / score: 50 ()</description>
 </item>
 <item>
-<title>[50] CPUだけで文字起こしできるAIモデル「Kanaria v1.0」を東大発ベンチャーのParakeetが公開したので使ってみた</title>
-<link>https://gigazine.net/news/20261215-parakeet-kanaria-asr-transcribe/</link>
-<guid isPermaLink="true">https://gigazine.net/news/20261215-parakeet-kanaria-asr-transcribe/</guid>
-<pubDate>Tue, 15 Dec 2026 03:22:00 +0000</pubDate>
+<title>[50] 【肉3倍】すき家の「メガ霜降り和牛丼」がすごいことに！ お値段2980円</title>
+<link>https://ascii.jp/elem/000/004/461/4461148/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461148/?rss</guid>
+<pubDate>Tue, 15 Dec 2026 05:15:00 +0000</pubDate>
+<category>ASCII.jp</category>
+<description>牛丼チェーン「すき家」は、「黒毛和牛 霜降り和牛丼」を12月22日9時から数量限定で発売します。肉が3倍の「メガ」はなんと約3000円！ わお！ — ASCII.jp / score: 50 ()</description>
+</item>
+<item>
+<title>[50] 【わずか0.08mmの極薄ヒーター】着膨れしにくい「HVACスリムヒーターベスト」発売。極めて燃えにくい半固体バッテリー2台付き。速暖×極薄×半固体。この冬の防寒対策に。｜株式会社メイカーズ</title>
+<link>https://ascii.jp/elem/000/004/461/4461160/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461160/?rss</guid>
+<pubDate>Tue, 15 Dec 2026 05:10:01 +0000</pubDate>
+<category>ASCII.jp</category>
+<description>【わずか0.08mmの極薄ヒーター】着膨れしにくい「HVACスリムヒーターベスト」発売。極めて燃えにくい半固体バッテリー2台付き。速暖×極薄×半固体。この冬の防寒対策に。｜株式会社メイカーズ — ASCII.jp / score: 50 ()</description>
+</item>
+<item>
+<title>[50] 性的搾取や虐待・感情的依存・強迫的な利用など「AIによる10個の子どもへのリスクおよび害」を国連の科学パネルが特定</title>
+<link>https://gigazine.net/news/20261215-un-ai-harming-childrens-rights-safety/</link>
+<guid isPermaLink="true">https://gigazine.net/news/20261215-un-ai-harming-childrens-rights-safety/</guid>
+<pubDate>Tue, 15 Dec 2026 05:10:00 +0000</pubDate>
 <category>GIGAZINE</category>
-<description>東京大学発のベンチャー企業であるParakeetが文字起こしAI「Kanaria v1.0」を公開しました。比較的小型なモデルで、高性能GPUを搭載していないPCでもCPUだけで高速な文字起こしが可能です。 続きを読む... — GIGAZINE / score: 50 ()</description>
-</item>
-<item>
-<title>[50] これこそが真の“AIパソコン”でしょ！　OpenAIの新機能「Skydive」がコンピューターの使い方を根本から変えそう</title>
-<link>https://ascii.jp/elem/000/004/461/4461027/?rss</link>
-<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461027/?rss</guid>
-<pubDate>Tue, 15 Dec 2026 03:20:00 +0000</pubDate>
-<category>ASCII.jp</category>
-<description>OpenAIは12月14日（米国時間）、ChatGPTの新機能「Skydive」を発表した。Mac向けのChatGPTデスクトップアプリで、ProおよびBusiness Premiumユーザーへの提供を順次開始している。 — ASCII.jp / score: 50 ()</description>
-</item>
-<item>
-<title>[50] 焼肉食べ放題が1099円！ 80分間、唐揚げだって食べ放題！ クリスマスまでの特別ランチが激アツ</title>
-<link>https://ascii.jp/elem/000/004/460/4460784/?rss</link>
-<guid isPermaLink="true">https://ascii.jp/elem/000/004/460/4460784/?rss</guid>
-<pubDate>Tue, 15 Dec 2026 03:20:00 +0000</pubDate>
-<category>ASCII.jp</category>
-<description>じゅうじゅうカルビが12月25日まで「歳末大感謝祭」を開催。999円のランチ食べ放題コースや、アプリ会員限定のランチ・アルコール割引クーポンが登場します。肉は鶏だけど食べ放題でこのお値段 — ASCII.jp / score: 50 ()</description>
-</item>
-<item>
-<title>[50] Belkin、MagSafe/Qi2 25W対応 &amp; 冷却ファン内蔵の車載ワイヤレス充電器｢UltraCharge Qi2 25W ワイヤレス車載充電器｣を発売</title>
-<link>https://taisy0.com/2026/12/15/231707.html</link>
-<guid isPermaLink="true">https://taisy0.com/2026/12/15/231707.html</guid>
-<pubDate>Tue, 15 Dec 2026 03:19:01 +0000</pubDate>
-<category>気になる、記になる…</category>
-<description>本日、Belkinが、MagSafe/Qi2に対応した「UltraCharge Qi2 25W ワイヤレス車載充電器」を発売しました。 「UltraCharge Qi2 25W ワイヤレス車載充電器」は、Qi2 25Wに […] — 気になる、記になる… / score: 50 ()</description>
-</item>
-<item>
-<title>[50] スライダーを上げるだけ！音楽性を保ったまま音圧を上げるラウドネスマキシマイザー、DOTEC-AUDIO「DeeMax」が60%OFF！</title>
-<link>https://computermusic.jp/2026/12/dotec-audio-deemax/</link>
-<guid isPermaLink="true">https://computermusic.jp/2026/12/dotec-audio-deemax/</guid>
-<pubDate>Tue, 15 Dec 2026 03:16:20 +0000</pubDate>
-<category>Computer Music Japan</category>
-<description>音楽性を保ったまま音圧を上げるラウドネスマキシマイザー、DOTEC-AUDIO「DeeMax」が60%OFFとなっています。 DOTEC-AUDIOでは、ブラックフライデーセールを開催中です。合わせてチェックしてみてくだ... The post スライダーを上げるだけ！音楽性を保ったまま音圧を上げるラウドネスマキシマイザー、DOTEC-AUDIO「DeeMax」が60%OFF！ first appeared on Computer Music Japan . — Computer Music Japan / score: 50 ()</description>
+<description>国連の「AIに関する独立国際科学パネル」が2026年12月14日、「The Impact of AI on Children’s Rights and Safety(AIが子どもの権利と安全に及ぼす影響)」と題したレポートを公開しました。研究者らはレポートの中で、AIが子どもの権利と安全を脅かしていると警告しています。 続きを読む... — GIGAZINE / score: 50 ()</description>
 </item>
 </channel>
 </rss>
