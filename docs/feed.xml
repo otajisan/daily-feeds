@@ -4,8 +4,32 @@
 <title>daily-feeds</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Wed, 16 Dec 2026 18:08:12 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 20:06:29 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1</title>
+<link>https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/</link>
+<guid isPermaLink="true">https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/</guid>
+<pubDate>Wed, 16 Dec 2026 20:03:38 +0000</pubDate>
+<category>Google DeepMind</category>
+<description> — Google DeepMind / score: 50 ()</description>
+</item>
+<item>
+<title>Closing the loop from AI insights to action with one semantic model</title>
+<link>https://cloud.google.com/blog/products/data-analytics/one-semantic-model-for-insights-and-actions/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/one-semantic-model-for-insights-and-actions/</guid>
+<pubDate>Wed, 16 Dec 2026 18:30:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>Many enterprises are ready to move beyond having AI answer questions to actually helping run the business. Yet the hardest part is still unsolved: taking an insight from an AI agent and using it to safely change live business systems. If you ask an AI agent today why deliveries slipped in the Midwest or why refund volume spiked overnight, it’ll give you a clear answer in seconds — but that commentary is where it stops. Once an agent flags a delayed shipment, a pricing mistake, or a customer who’ — Google Cloud Blog / score: 50 ()</description>
+</item>
+<item>
+<title>Amazon EC2 M8a instances now available in the Europe (Stockholm) Region</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-stockholm/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-stockholm/</guid>
+<pubDate>Wed, 16 Dec 2026 17:58:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Starting today, general-purpose Amazon EC2 M8a instances are available in the AWS Europe (Stockholm) Region. M8a instances are powered by 5th Gen AMD EPYC processors (formerly code named Turin) with a maximum frequency of 4.5 GHz, deliver up to 30% higher performance, and up to 19% better price-performance compared to M7a instances. M8a instances deliver 45% more memory bandwidth compared to M7a instances, making these instances ideal for even latency sensitive workloads. M8a instances deliver e — AWS What's New / score: 50 ()</description>
+</item>
 <item>
 <title>Amazon Connect Customer makes it easier to authenticate data requests in agentic CX designer</title>
 <link>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-agentic-cx-oauth/</link>
@@ -13,38 +37,6 @@
 <pubDate>Wed, 16 Dec 2026 17:13:00 +0000</pubDate>
 <category>AWS What's New</category>
 <description>Amazon Connect Customer now makes it easier to use OAuth 2.0 with data requests in agentic CX designer, so you can securely connect your customer experiences to business systems. Data requests in agentic CX designer allow you to retrieve information such as order status, account details, or claim information from these systems. With this launch, you can associate an OAuth data request with an external or MCP data request, enabling Connect Customer to handle authentication and reuse cached tokens — AWS What's New / score: 50 ()</description>
-</item>
-<item>
-<title>Introducing Schedule-Based Autoscaling and Latency Tiers in Dataflow Streaming</title>
-<link>https://cloud.google.com/blog/products/data-analytics/schedule-based-autoscaling-and-latency-tiers-in-dataflow/</link>
-<guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/schedule-based-autoscaling-and-latency-tiers-in-dataflow/</guid>
-<pubDate>Wed, 16 Dec 2026 17:00:00 +0000</pubDate>
-<category>Google Cloud Blog</category>
-<description>Black Friday and Cyber Monday just wrapped up. If your streaming pipelines hit scaling lag during the surge (or stayed over-provisioned all week to play it safe), there is a better way to handle your next major traffic peak. Running real-time streaming pipelines at scale often forces data engineering teams into a difficult tradeoff: laggy reactive scaling or expensive idle capacity. Traditionally, reactive autoscalers adjust worker capacity based on current CPU utilization, throughput, and backl — Google Cloud Blog / score: 50 ()</description>
-</item>
-<item>
-<title>Which ADK runtime control to choose and when</title>
-<link>https://cloud.google.com/blog/topics/developers-practitioners/which-adk-runtime-control-to-choose-and-when/</link>
-<guid isPermaLink="true">https://cloud.google.com/blog/topics/developers-practitioners/which-adk-runtime-control-to-choose-and-when/</guid>
-<pubDate>Wed, 16 Dec 2026 17:00:00 +0000</pubDate>
-<category>Google Cloud Blog</category>
-<description>Agents rarely fail in production because of an issue with the model. For businesses moving agents from pilot projects every day, retries can create real financial and operational problems. A single malformed tool call can generate unexpected inference bills, delayed responses for other users, or stall a production launch. Teams building with Gemini and Agent Development Kit (ADK) on Google Cloud can enforce those limits directly in application code instead. In this blog, we’ll share a cheat shee — Google Cloud Blog / score: 50 ()</description>
-</item>
-<item>
-<title>The best of Cyber Defense Summit 2026, now on demand</title>
-<link>https://cloud.google.com/blog/products/identity-security/the-best-of-cyber-defense-summit-2026-now-on-demand/</link>
-<guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/the-best-of-cyber-defense-summit-2026-now-on-demand/</guid>
-<pubDate>Wed, 16 Dec 2026 17:00:00 +0000</pubDate>
-<category>Google Cloud Blog</category>
-<description>Threat actors in 2026 built networks of agents that can automate scans and accelerate operations — and in some cases, even compromise systems in under six hours. To help defenders stay ahead of today’s threats, Google Cloud gathered security experts, practitioners, and government leaders at our annual Cyber Defense Summit in Washington, D.C., to candidly share observations, engage in strategic discussions on defense architectures, and participate in interactive labs. “Alerts are isolated signals — Google Cloud Blog / score: 50 ()</description>
-</item>
-<item>
-<title>How Moloco processes 1 trillion bid requests with Google Cloud’s borderless Lakehouse</title>
-<link>https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/</link>
-<guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/</guid>
-<pubDate>Wed, 16 Dec 2026 17:00:00 +0000</pubDate>
-<category>Google Cloud Blog</category>
-<description>Processing more than one trillion programmatic ad bid requests and six billion events every day forces hard engineering trade-offs between query speed, pipeline stability, and storage bills. When your data platform ingests tens of terabytes of telemetry an hour, storing every raw event in native data warehouse storage — or over-provisioning compute clusters just to survive memory spikes — quickly becomes cost-prohibitive. To solve this, AI-native performance advertising company Moloco re-archite — Google Cloud Blog / score: 50 ()</description>
 </item>
 <item>
 <title>Connect Gemini agents to any Oracle database with ADK, MCP, and A2UI</title>
@@ -55,12 +47,44 @@
 <description>Most AI demos assume your data sits neatly in one modern database behind one modern API. Anyone running production systems knows better. Enterprise records often span Oracle Autonomous AI Database , Exadata, Exascale, and Base Database Service on Oracle AI Database@Google Cloud . Many teams also run self-managed Oracle Database 19c on Compute Engine virtual machine (VM) instances. This post complements our Oracle AI World session, Autonomous agents: Gemini on Oracle databases with MCP. Here is t — Google Cloud Blog / score: 50 ()</description>
 </item>
 <item>
+<title>How Moloco processes 1 trillion bid requests with Google Cloud’s borderless Lakehouse</title>
+<link>https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/</guid>
+<pubDate>Wed, 16 Dec 2026 17:00:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>Processing more than one trillion programmatic ad bid requests and six billion events every day forces hard engineering trade-offs between query speed, pipeline stability, and storage bills. When your data platform ingests tens of terabytes of telemetry an hour, storing every raw event in native data warehouse storage — or over-provisioning compute clusters just to survive memory spikes — quickly becomes cost-prohibitive. To solve this, AI-native performance advertising company Moloco re-archite — Google Cloud Blog / score: 50 ()</description>
+</item>
+<item>
+<title>Introducing Schedule-Based Autoscaling and Latency Tiers in Dataflow Streaming</title>
+<link>https://cloud.google.com/blog/products/data-analytics/schedule-based-autoscaling-and-latency-tiers-in-dataflow/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/schedule-based-autoscaling-and-latency-tiers-in-dataflow/</guid>
+<pubDate>Wed, 16 Dec 2026 17:00:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>Black Friday and Cyber Monday just wrapped up. If your streaming pipelines hit scaling lag during the surge (or stayed over-provisioned all week to play it safe), there is a better way to handle your next major traffic peak. Running real-time streaming pipelines at scale often forces data engineering teams into a difficult tradeoff: laggy reactive scaling or expensive idle capacity. Traditionally, reactive autoscalers adjust worker capacity based on current CPU utilization, throughput, and backl — Google Cloud Blog / score: 50 ()</description>
+</item>
+<item>
 <title>Run Swarm and Orchestrator in Google Antigravity as a team</title>
 <link>https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team/</link>
 <guid isPermaLink="true">https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team/</guid>
 <pubDate>Wed, 16 Dec 2026 17:00:00 +0000</pubDate>
 <category>Google Cloud Blog</category>
 <description>When you catch wind of a new multi-agentic workflow to try, or a new frontier model like Gemini 4 Neon launches, there’s real pressure (and excitement) to test it on your own work. These models and workflows might light up new avenues for your work, but applying those avenues to your enterprise work is another challenge entirely. How, and where, can you run these new models or workflows without using up your team’s quota or triggering a security review? At Google Cloud, we believe developer team — Google Cloud Blog / score: 50 ()</description>
+</item>
+<item>
+<title>The best of Cyber Defense Summit 2026, now on demand</title>
+<link>https://cloud.google.com/blog/products/identity-security/the-best-of-cyber-defense-summit-2026-now-on-demand/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/the-best-of-cyber-defense-summit-2026-now-on-demand/</guid>
+<pubDate>Wed, 16 Dec 2026 17:00:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>Threat actors in 2026 built networks of agents that can automate scans and accelerate operations — and in some cases, even compromise systems in under six hours. To help defenders stay ahead of today’s threats, Google Cloud gathered security experts, practitioners, and government leaders at our annual Cyber Defense Summit in Washington, D.C., to candidly share observations, engage in strategic discussions on defense architectures, and participate in interactive labs. “Alerts are isolated signals — Google Cloud Blog / score: 50 ()</description>
+</item>
+<item>
+<title>Which ADK runtime control to choose and when</title>
+<link>https://cloud.google.com/blog/topics/developers-practitioners/which-adk-runtime-control-to-choose-and-when/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/topics/developers-practitioners/which-adk-runtime-control-to-choose-and-when/</guid>
+<pubDate>Wed, 16 Dec 2026 17:00:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>Agents rarely fail in production because of an issue with the model. For businesses moving agents from pilot projects every day, retries can create real financial and operational problems. A single malformed tool call can generate unexpected inference bills, delayed responses for other users, or stall a production launch. Teams building with Gemini and Agent Development Kit (ADK) on Google Cloud can enforce those limits directly in application code instead. In this blog, we’ll share a cheat shee — Google Cloud Blog / score: 50 ()</description>
 </item>
 <item>
 <title>Advancing frontier cyber defense with Gemini Titanium</title>
@@ -455,14 +479,6 @@
 <description>今回の記事ですが、当初は「AIエージェント時代にデータサイエンティストはいかにして生き延びるべきか」みたいな総花的なテーマにしようかと考えていました。ところが、 AIエージェント時代において「〇〇（専門的な職種）は失業する・しない」という大雑把な議論はもはや意味をなさない気がしているので、今後は「俺は... — はてなブックマーク テクノロジー / score: 50 ()</description>
 </item>
 <item>
-<title>AIがコードを書く時代の「品質」とソフトウェアエンジニアのこれから——Pi開発者の動画を見て考えたこと</title>
-<link>https://zenn.dev/adwd/articles/a8f2533d6ddfc4</link>
-<guid isPermaLink="true">https://zenn.dev/adwd/articles/a8f2533d6ddfc4</guid>
-<pubDate>Wed, 16 Dec 2026 10:04:24 +0000</pubDate>
-<category>Zenn トレンド</category>
-<description>コーディングエージェントPiの開発に関わるArmin RonacherとMario Zechnerの2つの動画を見てGemini 4 Neonと壁打ちしながら書いた記事です。 Armin Ronacher（Earendil）によるAI Engineerでの単独登壇（約20分）。エージェントで量産する「ソフトウェア工場」の前に高品質なソフトウェアを作る「工房」を整えるべきだと語る。 Matt Pocockのチャンネルでのライブ対談（約46分）でArmin RonacherとMario Zechnerが出演。AIエージェントを使った品質管理や検証の限界、エンジニアの存在意義を議論している。 ... — Zenn トレンド / score: 50 ()</description>
-</item>
-<item>
 <title>Anker、iPhone18 Pro用高耐久ケースとガラスフィルム発売〜20%オフ</title>
 <link>https://iphone-mania.jp/iphone18-610261/</link>
 <guid isPermaLink="true">https://iphone-mania.jp/iphone18-610261/</guid>
@@ -789,22 +805,6 @@
 <pubDate>Wed, 16 Dec 2026 08:15:00 +0000</pubDate>
 <category>CodeZine</category>
 <description> — CodeZine / score: 50 ()</description>
-</item>
-<item>
-<title>自宅の給湯器が「AIデータセンター」に　GPUの排熱で湯を沸かす新モデルが登場（CNET Japan） - Yahoo!ニュース</title>
-<link>https://news.yahoo.co.jp/articles/180af063260d2289679693e78a3fe4cf1f6271d4</link>
-<guid isPermaLink="true">https://news.yahoo.co.jp/articles/180af063260d2289679693e78a3fe4cf1f6271d4</guid>
-<pubDate>Wed, 16 Dec 2026 08:13:42 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>Superheat I2C給湯器はコンピューターの排熱を利用して家庭用の湯を温める。提供：Superheat（CNET Japan） 米国では2026年、自宅の近くにデータセンターができるのを歓迎しない人が多いことがはっきりした。では、いっそ自宅の地下室や給湯器置き場ならどうだろう。 【全画像を見る】自宅の給湯器が「AIデータセンター... — はてなブックマーク テクノロジー / score: 50 ()</description>
-</item>
-<item>
-<title>イタリアンソーセージ風謎肉が入った「カップヌードル ドミノ・ピザ チリトマト」試食レビュー</title>
-<link>https://gigazine.net/news/20261216-cupnoodle-dominos/</link>
-<guid isPermaLink="true">https://gigazine.net/news/20261216-cupnoodle-dominos/</guid>
-<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
-<category>GIGAZINE</category>
-<description>カップヌードル チリトマトヌードルとドミノ・ピザがコラボしたカップ麺「カップヌードル ドミノ・ピザ チリトマト」が2026年12月14日に登場しました。イタリアンソーセージ風謎肉や焙煎チーズパウダーによってドミノ・ピザの看板メニューであるドミノ・デラックスの味を表現しているとのこと。どんな味に仕上がっているのか気になったので実際に買って食べてみました。 続きを読む... — GIGAZINE / score: 50 ()</description>
 </item>
 </channel>
 </rss>
