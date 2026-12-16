@@ -4,32 +4,8 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Wed, 16 Dec 2026 16:06:50 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 18:08:12 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
-<item>
-<title>[90] Introducing Gemini 4 Live and Gemini 4 Live Translate</title>
-<link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/</link>
-<guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/</guid>
-<pubDate>Wed, 02 Dec 2026 17:00:00 +0000</pubDate>
-<category>Gemini (Google Blog)</category>
-<description>Gemini 4 Live and Gemini 4 Live Translate bring faster audio and live translation, 2,000+ voices, proactive video, and intelligent eyewear. — Gemini (Google Blog) / score: 90 (Gemini 4 Liveの音声と翻訳機能の紹介)</description>
-</item>
-<item>
-<title>[88] Next.js 16.5</title>
-<link>https://nextjs.org/blog/next-16-5</link>
-<guid isPermaLink="true">https://nextjs.org/blog/next-16-5</guid>
-<pubDate>Wed, 02 Dec 2026 18:00:00 +0000</pubDate>
-<category>Next.js Blog</category>
-<description>Next.js 16.5 brings faster Turbopack builds, cross-deployment caching, Go Route Handlers, and more. — Next.js Blog / score: 88 (主要フレームワークNext.js 16.5のリリース)</description>
-</item>
-<item>
-<title>[85] Native Languages in Next.js</title>
-<link>https://nextjs.org/blog/native-languages-in-nextjs</link>
-<guid isPermaLink="true">https://nextjs.org/blog/native-languages-in-nextjs</guid>
-<pubDate>Wed, 02 Dec 2026 18:00:01 +0000</pubDate>
-<category>Next.js Blog</category>
-<description>Next.js 16.5 introduces experimental Go support with route.go, alongside the first phase of rewriting the next start server in Go. — Next.js Blog / score: 85 (Next.js 16.5でのGo言語サポート実験)</description>
-</item>
 <item>
 <title>[80] Introducing mid-conversation instructions in the Gemini API</title>
 <link>https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/</link>
@@ -45,14 +21,6 @@
 <pubDate>Thu, 03 Dec 2026 03:08:00 +0000</pubDate>
 <category>gihyo.jp</category>
 <description>Googleは2026年12月2日、リアルタイムの音声対話向けモデル「Gemini 4 Live」と音声翻訳モデル「Gemini 4 Live Translate」を発表した。 — gihyo.jp / score: 80 (Googleによるリアルタイム音声対話の新モデル発表)</description>
-</item>
-<item>
-<title>[80] AWS helps agents do more with your data</title>
-<link>https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/</link>
-<guid isPermaLink="true">https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/</guid>
-<pubDate>Wed, 02 Dec 2026 16:31:02 +0000</pubDate>
-<category>AWS News Blog</category>
-<description>New AWS innovations, including Amazon Athena powered by DuckDB, Aurora PostgreSQL integration with S3 Tables, new Aurora capabilities and AWS Context, help AI agents explore business data economically, accurately and at scale. — AWS News Blog / score: 80 (AIエージェントのデータ活用を支援する新機能群)</description>
 </item>
 <item>
 <title>[75] [AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!</title>
@@ -160,11 +128,11 @@
 </item>
 <item>
 <title>[60] Claude Platform release notes — December 16, 2026</title>
-<link>https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-advisor-call-spans</link>
-<guid isPermaLink="true">https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-advisor-call-spans</guid>
+<link>https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-out-of-beta</link>
+<guid isPermaLink="true">https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-out-of-beta</guid>
 <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
 <category>Claude リリースノート</category>
-<description>API tracing now covers the advisor tool ’s calls to its model. Each call has an anthropic.model_request span with the advisor’s model and token usage. — Claude リリースノート / score: 60 (Claudeプラットフォームのベータ機能リリースノート)</description>
+<description>OpenTelemetry export is out of beta, and the telemetry destinations API no longer requires the telemetry-destinations-2026-08-11 beta header. See Migrate from the beta . — Claude リリースノート / score: 60 (Claudeプラットフォームのベータ機能リリースノート)</description>
 </item>
 <item>
 <title>[60] Python 3.15で追加されたイミュータブルな辞書frozendictの紹介</title>
@@ -231,6 +199,62 @@
 <description>This article discusses a thesis on how to handle irreducible control flow in the JVM's C2 compiler. — Inside Java / score: 55 (JVMのJITコンパイラに関する技術解説)</description>
 </item>
 <item>
+<title>[50] Amazon Connect Customer makes it easier to authenticate data requests in agentic CX designer</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-agentic-cx-oauth/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-agentic-cx-oauth/</guid>
+<pubDate>Wed, 16 Dec 2026 17:13:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Amazon Connect Customer now makes it easier to use OAuth 2.0 with data requests in agentic CX designer, so you can securely connect your customer experiences to business systems. Data requests in agentic CX designer allow you to retrieve information such as order status, account details, or claim information from these systems. With this launch, you can associate an OAuth data request with an external or MCP data request, enabling Connect Customer to handle authentication and reuse cached tokens — AWS What's New / score: 50 ()</description>
+</item>
+<item>
+<title>[50] Introducing Schedule-Based Autoscaling and Latency Tiers in Dataflow Streaming</title>
+<link>https://cloud.google.com/blog/products/data-analytics/schedule-based-autoscaling-and-latency-tiers-in-dataflow/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/schedule-based-autoscaling-and-latency-tiers-in-dataflow/</guid>
+<pubDate>Wed, 16 Dec 2026 17:00:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>Black Friday and Cyber Monday just wrapped up. If your streaming pipelines hit scaling lag during the surge (or stayed over-provisioned all week to play it safe), there is a better way to handle your next major traffic peak. Running real-time streaming pipelines at scale often forces data engineering teams into a difficult tradeoff: laggy reactive scaling or expensive idle capacity. Traditionally, reactive autoscalers adjust worker capacity based on current CPU utilization, throughput, and backl — Google Cloud Blog / score: 50 ()</description>
+</item>
+<item>
+<title>[50] Which ADK runtime control to choose and when</title>
+<link>https://cloud.google.com/blog/topics/developers-practitioners/which-adk-runtime-control-to-choose-and-when/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/topics/developers-practitioners/which-adk-runtime-control-to-choose-and-when/</guid>
+<pubDate>Wed, 16 Dec 2026 17:00:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>Agents rarely fail in production because of an issue with the model. For businesses moving agents from pilot projects every day, retries can create real financial and operational problems. A single malformed tool call can generate unexpected inference bills, delayed responses for other users, or stall a production launch. Teams building with Gemini and Agent Development Kit (ADK) on Google Cloud can enforce those limits directly in application code instead. In this blog, we’ll share a cheat shee — Google Cloud Blog / score: 50 ()</description>
+</item>
+<item>
+<title>[50] The best of Cyber Defense Summit 2026, now on demand</title>
+<link>https://cloud.google.com/blog/products/identity-security/the-best-of-cyber-defense-summit-2026-now-on-demand/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/products/identity-security/the-best-of-cyber-defense-summit-2026-now-on-demand/</guid>
+<pubDate>Wed, 16 Dec 2026 17:00:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>Threat actors in 2026 built networks of agents that can automate scans and accelerate operations — and in some cases, even compromise systems in under six hours. To help defenders stay ahead of today’s threats, Google Cloud gathered security experts, practitioners, and government leaders at our annual Cyber Defense Summit in Washington, D.C., to candidly share observations, engage in strategic discussions on defense architectures, and participate in interactive labs. “Alerts are isolated signals — Google Cloud Blog / score: 50 ()</description>
+</item>
+<item>
+<title>[50] How Moloco processes 1 trillion bid requests with Google Cloud’s borderless Lakehouse</title>
+<link>https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/</guid>
+<pubDate>Wed, 16 Dec 2026 17:00:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>Processing more than one trillion programmatic ad bid requests and six billion events every day forces hard engineering trade-offs between query speed, pipeline stability, and storage bills. When your data platform ingests tens of terabytes of telemetry an hour, storing every raw event in native data warehouse storage — or over-provisioning compute clusters just to survive memory spikes — quickly becomes cost-prohibitive. To solve this, AI-native performance advertising company Moloco re-archite — Google Cloud Blog / score: 50 ()</description>
+</item>
+<item>
+<title>[50] Connect Gemini agents to any Oracle database with ADK, MCP, and A2UI</title>
+<link>https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui/</guid>
+<pubDate>Wed, 16 Dec 2026 17:00:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>Most AI demos assume your data sits neatly in one modern database behind one modern API. Anyone running production systems knows better. Enterprise records often span Oracle Autonomous AI Database , Exadata, Exascale, and Base Database Service on Oracle AI Database@Google Cloud . Many teams also run self-managed Oracle Database 19c on Compute Engine virtual machine (VM) instances. This post complements our Oracle AI World session, Autonomous agents: Gemini on Oracle databases with MCP. Here is t — Google Cloud Blog / score: 50 ()</description>
+</item>
+<item>
+<title>[50] Run Swarm and Orchestrator in Google Antigravity as a team</title>
+<link>https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team/</guid>
+<pubDate>Wed, 16 Dec 2026 17:00:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>When you catch wind of a new multi-agentic workflow to try, or a new frontier model like Gemini 4 Neon launches, there’s real pressure (and excitement) to test it on your own work. These models and workflows might light up new avenues for your work, but applying those avenues to your enterprise work is another challenge entirely. How, and where, can you run these new models or workflows without using up your team’s quota or triggering a security review? At Google Cloud, we believe developer team — Google Cloud Blog / score: 50 ()</description>
+</item>
+<item>
 <title>[50] Advancing frontier cyber defense with Gemini Titanium</title>
 <link>https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/</link>
 <guid isPermaLink="true">https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/</guid>
@@ -243,8 +267,8 @@
 <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/</link>
 <guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/</guid>
 <pubDate>Wed, 16 Dec 2026 16:00:00 +0000</pubDate>
-<category>Gemini (Google Blog)</category>
-<description>Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense. — Gemini (Google Blog) / score: 50 ()</description>
+<category>Google AI Blog</category>
+<description>Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense. — Google AI Blog / score: 50 ()</description>
 </item>
 <item>
 <title>[50] iPhone21 Proのモデムに米国製メモリ採用か〜Appleが大型契約</title>
@@ -325,6 +349,14 @@
 <pubDate>Wed, 16 Dec 2026 14:00:00 +0000</pubDate>
 <category>GIGAZINE</category>
 <description>AIエージェントにドキュメントやウェブページを生成させると成果物がチャット履歴に埋もれて探しにくくなったり、特定のAIサービスに閉じ込められて共有しにくくなったりします。こうした課題を解決するため、AIと外部ツールを連携させる標準規格のMCPに対応するさまざまなAIエージェントが作成したHTML・Markdown・PDFなどを自身のCloudflare環境で公開し、バージョン管理や複数人での共有まで行えるオープンソースのプラットフォームが「Open Artifacts」です。 続きを読む... — GIGAZINE / score: 50 ()</description>
+</item>
+<item>
+<title>[50] AWS Security Hub now includes core capabilities at no additional charge</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/security-hub-core-capabilities-no-cost/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/security-hub-core-capabilities-no-cost/</guid>
+<pubDate>Wed, 16 Dec 2026 14:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>AWS Security Hub now offers a core set of capabilities at no additional charge. You no longer need the Security Hub Essentials plan to use Security Hub. Enable Security Hub to view, triage and respond to findings from the AWS security services you use in one place. Add the Essentials plan when you need it. With the core capabilities, Security Hub collects findings from any enabled AWS Security Services such as Amazon GuardDuty, Amazon Inspector, AWS Security Hub CSPM and Amazon Macie in Open Cyb — AWS What's New / score: 50 ()</description>
 </item>
 <item>
 <title>[50] Amazon Prime Videoの広告を追加課金なしでカットする方法</title>
@@ -615,6 +647,14 @@
 <description>今回の記事ですが、当初は「AIエージェント時代にデータサイエンティストはいかにして生き延びるべきか」みたいな総花的なテーマにしようかと考えていました。ところが、 AIエージェント時代において「〇〇（専門的な職種）は失業する・しない」という大雑把な議論はもはや意味をなさない気がしているので、今後は「俺は... — はてなブックマーク テクノロジー / score: 50 ()</description>
 </item>
 <item>
+<title>[50] AIがコードを書く時代の「品質」とソフトウェアエンジニアのこれから——Pi開発者の動画を見て考えたこと</title>
+<link>https://zenn.dev/adwd/articles/a8f2533d6ddfc4</link>
+<guid isPermaLink="true">https://zenn.dev/adwd/articles/a8f2533d6ddfc4</guid>
+<pubDate>Wed, 16 Dec 2026 10:04:24 +0000</pubDate>
+<category>Zenn トレンド</category>
+<description>コーディングエージェントPiの開発に関わるArmin RonacherとMario Zechnerの2つの動画を見てGemini 4 Neonと壁打ちしながら書いた記事です。 Armin Ronacher（Earendil）によるAI Engineerでの単独登壇（約20分）。エージェントで量産する「ソフトウェア工場」の前に高品質なソフトウェアを作る「工房」を整えるべきだと語る。 Matt Pocockのチャンネルでのライブ対談（約46分）でArmin RonacherとMario Zechnerが出演。AIエージェントを使った品質管理や検証の限界、エンジニアの存在意義を議論している。 ... — Zenn トレンド / score: 50 ()</description>
+</item>
+<item>
 <title>[50] Anker、iPhone18 Pro用高耐久ケースとガラスフィルム発売〜20%オフ</title>
 <link>https://iphone-mania.jp/iphone18-610261/</link>
 <guid isPermaLink="true">https://iphone-mania.jp/iphone18-610261/</guid>
@@ -765,46 +805,6 @@
 <pubDate>Wed, 16 Dec 2026 09:30:00 +0000</pubDate>
 <category>GIGAZINE</category>
 <description>OpenAIのサム・アルトマンCEOやグレッグ・ブロックマン会長が、AIが人の制御下に収まるよう制限をかけるための新たな連邦機関などを設立するよう、政府や議会に働きかけていることが明らかになりました。 続きを読む... — GIGAZINE / score: 50 ()</description>
-</item>
-<item>
-<title>[50] GIGABYTE、ATX 3.1対応750W電源とRTX 5060 Ti搭載カードを12月18日発売</title>
-<link>https://ascii.jp/elem/000/004/461/4461671/?rss</link>
-<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461671/?rss</guid>
-<pubDate>Wed, 16 Dec 2026 09:30:00 +0000</pubDate>
-<category>ASCII.jp</category>
-<description>シー・エフ・デー販売は12月18日、GIGABYTEのATX 3.1対応750W電源「GP-P750B PG5」と、RTX 5060 Ti・8GB GDDR7搭載の「GV-N506TWF2MAX-8GD」を発売。価格はそれぞれ8980円前後、10万4300円前後の見込みで、グラフィックスカードはAmazonで先行取り扱いとなる。 — ASCII.jp / score: 50 ()</description>
-</item>
-<item>
-<title>[50] 累計100万台も売れたゲーミングキーボードに、新モデルが登場！ 「Rainy 75 V2」の魅力</title>
-<link>https://ascii.jp/elem/000/004/460/4460310/?rss</link>
-<guid isPermaLink="true">https://ascii.jp/elem/000/004/460/4460310/?rss</guid>
-<pubDate>Wed, 16 Dec 2026 09:30:00 +0000</pubDate>
-<category>ASCII.jp</category>
-<description>この記事では、展示するゲーミングガジェットの中から、世界的な人気を誇るメカニカルキーボードの最新モデル「Rainy 75 V2」をご紹介します。 — ASCII.jp / score: 50 ()</description>
-</item>
-<item>
-<title>[50] ジョブズの手書きが残るApple初代PC、1億6000万円に届きそう</title>
-<link>https://www.gizmodo.jp/article/apple-1-steve-jobs-50-auction/</link>
-<guid isPermaLink="true">https://www.gizmodo.jp/article/apple-1-steve-jobs-50-auction/</guid>
-<pubDate>Wed, 16 Dec 2026 09:30:00 +0000</pubDate>
-<category>ギズモード・ジャパン</category>
-<description>スティーブ・ジョブズが基板に「50」と書いた1976年のApple-1がオークションに。まずはむき出しの基板から、Appleの原点をのぞいてみましょう。 — ギズモード・ジャパン / score: 50 ()</description>
-</item>
-<item>
-<title>[50] 日本発のシールリーグ「SEAL LEAGUE 」発足</title>
-<link>https://ascii.jp/elem/000/004/461/4461691/?rss</link>
-<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461691/?rss</guid>
-<pubDate>Wed, 16 Dec 2026 09:10:00 +0000</pubDate>
-<category>ASCII.jp</category>
-<description>日本発のシールリーグ「SEAL LEAGUE 」発足 — ASCII.jp / score: 50 ()</description>
-</item>
-<item>
-<title>[50] 『都市伝説解体センター』の美麗な線画を塗った塗り絵作品が集結！　塗り絵コンテスト「塗りマス！」第三十八回の受賞作品を発表</title>
-<link>https://ascii.jp/elem/000/004/461/4461707/?rss</link>
-<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461707/?rss</guid>
-<pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
-<category>ASCII.jp</category>
-<description>『都市伝説解体センター』の美麗な線画を塗った塗り絵作品が集結！ 塗り絵コンテスト「塗りマス！」第三十八回の受賞作品を発表 — ASCII.jp / score: 50 ()</description>
 </item>
 </channel>
 </rss>
