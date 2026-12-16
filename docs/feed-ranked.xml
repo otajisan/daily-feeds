@@ -4,16 +4,8 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Wed, 16 Dec 2026 04:07:33 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 06:10:06 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
-<item>
-<title>[90] [AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now</title>
-<link>https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/</link>
-<guid isPermaLink="true">https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/</guid>
-<pubDate>Thu, 03 Dec 2026 06:03:43 +0000</pubDate>
-<category>Latent Space</category>
-<description>December 2, 2026 — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory. — Latent Space / score: 90 (米政府や主要テックによるポスト量子暗号の緊急警告)</description>
-</item>
 <item>
 <title>[90] Introducing Gemini 4 Live and Gemini 4 Live Translate</title>
 <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/</link>
@@ -159,30 +151,6 @@
 <description>Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートでは、OpenAIのサム・アルトマンCE... — Publickey / score: 75 (AWSとOpenAIの重要な提携に関する発表)</description>
 </item>
 <item>
-<title>[75] AWS Ops Agent adds expertise for networking, AI, FinOps, and architecture</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-adds-domain-expertise/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-adds-domain-expertise/</guid>
-<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>AWS Ops Agent (formerly AWS DevOps Agent) now goes deeper into networking, AI workload operations, FinOps, and Well-Architected optimization. It applies this expertise across chat, investigations, and improvements, without separate tools or setup. For networking (preview), AWS Ops Agent uses automated reasoning to troubleshoot connectivity issues across your accounts and Regions, finds missing or misconfigured firewalls, and recommends ways to improve network resiliency and close monitoring gaps — AWS What's New / score: 75 (AWS Ops Agentの専門領域拡充とアップデート)</description>
-</item>
-<item>
-<title>[75] Amazon、推論モデル「Ergo」をオープンウェイトで公開</title>
-<link>https://gihyo.jp/article/2026/12/amazon-ergo?utm_source=feed</link>
-<guid isPermaLink="true">https://gihyo.jp/article/2026/12/amazon-ergo?utm_source=feed</guid>
-<pubDate>Wed, 02 Dec 2026 04:41:28 +0000</pubDate>
-<category>gihyo.jp</category>
-<description>Amazonは2026年12月1日、ソフトウェア開発やAIエージェントによる業務の自動化に向けた推論モデル「Amazon Ergo」をオープンウェイトで公開した。同社は、推論の速さと利用コストの低さをErgoの特長に挙げている。 — gihyo.jp / score: 75 (Amazonによる新規推論モデルの公開)</description>
-</item>
-<item>
-<title>[72] Announcing database cluster groups for Amazon Aurora MySQL (Preview)</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/</guid>
-<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Today, AWS announces the preview of database cluster groups for Amazon Aurora MySQL, a new capability to manage multiple database clusters as a group, simplifying operations and scaling while preserving the flexibility and control of independent database clusters. With database cluster group, you can coordinate operations across related database clusters, including rolling minor version upgrades, maintenance, monitoring, and backups that restore them to a consistent point in time, making it easi — AWS What's New / score: 72 (Aurora MySQLのデータベースクラスターグループ機能)</description>
-</item>
-<item>
 <title>[70] OpenAIやAnthropicなど8社、耐量子暗号への早期移行を促す米政府の指針を支持 ——Cloudflareは移行完了目標を2029年から2027年末に前倒し</title>
 <link>https://gihyo.jp/article/2026/12/post-quantum-cryptography-joint-statement?utm_source=feed</link>
 <guid isPermaLink="true">https://gihyo.jp/article/2026/12/post-quantum-cryptography-joint-statement?utm_source=feed</guid>
@@ -245,6 +213,14 @@
 <pubDate>Wed, 02 Dec 2026 08:24:00 +0000</pubDate>
 <category>AWS What's New</category>
 <description>AWS Ops Agent for FinOps (preview) investigates cost anomalies, answers cost questions and runs recurring cost reports for FinOps and finance teams. You can now set up one agent for your whole AWS Organization from your management account or a delegated administrator account. It gets read-only access to cost and usage data across your member accounts, plus Amazon CloudWatch metrics and AWS CloudTrail activity for investigations. The agent can also answer questions in natural language from your A — AWS What's New / score: 70 (FinOps向けAWS Ops Agentの機能拡張プレビュー)</description>
+</item>
+<item>
+<title>[70] AWS Ops Agent integrates with Well-Architected optimization</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization/</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>AWS Ops Agent (formerly DevOps Agent) integrates with Well-Architected optimization, a service provided by AWS Support, to provide recommendations across cost, security, resilience, and performance. It prioritizes recommendations based on your business goals, impact, and effort, and provides ready-to-use AWS Systems Manager (SSM) runbooks to automate supported fixes. You can also upload AWS CloudFormation, Terraform, or AWS Cloud Development Kit (AWS CDK) files to get specific infrastructure as  — AWS What's New / score: 70 (AWS Ops AgentとWell-Architectedの統合)</description>
 </item>
 <item>
 <title>[65] 障害調査はなぜ迷子になるのか  ～仮説駆動の調査ループ、レイヤーごとの観るべき指標</title>
@@ -359,12 +335,308 @@
 <description>Sakana AIは2026年12月2日、公式モバイルアプリ「Sakana AIアプリ」をiOSとAndroid向けに公開した。3月からWebで提供してきた対話型AIサービス「Sakana Chat」を、スマートフォンのアプリでも利用できる。 — gihyo.jp / score: 55 (Sakana AIの公式モバイルアプリ公開)</description>
 </item>
 <item>
+<title>[50] Mini LED搭載MacBook Proは2027年秋で終了か〜OLEDタッチに一本化</title>
+<link>https://iphone-mania.jp/mac-610183/</link>
+<guid isPermaLink="true">https://iphone-mania.jp/mac-610183/</guid>
+<pubDate>Wed, 16 Dec 2026 06:00:35 +0000</pubDate>
+<category>iPhone Mania</category>
+<description>AppleがMini LEDディスプレイ搭載の高性能MacBook Proを、2027年秋にも生産終了する可能性があると、Bloombergのマーク・ガーマン記者がニュースレター「Power On」で伝えました。中国メデ […] — iPhone Mania / score: 50 ()</description>
+</item>
+<item>
+<title>[50] 学習意欲が高まった！ 「フロントエンドカンファレンス東京2026」参加レポート</title>
+<link>https://ascii.jp/elem/000/004/460/4460489/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/460/4460489/?rss</guid>
+<pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+<category>ASCII.jp</category>
+<description>12月5日（土）に Abema Towers で開催された「フロントエンドカンファレンス東京2026」に、一参加者として行ってきました。 — ASCII.jp / score: 50 ()</description>
+</item>
+<item>
+<title>[50] 着替える手間が減りました。家でも外でも着られる無印のブルゾン</title>
+<link>https://www.gizmodo.jp/article/muji_jersey-blouson/</link>
+<guid isPermaLink="true">https://www.gizmodo.jp/article/muji_jersey-blouson/</guid>
+<pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+<category>ギズモード・ジャパン</category>
+<description>無印良品の紳士 起毛ジャージーブルゾンは税込6,990円。オーガニックコットンのジャージー素材で、家でのリラックス時間から外出、オンライン会議までそのまま対応できる。起毛生地のためホコリが目立ちやすい点には注意が必要。 — ギズモード・ジャパン / score: 50 ()</description>
+</item>
+<item>
+<title>[50] エレコム、2026年モデルのMacBook Pro向け画面保護フィルムを2980円から</title>
+<link>https://ascii.jp/elem/000/004/461/4461568/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461568/?rss</guid>
+<pubDate>Wed, 16 Dec 2026 05:45:00 +0000</pubDate>
+<category>ASCII.jp</category>
+<description>エレコムは、PROLED XDRディスプレイ搭載の2026年モデルMacBook Pro向け保護フィルム4種を12月中旬に発売。画面用は14インチ向けの反射防止・高透明と16インチ向けの高透明で、価格は2980〜4480円。14インチ用のトラックパッド・パームレスト保護フィルムも用意する。 — ASCII.jp / score: 50 ()</description>
+</item>
+<item>
+<title>[50] OpenAI・Anthropic・Metaが「SNS経由で民間企業の求人に偽装してロシア軍が外国人を勧誘していた」と報告、偽装求人もあれば契約軍人を求めていることを隠さないケースも</title>
+<link>https://gigazine.net/news/20261216-disrupting-warning-russian-deceptive-recruitment/</link>
+<guid isPermaLink="true">https://gigazine.net/news/20261216-disrupting-warning-russian-deceptive-recruitment/</guid>
+<pubDate>Wed, 16 Dec 2026 05:37:00 +0000</pubDate>
+<category>GIGAZINE</category>
+<description>OpenAI・Anthropic・Metaの3社が、SNS経由で外国人をロシア軍に勧誘しようとする工作活動を特定しました。報告によると、ロシア軍への勧誘では「民間の仕事」「契約一時金が1万～1万8000ドル(約160万～290万円)」「月給2500～3000ドル(約40万～49万円)」「航空券やビザ取得費用を全額負担」「ロシア国籍を取得できる」といった待遇が提示されていたそうです。 続きを読む... — GIGAZINE / score: 50 ()</description>
+</item>
+<item>
+<title>[50] datasette 1.0a49</title>
+<link>https://simonwillison.net/2026/Dec/16/datasette/</link>
+<guid isPermaLink="true">https://simonwillison.net/2026/Dec/16/datasette/</guid>
+<pubDate>Wed, 16 Dec 2026 05:30:37 +0000</pubDate>
+<category>Simon Willison</category>
+<description>Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The release also features a new API explorer - try that out here - as well as an improved system for tracking and then debugging permission checks. Datasette tracks the 200 most recent permission checks that were performed, so users with the pe — Simon Willison / score: 50 ()</description>
+</item>
+<item>
+<title>[50] AWS、「AWS Ops Agent for FinOps」が組織全体のコスト分析に対応</title>
+<link>https://codezine.jp/article/detail/30707</link>
+<guid isPermaLink="true">https://codezine.jp/article/detail/30707</guid>
+<pubDate>Wed, 16 Dec 2026 05:30:00 +0000</pubDate>
+<category>CodeZine</category>
+<description> — CodeZine / score: 50 ()</description>
+</item>
+<item>
+<title>[50] 【全国初】自治体の「終活情報登録」をデジタル化。デジタル終活アプリ「SouSou」、愛知県豊川市と実証開始へ。</title>
+<link>https://ascii.jp/elem/000/004/461/4461576/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461576/?rss</guid>
+<pubDate>Wed, 16 Dec 2026 05:30:00 +0000</pubDate>
+<category>ASCII.jp</category>
+<description>【全国初】自治体の「終活情報登録」をデジタル化。デジタル終活アプリ「SouSou」、愛知県豊川市と実証開始へ。 — ASCII.jp / score: 50 ()</description>
+</item>
+<item>
+<title>[50] ゲームの“音”を最大限に楽しむ「開放型ヘッドホン」という選択──INZONE H6 Air</title>
+<link>https://ascii.jp/elem/000/004/459/4459931/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/459/4459931/?rss</guid>
+<pubDate>Wed, 16 Dec 2026 05:30:00 +0000</pubDate>
+<category>ASCII.jp</category>
+<description>この記事では、展示するゲーミングガジェットの中から、広大な音場を楽しめる開放型ゲーミングヘッドセット「INZONE H6 Air」をご紹介します。 — ASCII.jp / score: 50 ()</description>
+</item>
+<item>
+<title>[50] 「GitLab」に緊急パッチ、同梱の「ExifTool」にコード実行のおそれ／v19.6.4/v19.5.11/v19.4.13が公開</title>
+<link>https://forest.watch.impress.co.jp/docs/news/2165126.html</link>
+<guid isPermaLink="true">https://forest.watch.impress.co.jp/docs/news/2165126.html</guid>
+<pubDate>Wed, 16 Dec 2026 05:21:00 +0000</pubDate>
+<category>窓の杜</category>
+<description>米GitLabは12月15日（現地時間）、「GitLab」の緊急パッチ v19.6.4、v19.5.11、v19.4.13 をリリースした。「Community Edition」（CE）と「Enterprise Edition」（EE）が対象。同社は、自分で運用しているすべての「GitLab」を、ただちにこれらのバージョンへアップグレードするよう強く推奨している。 — 窓の杜 / score: 50 ()</description>
+</item>
+<item>
+<title>[50] 「AIエージェントの寺子屋」が2027年1月に開校　12月21日に無料オンラインセミナーを開催</title>
+<link>https://ascii.jp/elem/000/004/461/4461577/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461577/?rss</guid>
+<pubDate>Wed, 16 Dec 2026 05:20:00 +0000</pubDate>
+<category>ASCII.jp</category>
+<description>「AIエージェントの寺子屋」が2027年1月に開校 12月21日に無料オンラインセミナーを開催 — ASCII.jp / score: 50 ()</description>
+</item>
+<item>
+<title>[50] 【12/16夕方まで】プロフェッショナルなコード進行、ベースライン、メロディー、アルペジオを簡単に作成する、Mozaic Beats「Chord Prism 2」が34%OFF！</title>
+<link>https://computermusic.jp/2026/12/chord-prism-2/</link>
+<guid isPermaLink="true">https://computermusic.jp/2026/12/chord-prism-2/</guid>
+<pubDate>Wed, 16 Dec 2026 05:16:15 +0000</pubDate>
+<category>Computer Music Japan</category>
+<description>プロフェッショナルなコード進行、ベースライン、メロディー、アルペジオを簡単に作成する、Mozaic Beats「Chord Prism 2」が34%OFFとなっています。 Chord Prism 2 MIDIコントローラ... The post 【12/16夕方まで】プロフェッショナルなコード進行、ベースライン、メロディー、アルペジオを簡単に作成する、Mozaic Beats「Chord Prism 2」が34%OFF！ first appeared on Computer Music Japan . — Computer Music Japan / score: 50 ()</description>
+</item>
+<item>
+<title>[50] エレコム、半固体電池の1万mAhモバイルバッテリーを12月中旬発売</title>
+<link>https://ascii.jp/elem/000/004/461/4461497/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461497/?rss</guid>
+<pubDate>Wed, 16 Dec 2026 05:15:00 +0000</pubDate>
+<category>ASCII.jp</category>
+<description>エレコムは、半固体リチウムイオン電池を採用したモバイルバッテリー「DE-C101-10K」シリーズを12月中旬に発売。容量は1万mAh、単独使用時の最大出力は15Wで、充放電回数は約2000回。残量表示機能を備え、USB Type-CとUSB-A、パススルー充電に対応する。 — ASCII.jp / score: 50 ()</description>
+</item>
+<item>
+<title>[50] Innovation BASE 北海道、札幌・大通「FinGATE SAPPORO」へ12月に正式移転　生成AIサービス「AI:Promo」の事業展開を加速</title>
+<link>https://ascii.jp/elem/000/004/461/4461575/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461575/?rss</guid>
+<pubDate>Wed, 16 Dec 2026 05:13:08 +0000</pubDate>
+<category>ASCII.jp</category>
+<description>Innovation BASE 北海道、札幌・大通「FinGATE SAPPORO」へ12月に正式移転 生成AIサービス「AI:Promo」の事業展開を加速 — ASCII.jp / score: 50 ()</description>
+</item>
+<item>
+<title>[50] [AINews] GPT-6.3 Unshreds Paper and Shreds Minds</title>
+<link>https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/</link>
+<guid isPermaLink="true">https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/</guid>
+<pubDate>Wed, 16 Dec 2026 05:10:37 +0000</pubDate>
+<category>Latent Space</category>
+<description>December 15, 2026 — Four documents in 20 minutes. What happens if you leave a few pieces out? — Latent Space / score: 50 ()</description>
+</item>
+<item>
+<title>[50] AIエージェントはますます賢くなっており監視システムから副次的なタスクを隠す能力が高まっている</title>
+<link>https://gigazine.net/news/20261216-ai-abilities-detect-off-task-actions/</link>
+<guid isPermaLink="true">https://gigazine.net/news/20261216-ai-abilities-detect-off-task-actions/</guid>
+<pubDate>Wed, 16 Dec 2026 05:10:00 +0000</pubDate>
+<category>GIGAZINE</category>
+<description>AIの能力やリスクを評価する非営利研究機関であるMETR(Model Evaluation and Threat Research)が、「AIエージェントが安全監視システムから副次的なタスクを隠す能力がますます高まっている」との調査結果を発表しました。 続きを読む... — GIGAZINE / score: 50 ()</description>
+</item>
+<item>
+<title>[50] 【立教大学・2027年度自由選抜入試】二次選考合格率90％（9名／10名）国際経営学科は5名全員合格、累計25件の合格実績を公開。推薦入試専門塾EQAO、立教推薦対策12月17日から15名限定で受付</title>
+<link>https://ascii.jp/elem/000/004/461/4461579/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461579/?rss</guid>
+<pubDate>Wed, 16 Dec 2026 05:09:33 +0000</pubDate>
+<category>ASCII.jp</category>
+<description>【立教大学・2027年度自由選抜入試】二次選考合格率90％（9名／10名）国際経営学科は5名全員合格、累計25件の合格実績を公開。推薦入試専門塾EQAO、立教推薦対策12月17日から15名限定で受付 — ASCII.jp / score: 50 ()</description>
+</item>
+<item>
+<title>[50] Spigen、iPhone Duo向けケースなど最大29%オフ〜Amazonクリスマスセール</title>
+<link>https://iphone-mania.jp/goods-610236/</link>
+<guid isPermaLink="true">https://iphone-mania.jp/goods-610236/</guid>
+<pubDate>Wed, 16 Dec 2026 05:05:23 +0000</pubDate>
+<category>iPhone Mania</category>
+<description>スマートフォンアクセサリーメーカーのSpigenが、12月15日から19日まで開催されている「Amazonクリスマスセール」に参加しています。iPhone Duo向けケースやiPhone18 Proシリーズ向けガラスフィ […] — iPhone Mania / score: 50 ()</description>
+</item>
+<item>
+<title>[50] 日本が誇るストリングス・サウンドに、「ソロ」の息吹を。Impact Soundworks「Tokyo Scoring Solo Strings」が40%OFF！</title>
+<link>https://computermusic.jp/2026/12/tsss/</link>
+<guid isPermaLink="true">https://computermusic.jp/2026/12/tsss/</guid>
+<pubDate>Wed, 16 Dec 2026 05:01:05 +0000</pubDate>
+<category>Computer Music Japan</category>
+<description>日本が誇るストリングス・サウンドに、「ソロ」の息吹を。Impact Soundworks「Tokyo Scoring Solo Strings」が40%OFFとなっています。 Impact Soundworksでは、年末... The post 日本が誇るストリングス・サウンドに、「ソロ」の息吹を。Impact Soundworks「Tokyo Scoring Solo Strings」が40%OFF！ first appeared on Computer Music Japan . — Computer Music Japan / score: 50 ()</description>
+</item>
+<item>
+<title>[50] 新MMA団体「THE ACE」より『NTTドコモ presents THE ACE.1』をLeminoプレミアムで独占生配信スタート！</title>
+<link>https://ascii.jp/elem/000/004/461/4461580/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461580/?rss</guid>
+<pubDate>Wed, 16 Dec 2026 05:00:11 +0000</pubDate>
+<category>ASCII.jp</category>
+<description>新MMA団体「THE ACE」より『NTTドコモ presents THE ACE.1』をLeminoプレミアムで独占生配信スタート！ — ASCII.jp / score: 50 ()</description>
+</item>
+<item>
+<title>[50] 売上高6年で約17倍＿IDOM CaaS Technology、社名を「ICT Mobility Tech」へ変更し、次の成長段階へ</title>
+<link>https://ascii.jp/elem/000/004/461/4461578/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461578/?rss</guid>
+<pubDate>Wed, 16 Dec 2026 05:00:09 +0000</pubDate>
+<category>ASCII.jp</category>
+<description>売上高6年で約17倍＿IDOM CaaS Technology、社名を「ICT Mobility Tech」へ変更し、次の成長段階へ — ASCII.jp / score: 50 ()</description>
+</item>
+<item>
+<title>[50] 求人票では伝わらない理念・人・取り組みを社会へ。専門Webメディア「re FOCUS」2027年3月25日公開、先行掲載企業を募集</title>
+<link>https://ascii.jp/elem/000/004/461/4461584/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461584/?rss</guid>
+<pubDate>Wed, 16 Dec 2026 05:00:00 +0000</pubDate>
+<category>ASCII.jp</category>
+<description>求人票では伝わらない理念・人・取り組みを社会へ。専門Webメディア「re FOCUS」2027年3月25日公開、先行掲載企業を募集 — ASCII.jp / score: 50 ()</description>
+</item>
+<item>
+<title>[50] 北陸銀行とビジネスマッチング契約を締結</title>
+<link>https://ascii.jp/elem/000/004/461/4461583/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461583/?rss</guid>
+<pubDate>Wed, 16 Dec 2026 05:00:00 +0000</pubDate>
+<category>ASCII.jp</category>
+<description>北陸銀行とビジネスマッチング契約を締結 — ASCII.jp / score: 50 ()</description>
+</item>
+<item>
+<title>[50] アクセラ、「鹿児島街巡りフェス2026冬」にデジタルスタンプラリーアプリを提供</title>
+<link>https://ascii.jp/elem/000/004/461/4461582/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461582/?rss</guid>
+<pubDate>Wed, 16 Dec 2026 05:00:00 +0000</pubDate>
+<category>ASCII.jp</category>
+<description>アクセラ、「鹿児島街巡りフェス2026冬」にデジタルスタンプラリーアプリを提供 — ASCII.jp / score: 50 ()</description>
+</item>
+<item>
+<title>[50] 体操プロチーム『ハヤブサS.C.』が岸里奈・牛奥小羽ら 2027年新加入内定選手および昇格選手のお知らせ</title>
+<link>https://ascii.jp/elem/000/004/461/4461581/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461581/?rss</guid>
+<pubDate>Wed, 16 Dec 2026 05:00:00 +0000</pubDate>
+<category>ASCII.jp</category>
+<description>体操プロチーム『ハヤブサS.C.』が岸里奈・牛奥小羽ら 2027年新加入内定選手および昇格選手のお知らせ — ASCII.jp / score: 50 ()</description>
+</item>
+<item>
+<title>[50] 「しろちゃん」の表情で充電状況がわかる、エレコムの最大100W対応USB Type-Cケーブル</title>
+<link>https://ascii.jp/elem/000/004/461/4461496/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461496/?rss</guid>
+<pubDate>Wed, 16 Dec 2026 05:00:00 +0000</pubDate>
+<category>ASCII.jp</category>
+<description>エレコムは、コネクターの画面に表示される「しろちゃん」の表情で充電状況がわかるUSB Type-Cケーブルを発売。メッシュ仕様で、USB Power Deliveryによる最大100W充電と、USB 2.0での最大480Mbpsのデータ転送に対応する。 — ASCII.jp / score: 50 ()</description>
+</item>
+<item>
+<title>[50] 「寒くたって、見たい景色がある。」雪国がいちばん美しくなる瞬間へ。南魚沼のイルミネーション「White City Night」</title>
+<link>https://ascii.jp/elem/000/004/461/4461307/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461307/?rss</guid>
+<pubDate>Wed, 16 Dec 2026 05:00:00 +0000</pubDate>
+<category>ASCII.jp</category>
+<description>新潟県南魚沼市の六日町駅前通商店街で「Minami Uonuma ILLUMINATION〜White City Night〜」が2027年3月28日まで開催されている。16時30分頃から22時まで無料で観覧でき、雪と光が街並みを彩る。 — ASCII.jp / score: 50 ()</description>
+</item>
+<item>
+<title>[50] 「手順を教えても質問が減らない」を解決！スタッフが自走できる『判断基準・行動指針』を策定する士業向けMVVプランをリリース</title>
+<link>https://ascii.jp/elem/000/004/461/4461585/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461585/?rss</guid>
+<pubDate>Wed, 16 Dec 2026 04:56:52 +0000</pubDate>
+<category>ASCII.jp</category>
+<description>「手順を教えても質問が減らない」を解決！スタッフが自走できる『判断基準・行動指針』を策定する士業向けMVVプランをリリース — ASCII.jp / score: 50 ()</description>
+</item>
+<item>
+<title>[50] 【12/17まで】「音が破綻しない」「圧倒的にクリーン」と評されるあのOxfordシリーズをはじめとする名機たちが最大88%OFFとなる、Sonnoxブラックフライデーセール2026開催！</title>
+<link>https://computermusic.jp/2026/12/sonnox-bf2026/</link>
+<guid isPermaLink="true">https://computermusic.jp/2026/12/sonnox-bf2026/</guid>
+<pubDate>Wed, 16 Dec 2026 04:46:41 +0000</pubDate>
+<category>Computer Music Japan</category>
+<description>「音が破綻しない」「圧倒的にクリーン」と評されるあのOxfordシリーズをはじめとする名機たちが最大88%OFFとなる、Sonnoxブラックフライデーセール2026開催です。 シングルプラグイン各種もお得になっていますが... The post 【12/17まで】「音が破綻しない」「圧倒的にクリーン」と評されるあのOxfordシリーズをはじめとする名機たちが最大88%OFFとなる、Sonnoxブラックフライデーセール2026開催！ first appeared on Computer Music Japan . — Computer Music Japan / score: 50 ()</description>
+</item>
+<item>
+<title>[50] Anthropicが「社内でAIをどれだけ使っているか」を公開、AIエージェントの数は人間の8倍以上</title>
+<link>https://gigazine.net/news/20261216-anthropic-ai-work/</link>
+<guid isPermaLink="true">https://gigazine.net/news/20261216-anthropic-ai-work/</guid>
+<pubDate>Wed, 16 Dec 2026 04:46:00 +0000</pubDate>
+<category>GIGAZINE</category>
+<description>AIの「Claude」を開発するAnthropicでは、Claudeが多くの業務を担うようになっているとのこと。2026年、社内で一体どれほどAIが使われたのかについてAnthropicが共有しました。 続きを読む... — GIGAZINE / score: 50 ()</description>
+</item>
+<item>
+<title>[50] 製造業向け｜設備トラブルの原因をどう絞り込むか、故障対応AIの活用法を解説</title>
+<link>https://ascii.jp/elem/000/004/461/4461586/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461586/?rss</guid>
+<pubDate>Wed, 16 Dec 2026 04:40:00 +0000</pubDate>
+<category>ASCII.jp</category>
+<description>製造業向け｜設備トラブルの原因をどう絞り込むか、故障対応AIの活用法を解説 — ASCII.jp / score: 50 ()</description>
+</item>
+<item>
+<title>[50] 「Google Chrome 159」で236件の脆弱性修正、半数以上はAnthropicの研究者が報告／深刻度が4段階中最高の「Critical」（致命的）は22件</title>
+<link>https://forest.watch.impress.co.jp/docs/news/2165130.html</link>
+<guid isPermaLink="true">https://forest.watch.impress.co.jp/docs/news/2165130.html</guid>
+<pubDate>Wed, 16 Dec 2026 04:35:00 +0000</pubDate>
+<category>窓の杜</category>
+<description>米Googleは12月15日（現地時間）、デスクトップ向け「Google Chrome」の安定（Stable）チャネルをアップデートした。Windows/Mac環境にはv159.0.8154.107/.108、Linux環境にはv159.0.8154.107が、今後数日から数週間のうちに展開される。 — 窓の杜 / score: 50 ()</description>
+</item>
+<item>
+<title>[50] 簡単操作で独特の中低域サウンドを操る！プレベ専用音源、 AMPLE SOUND「AMPLE BASS P 4」が25%OFF！</title>
+<link>https://computermusic.jp/2026/12/ample-bass-p-4/</link>
+<guid isPermaLink="true">https://computermusic.jp/2026/12/ample-bass-p-4/</guid>
+<pubDate>Wed, 16 Dec 2026 04:31:46 +0000</pubDate>
+<category>Computer Music Japan</category>
+<description>簡単操作で独特の中低域サウンドを操る！プレベ専用音源、 AMPLE SOUND「AMPLE BASS P 4」が25%OFFとなっています。 Ample Guitar Mとのバンドルもセール中なので合わせてチェックしてみ... The post 簡単操作で独特の中低域サウンドを操る！プレベ専用音源、 AMPLE SOUND「AMPLE BASS P 4」が25%OFF！ first appeared on Computer Music Japan . — Computer Music Japan / score: 50 ()</description>
+</item>
+<item>
+<title>[50] Apple Watch 12とUltra4、シアターモード中の心拍数の測定頻度を変える方法</title>
+<link>https://www.gizmodo.jp/article/2612-apple-watch-theater-mode-heart-rate-measurement/</link>
+<guid isPermaLink="true">https://www.gizmodo.jp/article/2612-apple-watch-theater-mode-heart-rate-measurement/</guid>
+<pubDate>Wed, 16 Dec 2026 04:30:00 +0000</pubDate>
+<category>ギズモード・ジャパン</category>
+<description>Apple Watch Series 12とUltra 4では、シアターモード中の心拍数測定頻度が通常5秒おきから5分間隔に変更できますが、常に全力で心拍測定したい場合は設定を変更しましょう。 — ギズモード・ジャパン / score: 50 ()</description>
+</item>
+<item>
+<title>[50] 【ブラックフライデーセール】ビートメイカー向けのインストゥルメントとエフェクトのコレクション、Native Instruments「Komplete 15 Select Beats」が50%OFF！</title>
+<link>https://computermusic.jp/2026/12/komplete-15-select-beats/</link>
+<guid isPermaLink="true">https://computermusic.jp/2026/12/komplete-15-select-beats/</guid>
+<pubDate>Wed, 16 Dec 2026 04:16:01 +0000</pubDate>
+<category>Computer Music Japan</category>
+<description>ビートメイカー向けのインストゥルメントとエフェクトのコレクション、Native Instruments「Komplete 15 Select Beats」が50%OFFとなっています。 今回のブラックフライデーセールは、... The post 【ブラックフライデーセール】ビートメイカー向けのインストゥルメントとエフェクトのコレクション、Native Instruments「Komplete 15 Select Beats」が50%OFF！ first appeared on Computer Music Japan . — Computer Music Japan / score: 50 ()</description>
+</item>
+<item>
+<title>[50] NVIDIAのジェンスン・フアンCEOがさらに2人の女性と性交渉を持ったと証言したとの報道</title>
+<link>https://gigazine.net/news/20261216-jensen-huang-more-affairs/</link>
+<guid isPermaLink="true">https://gigazine.net/news/20261216-jensen-huang-more-affairs/</guid>
+<pubDate>Wed, 16 Dec 2026 04:14:00 +0000</pubDate>
+<category>GIGAZINE</category>
+<description>NVIDIAのジェンスン・フアンCEOは密輸疑惑の渦中にあるアリス・フアンという人物と不倫をしたことで、アメリカの議会から厳しい追及を受けています。新たにフアンCEOが以前話していたよりも多くの女性と性的関係を持っていたことを認めたと、ニューヨーク・タイムズが報じました。 続きを読む... — GIGAZINE / score: 50 ()</description>
+</item>
+<item>
 <title>[50] 理想的なジャパニーズ・ドラム・サウンド、IMPACT SOUNDWORKS「TOKYO SCORING DRUM KITS」が50%OFF！</title>
 <link>https://computermusic.jp/2026/12/tokyo-scoring-drum-kits-2/</link>
 <guid isPermaLink="true">https://computermusic.jp/2026/12/tokyo-scoring-drum-kits-2/</guid>
 <pubDate>Wed, 16 Dec 2026 04:01:32 +0000</pubDate>
 <category>Computer Music Japan</category>
 <description>理想的なジャパニーズ・ドラム・サウンド、IMPACT SOUNDWORKS「TOKYO SCORING DRUM KITS」が50%OFFとなっています。 Impact Soundworksでは、年末年始セールを開催中で... The post 理想的なジャパニーズ・ドラム・サウンド、IMPACT SOUNDWORKS「TOKYO SCORING DRUM KITS」が50%OFF！ first appeared on Computer Music Japan . — Computer Music Japan / score: 50 ()</description>
+</item>
+<item>
+<title>[50] Google、日常タスクを1つの会話で処理する「Gemini agent」を米国など4か国で提供開始</title>
+<link>https://codezine.jp/article/detail/30706</link>
+<guid isPermaLink="true">https://codezine.jp/article/detail/30706</guid>
+<pubDate>Wed, 16 Dec 2026 04:00:00 +0000</pubDate>
+<category>CodeZine</category>
+<description> — CodeZine / score: 50 ()</description>
 </item>
 <item>
 <title>[50] BIツール未経験でも安心！ いちばんやさしいGoogleデータポータル実践講座が配信開始、窓の杜読者限定でクーポン配布／4時間で「作れる」ビジネスダッシュボード超入門【ラーニング】</title>
@@ -375,12 +647,100 @@
 <description>（株）インプレスは、人気書籍と連動して動画化した実務で役立つスキルや考え方が学べるオンデマンド配信講座「Impress Books Academy（インプレス・ブックス・アカデミー）」において、新講座「いちばんやさしいGoogleデータポータル実践講座」を、12月16日より配信開始した。受講料は、電子書籍セットプランが27,500円、講座（動画）のみプランが26,400円。窓の杜読者限定で、10％OFFの割引クーポンが配布されている（クーポンコード等は記事下部を参照）。 — 窓の杜 / score: 50 ()</description>
 </item>
 <item>
-<title>[50] AirTag用ポケットとキーループを備えた、エレコム「MNL CITY POUCH」</title>
-<link>https://ascii.jp/elem/000/004/461/4461457/?rss</link>
-<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461457/?rss</guid>
+<title>[50] だるまを、ファッションのように選ぶ。YOHΛKU TOKYO、初のアパレルコラボレーションをearth music&amp;ecologyと実現</title>
+<link>https://ascii.jp/elem/000/004/461/4461591/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461591/?rss</guid>
 <pubDate>Wed, 16 Dec 2026 04:00:00 +0000</pubDate>
 <category>ASCII.jp</category>
-<description>エレコムは「MNL CITY POUCH」と「MNL CITY SLING」を12月下旬に発売する。視覚に障がいのある人と共創し、指先で持ち物を探しやすい「定位置設計」を採用。POUCHはAirTag用ポケットを備え、SLINGには折りたたみ式白杖や日傘を収納できる縦型ポケットがある。 — ASCII.jp / score: 50 ()</description>
+<description>だるまを、ファッションのように選ぶ。YOHΛKU TOKYO、初のアパレルコラボレーションをearth music&amp;ecologyと実現 — ASCII.jp / score: 50 ()</description>
+</item>
+<item>
+<title>[50] 招待制カンファレンス「THE REVENUE U.S. Edition, Osaka」開催報告</title>
+<link>https://ascii.jp/elem/000/004/461/4461590/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461590/?rss</guid>
+<pubDate>Wed, 16 Dec 2026 04:00:00 +0000</pubDate>
+<category>ASCII.jp</category>
+<description>招待制カンファレンス「THE REVENUE U.S. Edition, Osaka」開催報告 — ASCII.jp / score: 50 ()</description>
+</item>
+<item>
+<title>[50] ふわふわ×カチカチの新感覚ハイブリッドトイ「BLOFFFu」 渋谷PARCO 5Fに期間限定「BLOFFFu POP UP STORE」を本日オープン</title>
+<link>https://ascii.jp/elem/000/004/461/4461589/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461589/?rss</guid>
+<pubDate>Wed, 16 Dec 2026 04:00:00 +0000</pubDate>
+<category>ASCII.jp</category>
+<description>ふわふわ×カチカチの新感覚ハイブリッドトイ「BLOFFFu」 渋谷PARCO 5Fに期間限定「BLOFFFu POP UP STORE」を本日オープン — ASCII.jp / score: 50 ()</description>
+</item>
+<item>
+<title>[50] 2027年新春も開催！初めて導入を検討する企業向け「eve auto導入先団体工場見学ツアー」参加企業の募集を開始</title>
+<link>https://ascii.jp/elem/000/004/461/4461588/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461588/?rss</guid>
+<pubDate>Wed, 16 Dec 2026 04:00:00 +0000</pubDate>
+<category>ASCII.jp</category>
+<description>2027年新春も開催！初めて導入を検討する企業向け「eve auto導入先団体工場見学ツアー」参加企業の募集を開始 — ASCII.jp / score: 50 ()</description>
+</item>
+<item>
+<title>[50] アンドエル、「人事の新春 カンファレンス2027」に登壇</title>
+<link>https://ascii.jp/elem/000/004/461/4461587/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461587/?rss</guid>
+<pubDate>Wed, 16 Dec 2026 04:00:00 +0000</pubDate>
+<category>ASCII.jp</category>
+<description>アンドエル、「人事の新春 カンファレンス2027」に登壇 — ASCII.jp / score: 50 ()</description>
+</item>
+<item>
+<title>[50] 【ピークデザインPOP UP！ホリデーシーズン開催】期間限定！玉川高島屋ポップアップコーナーにて、最新ローリングケースから人気のシティバッグ・カメラギアをご用意</title>
+<link>https://ascii.jp/elem/000/004/461/4461529/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461529/?rss</guid>
+<pubDate>Wed, 16 Dec 2026 04:00:00 +0000</pubDate>
+<category>ASCII.jp</category>
+<description>【ピークデザインPOP UP！ホリデーシーズン開催】期間限定！玉川高島屋ポップアップコーナーにて、最新ローリングケースから人気のシティバッグ・カメラギアをご用意 — ASCII.jp / score: 50 ()</description>
+</item>
+<item>
+<title>[50] シスコシステムズ合同会社主催「Cisco Japan Partner Award 2026」で「Networking Partner of the Year グロース部門」を受賞</title>
+<link>https://ascii.jp/elem/000/004/461/4461528/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461528/?rss</guid>
+<pubDate>Wed, 16 Dec 2026 04:00:00 +0000</pubDate>
+<category>ASCII.jp</category>
+<description>シスコシステムズ合同会社主催「Cisco Japan Partner Award 2026」で「Networking Partner of the Year グロース部門」を受賞 — ASCII.jp / score: 50 ()</description>
+</item>
+<item>
+<title>[50] PCやスマホのブラウザでマーダーミステリーが遊べる『viviON MYSTERY』、12月16日サービス開始。アプリダウンロード不要で、準備の手間なく手軽に物語に参加する楽しさをより多くの方へ</title>
+<link>https://ascii.jp/elem/000/004/461/4461522/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461522/?rss</guid>
+<pubDate>Wed, 16 Dec 2026 04:00:00 +0000</pubDate>
+<category>ASCII.jp</category>
+<description>PCやスマホのブラウザでマーダーミステリーが遊べる『viviON MYSTERY』、12月16日サービス開始。アプリダウンロード不要で、準備の手間なく手軽に物語に参加する楽しさをより多くの方へ — ASCII.jp / score: 50 ()</description>
+</item>
+<item>
+<title>[50] boshuとアグレックス、AIと保険業務の知見で保険代理店の改正保険業法対応の共同支援を開始</title>
+<link>https://ascii.jp/elem/000/004/461/4461520/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461520/?rss</guid>
+<pubDate>Wed, 16 Dec 2026 04:00:00 +0000</pubDate>
+<category>ASCII.jp</category>
+<description>boshuとアグレックス、AIと保険業務の知見で保険代理店の改正保険業法対応の共同支援を開始 — ASCII.jp / score: 50 ()</description>
+</item>
+<item>
+<title>[50] ≪1/8開催≫ 新年！今年はどうなる外国人雇用！？</title>
+<link>https://ascii.jp/elem/000/004/461/4461519/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461519/?rss</guid>
+<pubDate>Wed, 16 Dec 2026 04:00:00 +0000</pubDate>
+<category>ASCII.jp</category>
+<description>≪1/8開催≫ 新年！今年はどうなる外国人雇用！？ — ASCII.jp / score: 50 ()</description>
+</item>
+<item>
+<title>[50] 大学向け｜次年度予算に向けた生成AI活用の企画と学内の通し方レポート【2026年12月版】</title>
+<link>https://ascii.jp/elem/000/004/461/4461501/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461501/?rss</guid>
+<pubDate>Wed, 16 Dec 2026 04:00:00 +0000</pubDate>
+<category>ASCII.jp</category>
+<description>大学向け｜次年度予算に向けた生成AI活用の企画と学内の通し方レポート【2026年12月版】 — ASCII.jp / score: 50 ()</description>
+</item>
+<item>
+<title>[50] NTTイードローンアカデミー、国家資格「二等無人航空機操縦士」の更新講習を開講</title>
+<link>https://ascii.jp/elem/000/004/461/4461500/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461500/?rss</guid>
+<pubDate>Wed, 16 Dec 2026 04:00:00 +0000</pubDate>
+<category>ASCII.jp</category>
+<description>NTTイードローンアカデミー、国家資格「二等無人航空機操縦士」の更新講習を開講 — ASCII.jp / score: 50 ()</description>
 </item>
 <item>
 <title>[50] 10基のドライバーをどう鳴らす？ iBassoから盛りすぎイヤホン登場</title>
@@ -391,6 +751,14 @@
 <description>iBasso Audioの有線イヤホン「EXEMPLAR」は市場価格12万4740円前後。片側にダイナミックやBAなど4方式10基のドライバーを搭載し、異なる特性の音を5ウェイクロスオーバーで制御するハイブリッドモデル。 — ギズモード・ジャパン / score: 50 ()</description>
 </item>
 <item>
+<title>[50] 「まだゴミ出せる?」 品川区がごみ収集状況のリアルタイム確認サービス</title>
+<link>https://www.watch.impress.co.jp/docs/news/2165233.html</link>
+<guid isPermaLink="true">https://www.watch.impress.co.jp/docs/news/2165233.html</guid>
+<pubDate>Wed, 16 Dec 2026 03:54:09 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>「まだゴミ出せる?」 品川区がごみ収集状況のリアルタイム確認サービス — はてなブックマーク テクノロジー / score: 50 ()</description>
+</item>
+<item>
 <title>[50] トランプ大統領が「AIの制限や過度な規制を行う体制構築の拒否」を表明</title>
 <link>https://gigazine.net/news/20261216-trump-rejects-ai-restrictions/</link>
 <guid isPermaLink="true">https://gigazine.net/news/20261216-trump-rejects-ai-restrictions/</guid>
@@ -399,36 +767,12 @@
 <description>アメリカ・フロリダ州で開幕したG20首脳会談で、中国やヨーロッパがAIの急速な進歩に対する国際的な安全対策の必要性を訴えたのに対し、アメリカのドナルド・トランプ大統領が「SI(超知能＝AIのこと)を制限したり、過度な規制をしたりする国際主義的体制の構築を拒否する」と主張しました。ただし、中国・習近平国家主席とはAI開発に関する「ガードレール」の必要性について議論する予定も示しました。 続きを読む... — GIGAZINE / score: 50 ()</description>
 </item>
 <item>
-<title>[50] 待ってた！ まいたけ200gの衝撃バーガーが復活！ ドムドムで23日から</title>
-<link>https://ascii.jp/elem/000/004/461/4461150/?rss</link>
-<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461150/?rss</guid>
-<pubDate>Wed, 16 Dec 2026 03:50:00 +0000</pubDate>
-<category>ASCII.jp</category>
-<description>ドムドムハンバーガーは、12月23日に「今夜はまいたけバーガー」を全国の店舗で販売します。待ってた！ あのまいたけバーガーが帰ってきた！ — ASCII.jp / score: 50 ()</description>
-</item>
-<item>
-<title>[50] エレコム「RAVARKS」第1弾、14型PCが入る18Lの軽量バックパックを発売</title>
-<link>https://ascii.jp/elem/000/004/461/4461456/?rss</link>
-<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461456/?rss</guid>
-<pubDate>Wed, 16 Dec 2026 03:45:00 +0000</pubDate>
-<category>ASCII.jp</category>
-<description>エレコムは軽量バックパック「RAVARKS FLUX PACK 18」を12月下旬に発売。容量18L、重量800g台で、14インチまでのノートPCを側面からも取り出せる。タブレット用ポケットやキャリーベルトを備え、先行予約では2000円引きで購入できる。 — ASCII.jp / score: 50 ()</description>
-</item>
-<item>
 <title>[50] iPhoneも「画面覗き見防止機能」を検討中？</title>
 <link>https://www.gizmodo.jp/article/iphone-privacy-display-rumor/</link>
 <guid isPermaLink="true">https://www.gizmodo.jp/article/iphone-privacy-display-rumor/</guid>
 <pubDate>Wed, 16 Dec 2026 03:45:00 +0000</pubDate>
 <category>ギズモード・ジャパン</category>
 <description>リーカーのIce Universe氏によると、AppleがiPhone向けに画面の覗き見防止機能を開発中であることが判明した。ハードウェアの構造的な変更が必要となるため、搭載されるのは2028年のiPhone 21以降になると予想されている。 — ギズモード・ジャパン / score: 50 ()</description>
-</item>
-<item>
-<title>[50] 【GPS10】この冬、注目の製品が大集結！ 展示するゲーミングガジェットの一部を紹介します！</title>
-<link>https://ascii.jp/elem/000/004/461/4461173/?rss</link>
-<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461173/?rss</guid>
-<pubDate>Wed, 16 Dec 2026 03:30:00 +0000</pubDate>
-<category>ASCII.jp</category>
-<description>12月19日（土）開催のアスキー主催イベント「TOKYO Gaming-PC STREET 10 in LIFORK AKIHABARA II」では、この冬注目のゲーミングガジェットを豊富に揃えました！ 会場マップとともに、それぞれの展示コーナーの見どころをご紹介しましょう！ — ASCII.jp / score: 50 ()</description>
 </item>
 <item>
 <title>[50] Web会議でカメラオフ、なんか冷たくない？好きな動画を流せば「居る感」出せるよ</title>
@@ -447,14 +791,6 @@
 <description>プログラミング未経験の税理士が、米AnthropicのAIコーディングツール「Claude Code」を使い、通帳や領収書から仕訳データを作るシステムを約1カ月で自作した。稼働後に待っていたのは、7月だけで変更履歴が81本に上る“保守地獄”だった――。 システムを開発したのは、鈴木税務経営事務所（名古屋市）の鈴木昌道代表。作成... — はてなブックマーク テクノロジー / score: 50 ()</description>
 </item>
 <item>
-<title>[50] 50年以上の老舗「ちゃんこ江戸沢」の味がファミマに！ ちゃんこみそ汁、80kcalで登場</title>
-<link>https://ascii.jp/elem/000/004/461/4461259/?rss</link>
-<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461259/?rss</guid>
-<pubDate>Wed, 16 Dec 2026 03:25:00 +0000</pubDate>
-<category>ASCII.jp</category>
-<description>ファミリーマートは12月15日、「ちゃんこ江戸沢監修 味噌ちゃんこ」を全国で発売中です。昭和49年創業のちゃんこ鍋専門店が監修した商品で、価格は278円です。 — ASCII.jp / score: 50 ()</description>
-</item>
-<item>
 <title>[50] 50年にわたる革新の歴史と最新テクノロジーを網羅する38種類の究極のプラグイン・バンドル、Eventide「Anthology ’27」リリース！</title>
 <link>https://computermusic.jp/2026/12/anthology-27/</link>
 <guid isPermaLink="true">https://computermusic.jp/2026/12/anthology-27/</guid>
@@ -469,342 +805,6 @@
 <pubDate>Wed, 16 Dec 2026 03:16:26 +0000</pubDate>
 <category>iPhone Mania</category>
 <description>ソフトバンクは2026年12月15日、イベント会場で5Gスタンドアローン（5G SA）に接続したiPhoneやiPadに、イベント名や会場名を含む独自のネットワークロゴを表示する取り組みを発表しました。 同社によると国内 […] — iPhone Mania / score: 50 ()</description>
-</item>
-<item>
-<title>[50] 任天堂「メトロイド ラヴェナス」単独Directを1月7日23時より放送　「40周年で初!?」「泣いちゃう」</title>
-<link>https://ascii.jp/elem/000/004/461/4461358/?rss</link>
-<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461358/?rss</guid>
-<pubDate>Wed, 16 Dec 2026 03:15:00 +0000</pubDate>
-<category>ASCII.jp</category>
-<description>任天堂は2027年1月7日23時より「メトロイド ラヴェナス Direct 2027.1.7」を配信すると告知した。1月28日に発売するNintendo Switch 2用ソフトの最新情報が紹介される。 — ASCII.jp / score: 50 ()</description>
-</item>
-<item>
-<title>[50] 3日間限定で286円引き！ からあげ定食649円、ごはんは大盛り無料【年末大感謝祭】</title>
-<link>https://ascii.jp/elem/000/004/461/4461234/?rss</link>
-<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461234/?rss</guid>
-<pubDate>Wed, 16 Dec 2026 03:15:00 +0000</pubDate>
-<category>ASCII.jp</category>
-<description>からやまは12月18日～20日の3日間、年末大感謝祭を開催。人気のからあげ定食3品を最大260円値下げし、単品からあげ2種類も各110円で販売します。からあげ定食3品が最大260円引き！ごはん大盛は無料 — ASCII.jp / score: 50 ()</description>
-</item>
-<item>
-<title>[50] スマートグラスに欲しかったのは、案外こういう機能かもしれない</title>
-<link>https://www.gizmodo.jp/article/2612-rema-switch-smart-sunglasses/</link>
-<guid isPermaLink="true">https://www.gizmodo.jp/article/2612-rema-switch-smart-sunglasses/</guid>
-<pubDate>Wed, 16 Dec 2026 03:15:00 +0000</pubDate>
-<category>ギズモード・ジャパン</category>
-<description>REMA Switchは、ツルを撫でるだけで4色にレンズの色を変えられるスマートグラス。音楽再生やAIとの会話機能も搭載しています。 — ギズモード・ジャパン / score: 50 ()</description>
-</item>
-<item>
-<title>[50] 「男性の汗」に含まれるフェロモン候補の化学物質が「女性の噂話」に影響を与える可能性</title>
-<link>https://gigazine.net/news/20261216-mens-sweat-chemical-womans-gossip/</link>
-<guid isPermaLink="true">https://gigazine.net/news/20261216-mens-sweat-chemical-womans-gossip/</guid>
-<pubDate>Wed, 16 Dec 2026 03:05:00 +0000</pubDate>
-<category>GIGAZINE</category>
-<description>人間は自分自身の体臭にはなかなか気付けないものですが、無意識のうちに相手の体臭からさまざまな情報を受け取っています。実際、「女性はパートナーがいる男性といない男性の匂いを嗅ぎ分けられる」という研究結果や、「女性の体臭成分には男性にポジティブな生理・心理効果を与えるものがある」との研究結果が報告されています。新たな研究では、「男性の汗」に含まれている化学物質が「女性の噂(うわさ)話」に影響している可能性があると示されました。 続きを読む... — GIGAZINE / score: 50 ()</description>
-</item>
-<item>
-<title>[50] あらゆるジャンルに適した3PU搭載ギター音源、 IMPACT SOUNDWORKS「SHREDDAGE 3 STRATUS」が46%OFF！</title>
-<link>https://computermusic.jp/2026/12/shreddage-3-stratus/</link>
-<guid isPermaLink="true">https://computermusic.jp/2026/12/shreddage-3-stratus/</guid>
-<pubDate>Wed, 16 Dec 2026 03:01:22 +0000</pubDate>
-<category>Computer Music Japan</category>
-<description>あらゆるジャンルに適した3PU搭載ギター音源、 IMPACT SOUNDWORKS「SHREDDAGE 3 STRATUS」が46%OFFとなっています。 Impact Soundworksでは、年末年始セールを開催中で... The post あらゆるジャンルに適した3PU搭載ギター音源、 IMPACT SOUNDWORKS「SHREDDAGE 3 STRATUS」が46%OFF！ first appeared on Computer Music Japan . — Computer Music Japan / score: 50 ()</description>
-</item>
-<item>
-<title>[50] NVIDIAが意思決定モデル「Nemotron 3.5 Decision」をオープンウェイトモデルとして公開</title>
-<link>https://gigazine.net/news/20261216-nvidia-nemotron-decision/</link>
-<guid isPermaLink="true">https://gigazine.net/news/20261216-nvidia-nemotron-decision/</guid>
-<pubDate>Wed, 16 Dec 2026 03:00:00 +0000</pubDate>
-<category>GIGAZINE</category>
-<description>NVIDIAが意思決定モデル「Nemotron 3.5 Decision」を現地時間の2026年12月15日に公開しました。オープンウェイトモデルとして公開されており、事後学習による性能強化も可能です。 続きを読む... — GIGAZINE / score: 50 ()</description>
-</item>
-<item>
-<title>[50] 【健保・共済組合向け】指定運動療法施設の知見をもとにした「疾患別オンライン運動プログラム」の相談受付を開始</title>
-<link>https://ascii.jp/elem/000/004/461/4461460/?rss</link>
-<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461460/?rss</guid>
-<pubDate>Wed, 16 Dec 2026 03:00:00 +0000</pubDate>
-<category>ASCII.jp</category>
-<description>【健保・共済組合向け】指定運動療法施設の知見をもとにした「疾患別オンライン運動プログラム」の相談受付を開始 — ASCII.jp / score: 50 ()</description>
-</item>
-<item>
-<title>[50] うどん倍盛り無料！ 「武蔵野うどん」がせいろ1枚→2枚に！ すかいらーく系列「藍屋」で開催中</title>
-<link>https://ascii.jp/elem/000/004/461/4461231/?rss</link>
-<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461231/?rss</guid>
-<pubDate>Wed, 16 Dec 2026 03:00:00 +0000</pubDate>
-<category>ASCII.jp</category>
-<description>藍屋は、すかいらーくアプリで武蔵野うどんの倍盛りクーポンを12月21日まで配信。対象の豚肉つけ汁うどんを注文すると、追加うどん1枚が無料になり、せいろ2枚を楽しめます。うどん2枚ってテンション上がる！ — ASCII.jp / score: 50 ()</description>
-</item>
-<item>
-<title>[50] 日本三大山城夜景を楽しむ「政宗ビュー」から光のトンネルまで！　冬を彩る仙台の夜景＆イルミネーション5選</title>
-<link>https://ascii.jp/elem/000/004/460/4460238/?rss</link>
-<guid isPermaLink="true">https://ascii.jp/elem/000/004/460/4460238/?rss</guid>
-<pubDate>Wed, 16 Dec 2026 03:00:00 +0000</pubDate>
-<category>ASCII.jp</category>
-<description>仙台市には、日本三大山城夜景に数えられる仙台城跡やSENDAI光のページェントなど無料の夜景名所5選が揃います。2026年12月から2027年2月にかけ、AER展望テラスや七北田公園、定禅寺通で市街の灯りと光の演出を楽しめます。 — ASCII.jp / score: 50 ()</description>
-</item>
-<item>
-<title>[50] アンモニアを低コストで分解する新触媒を開発、脱炭素と水素社会の基盤を築く革新技術</title>
-<link>https://ascii.jp/elem/000/004/459/4459126/?rss</link>
-<guid isPermaLink="true">https://ascii.jp/elem/000/004/459/4459126/?rss</guid>
-<pubDate>Wed, 16 Dec 2026 03:00:00 +0000</pubDate>
-<category>ASCII.jp</category>
-<description>東京科学大学総合研究院の北野政明教授は、アンモニアを低温で分解できる非貴金属の触媒を開発することで、将来の水素社会に備えようとしている。 — ASCII.jp / score: 50 ()</description>
-</item>
-<item>
-<title>[50] 最大500mmのHONORに1インチセンサー内蔵のファーウェイ！ 中華スマホの「外付けレンズ」進化が止まらない</title>
-<link>https://ascii.jp/elem/000/004/454/4454813/?rss</link>
-<guid isPermaLink="true">https://ascii.jp/elem/000/004/454/4454813/?rss</guid>
-<pubDate>Wed, 16 Dec 2026 03:00:00 +0000</pubDate>
-<category>ASCII.jp</category>
-<description>OPPOのFind X10シリーズなど、日本市場でも注目が高まるスマホ用純正テレコンバーターレンズを徹底比較。最大500mmのHONORや400mmのvivo、さらには1インチセンサー内蔵のレンズカメラを投入したファーウェイまで、各社の超望遠戦略に迫ります。 — ASCII.jp / score: 50 ()</description>
-</item>
-<item>
-<title>[50] 「MQTT」って何？ 少ない通信量でIoT機器とクラウドをつなぐ軽量通信プロトコル</title>
-<link>https://ascii.jp/elem/000/004/454/4454409/?rss</link>
-<guid isPermaLink="true">https://ascii.jp/elem/000/004/454/4454409/?rss</guid>
-<pubDate>Wed, 16 Dec 2026 03:00:00 +0000</pubDate>
-<category>ASCII.jp</category>
-<description>IoTに関連する専門用語の数々をわかりやすく解説していきます。今回は「MQTT（エムキューティーティー）」をご紹介 — ASCII.jp / score: 50 ()</description>
-</item>
-<item>
-<title>[50] Gentle Monster×Googleのスマートグラス、Meta一強を崩す。でも追い越してはいない</title>
-<link>https://www.gizmodo.jp/article/google-samsung-intelligent-eyewear-review/</link>
-<guid isPermaLink="true">https://www.gizmodo.jp/article/google-samsung-intelligent-eyewear-review/</guid>
-<pubDate>Wed, 16 Dec 2026 03:00:00 +0000</pubDate>
-<category>ギズモード・ジャパン</category>
-<description>GoogleとSamsungが共同開発したアメリカ発売のスマートグラスIntelligent Eyewearは、450ドルから展開され、Geminiや12MPカメラを搭載している。 — ギズモード・ジャパン / score: 50 ()</description>
-</item>
-<item>
-<title>[50] HOTONEから、“Skylineシリーズ”の新作3モデルが登場</title>
-<link>https://guitarmagazine.jp/news/2026-1216-hotone-skyline-series/</link>
-<guid isPermaLink="true">https://guitarmagazine.jp/news/2026-1216-hotone-skyline-series/</guid>
-<pubDate>Wed, 16 Dec 2026 03:00:00 +0000</pubDate>
-<category>ギター・マガジンWEB</category>
-<description>HOTONE（ホットーン）より、2012年に展開された“Skylineシリーズ”をリバイバルしたコンパクト・ペダル3製品が新登場した。 今回リリースされたのは、ハイゲイン・ディストーションの“Djent”、ピッチ・シフター／ハーモナイザーの“Harmony”、そしてビットクラッシャー／サンプルレート — ギター・マガジンWEB / score: 50 ()</description>
-</item>
-<item>
-<title>[50] プロテニス選手テイラー・フリッツがストックホルム・オープンで優勝した時に毎日「World of Warcraft: Forever」をプレイしていたことを明かす</title>
-<link>https://gigazine.net/news/20261216-tennis-star-taylor-fritz-world-of-warcraft-forever/</link>
-<guid isPermaLink="true">https://gigazine.net/news/20261216-tennis-star-taylor-fritz-world-of-warcraft-forever/</guid>
-<pubDate>Wed, 16 Dec 2026 02:56:00 +0000</pubDate>
-<category>GIGAZINE</category>
-<description>2026年11月にスウェーデンのストックホルムで開催されたATPツアー250のテニストーナメントであるストックホルム・オープンで優勝したテイラー・フリッツ選手が、同大会で優勝した際、毎日「World of Warcraft: Forever」をプレイしていたことを明かしています。 続きを読む... — GIGAZINE / score: 50 ()</description>
-</item>
-<item>
-<title>[50] MetaのパーソナルAIエージェント「Muse」のWindowsネイティブアプリがついに登場、PC上のファイル編集やアプリの操作も可能</title>
-<link>https://gigazine.net/news/20261216-meta-muse-for-windows/</link>
-<guid isPermaLink="true">https://gigazine.net/news/20261216-meta-muse-for-windows/</guid>
-<pubDate>Wed, 16 Dec 2026 02:55:00 +0000</pubDate>
-<category>GIGAZINE</category>
-<description>MetaがパーソナルAIエージェント「Muse」のWindows向けネイティブアプリの提供を開始しました。Microsoft Storeから無料でダウンロード可能で、ユーザーの許可を得た上でPC内のファイルを読み取ったり編集したりできるほか、PC上のアプリを直接操作することも可能です。 続きを読む... — GIGAZINE / score: 50 ()</description>
-</item>
-<item>
-<title>[50] メタのAI「Muse」Windows版を提供開始　デスクトップでMuseとおしゃべり</title>
-<link>https://ascii.jp/elem/000/004/461/4461355/?rss</link>
-<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461355/?rss</guid>
-<pubDate>Wed, 16 Dec 2026 02:55:00 +0000</pubDate>
-<category>ASCII.jp</category>
-<description>メタは12月16日、AIエージェント「Muse」のWindows版アプリの配信を開始した。 — ASCII.jp / score: 50 ()</description>
-</item>
-<item>
-<title>[50] AI時代、採用に残る「人事の価値」とは。1,000時間削減の先にビズリーチが見据える採用の思想を採用部 部長 山本寛明氏が語る。「BtoB Growth EXPO for HR」にて1月21日開催</title>
-<link>https://ascii.jp/elem/000/004/461/4461461/?rss</link>
-<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461461/?rss</guid>
-<pubDate>Wed, 16 Dec 2026 02:54:43 +0000</pubDate>
-<category>ASCII.jp</category>
-<description>AI時代、採用に残る「人事の価値」とは。1,000時間削減の先にビズリーチが見据える採用の思想を採用部 部長 山本寛明氏が語る。「BtoB Growth EXPO for HR」にて1月21日開催 — ASCII.jp / score: 50 ()</description>
-</item>
-<item>
-<title>[50] EU AIによる解雇禁止へ法案提案</title>
-<link>https://news.yahoo.co.jp/pickup/6606424?source=rss</link>
-<guid isPermaLink="true">https://news.yahoo.co.jp/pickup/6606424?source=rss</guid>
-<pubDate>Wed, 16 Dec 2026 02:52:25 +0000</pubDate>
-<category>Yahoo!ニュース IT</category>
-<description> — Yahoo!ニュース IT / score: 50 ()</description>
-</item>
-<item>
-<title>[50] 気兼ねなく履ける値段なのに、ちゃんとプーマ。一足あると何かと便利なスニーカーが3,000円台</title>
-<link>https://ascii.jp/elem/000/004/460/4460912/?rss</link>
-<guid isPermaLink="true">https://ascii.jp/elem/000/004/460/4460912/?rss</guid>
-<pubDate>Wed, 16 Dec 2026 02:50:00 +0000</pubDate>
-<category>ASCII.jp</category>
-<description>プーマのスニーカー「Vコート バルク」がAmazonで割引対象。参考価格5,390円から30％オフの3,755円で販売中。服装に合わせやすいシンプルなデザインで、クッション性にも配慮。メンズスニーカー部門でベストセラー1位を獲得している人気モデルが、3,000円台で手に入る。 — ASCII.jp / score: 50 ()</description>
-</item>
-<item>
-<title>[50] AIによるプリセット生成機能搭載！豊かなサウンドメイキングを実現するシンセサイザー、Reveal Sound「Spire」が59%OFF！</title>
-<link>https://computermusic.jp/2026/12/reveal-sound-spire-sale/</link>
-<guid isPermaLink="true">https://computermusic.jp/2026/12/reveal-sound-spire-sale/</guid>
-<pubDate>Wed, 16 Dec 2026 02:46:08 +0000</pubDate>
-<category>Computer Music Japan</category>
-<description>AIによるプリセット生成機能搭載！豊かなサウンドメイキングを実現するシンセサイザー、Reveal Sound「Spire」が59%OFFとなっています。 Reveal Soundでは、ウインターセールを開催中です。合わせ... The post AIによるプリセット生成機能搭載！豊かなサウンドメイキングを実現するシンセサイザー、Reveal Sound「Spire」が59%OFF！ first appeared on Computer Music Japan . — Computer Music Japan / score: 50 ()</description>
-</item>
-<item>
-<title>[50] タイムズカーシェアの個人情報流出、金銭的な実害も補償へ</title>
-<link>https://ascii.jp/elem/000/004/461/4461352/?rss</link>
-<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461352/?rss</guid>
-<pubDate>Wed, 16 Dec 2026 02:45:00 +0000</pubDate>
-<category>ASCII.jp</category>
-<description>タイムズカーシェアを運営するパーク24は12月15日、不正アクセスによる個人情報流出を受け、関連する被害を受けたユーザーの個別相談窓口を設置する方針を公表した。2027年2月の開設を予定している。 — ASCII.jp / score: 50 ()</description>
-</item>
-<item>
-<title>[50] BMWと共同設計した「AI車椅子」が登場。階段昇降や直立もできる</title>
-<link>https://www.gizmodo.jp/article/2612-bmw-pixelwerks-ai-wheelchair/</link>
-<guid isPermaLink="true">https://www.gizmodo.jp/article/2612-bmw-pixelwerks-ai-wheelchair/</guid>
-<pubDate>Wed, 16 Dec 2026 02:45:00 +0000</pubDate>
-<category>ギズモード・ジャパン</category>
-<description>PixelWerksとBMWのDesignworksが共同設計した電動車椅子「PixelWerks One」。階段昇降や直立変形、AIナビなどを搭載しているんだとか。希望小売価格はなんと約810万円。初期ロット200台が予約受付中です。 — ギズモード・ジャパン / score: 50 ()</description>
-</item>
-<item>
-<title>[50] 阿頼耶識MCPで君のAIに「存在しない記憶」を叩き込め！ - Tabelog Tech Blog</title>
-<link>https://tech-blog.tabelog.com/entry/advent-calendar-20261216</link>
-<guid isPermaLink="true">https://tech-blog.tabelog.com/entry/advent-calendar-20261216</guid>
-<pubDate>Wed, 16 Dec 2026 02:42:41 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>はじめに この記事は 食べログアドベントカレンダー2026 の16日目の記事です🎄 こんにちは。食べログカンパニー 開発本部 技術部 マイクロサービスチームの栗山 a.k.a. @weakboson です。 呪術廻戦には、初対面の相手との思い出が突然よみがえる「存在しない記憶」という有名な場面があります。これを AI で起こしたい、... — はてなブックマーク テクノロジー / score: 50 ()</description>
-</item>
-<item>
-<title>[50] 「LLMOチェキ」、兵庫県でホワイトラベルパートナー・販売代理店を5社募集</title>
-<link>https://ascii.jp/elem/000/004/461/4461462/?rss</link>
-<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461462/?rss</guid>
-<pubDate>Wed, 16 Dec 2026 02:40:00 +0000</pubDate>
-<category>ASCII.jp</category>
-<description>「LLMOチェキ」、兵庫県でホワイトラベルパートナー・販売代理店を5社募集 — ASCII.jp / score: 50 ()</description>
-</item>
-<item>
-<title>[50] カップラーメン卒業のお知らせ。手間がない袋麺の時代が来てしまった</title>
-<link>https://www.gizmodo.jp/article/2612-microwave-ramen-maker/</link>
-<guid isPermaLink="true">https://www.gizmodo.jp/article/2612-microwave-ramen-maker/</guid>
-<pubDate>Wed, 16 Dec 2026 02:35:00 +0000</pubDate>
-<category>ギズモード・ジャパン</category>
-<description>レンジ de ラーメンメーカーは、電子レンジだけで袋麺を調理できるどんぶり型の容器。目盛りもあるので、簡単に袋麺を作れます。 — ギズモード・ジャパン / score: 50 ()</description>
-</item>
-<item>
-<title>[50] エンジニアがマーケティング領域に深く入り込んで気づいた、本当の課題 - Speee DEVELOPER BLOG</title>
-<link>https://tech.speee.jp/entry/engineer-in-marketing-field</link>
-<guid isPermaLink="true">https://tech.speee.jp/entry/engineer-in-marketing-field</guid>
-<pubDate>Wed, 16 Dec 2026 02:33:57 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>※この記事は、2026 Speee Advent Calendar17日目の記事です。 昨日の記事はこちら はじめに こんにちは、リフォーム・リペア事業本部でエンジニアをしている橋本です。リフォームを考えている人とリフォーム会社をつなぐ「ヌリカエ」というサービスを担当しています。この記事は、エンジニアを目指しつつ、事業側の仕事... — はてなブックマーク テクノロジー / score: 50 ()</description>
-</item>
-<item>
-<title>[50] 簡単操作で伝統のベースサウンドを操る！ジャズベ専用音源、AMPLE SOUND「AMPLE BASS J 4」が20%OFF！</title>
-<link>https://computermusic.jp/2026/12/ample-bass-j-4/</link>
-<guid isPermaLink="true">https://computermusic.jp/2026/12/ample-bass-j-4/</guid>
-<pubDate>Wed, 16 Dec 2026 02:31:55 +0000</pubDate>
-<category>Computer Music Japan</category>
-<description>簡単操作で伝統のベースサウンドを操る！ジャズベ専用音源、AMPLE SOUND「AMPLE BASS J 4」が20%OFFとなっています。 AMPLE SOUNDでは、ウインターセールを開催中です。合わせてチェックして... The post 簡単操作で伝統のベースサウンドを操る！ジャズベ専用音源、AMPLE SOUND「AMPLE BASS J 4」が20%OFF！ first appeared on Computer Music Japan . — Computer Music Japan / score: 50 ()</description>
-</item>
-<item>
-<title>[50] 【省力化投資補助金 採択結果の分析】採択の7件に1件がAI・業務システム、AIを含む計画は1.6倍に｜AIworker調べ</title>
-<link>https://ascii.jp/elem/000/004/461/4461466/?rss</link>
-<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461466/?rss</guid>
-<pubDate>Wed, 16 Dec 2026 02:30:00 +0000</pubDate>
-<category>ASCII.jp</category>
-<description>【省力化投資補助金 採択結果の分析】採択の7件に1件がAI・業務システム、AIを含む計画は1.6倍に｜AIworker調べ — ASCII.jp / score: 50 ()</description>
-</item>
-<item>
-<title>[50] 「名探偵コナン」セガ新作グッズ キラキラのホログラム缶バッジ第三弾が登場！</title>
-<link>https://ascii.jp/elem/000/004/461/4461464/?rss</link>
-<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461464/?rss</guid>
-<pubDate>Wed, 16 Dec 2026 02:30:00 +0000</pubDate>
-<category>ASCII.jp</category>
-<description>「名探偵コナン」セガ新作グッズ キラキラのホログラム缶バッジ第三弾が登場！ — ASCII.jp / score: 50 ()</description>
-</item>
-<item>
-<title>[50] OrcaRouter、モデルとAIエージェントを実測比較する「Eval Studio」を提供開始</title>
-<link>https://ascii.jp/elem/000/004/461/4461463/?rss</link>
-<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461463/?rss</guid>
-<pubDate>Wed, 16 Dec 2026 02:30:00 +0000</pubDate>
-<category>ASCII.jp</category>
-<description>OrcaRouter、モデルとAIエージェントを実測比較する「Eval Studio」を提供開始 — ASCII.jp / score: 50 ()</description>
-</item>
-<item>
-<title>[50] 「グラコロ」がグラコロじゃなかった時代！ マックの冬の定番、昔の名前は？</title>
-<link>https://ascii.jp/elem/000/004/461/4461353/?rss</link>
-<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461353/?rss</guid>
-<pubDate>Wed, 16 Dec 2026 02:30:00 +0000</pubDate>
-<category>ASCII.jp</category>
-<description>マクドナルドの冬の定番グラコロですが、発売当初の名前は「グラコロ」ではありませんでした。では、登場時の名前は？ — ASCII.jp / score: 50 ()</description>
-</item>
-<item>
-<title>[50] Apple、今回は「オーディオインテリジェンス」機能を見送り。みんなの声を尊重</title>
-<link>https://www.gizmodo.jp/article/2612-apple-audio-intelligence-delay/</link>
-<guid isPermaLink="true">https://www.gizmodo.jp/article/2612-apple-audio-intelligence-delay/</guid>
-<pubDate>Wed, 16 Dec 2026 02:30:00 +0000</pubDate>
-<category>ギズモード・ジャパン</category>
-<description>12月15日提供のiOS 27.3で、Apple Watch向けのオーディオインテリジェンス機能「ライブ早戻し」と「Siri Recap」の見送られました。ユーザーの懸念する声を反映した結果といえます。 — ギズモード・ジャパン / score: 50 ()</description>
-</item>
-<item>
-<title>[50] Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始</title>
-<link>https://www.itmedia.co.jp/news/article/2612/16/2000004070/</link>
-<guid isPermaLink="true">https://www.itmedia.co.jp/news/article/2612/16/2000004070/</guid>
-<pubDate>Wed, 16 Dec 2026 02:28:08 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>AIがユーザーに代わってPCを操作する機能は、米OpenAIや米Anthropicも提供している。OpenAIは12月14日に音声やテキストでMacをリアルタイムに操作できる「Skydive」を発表したばかりだ。Anthropicも3月から「Claude Cowork」などでPC操作機能を提供しているが、いずれも有料プラン向けだ。Googleは無料化で利用者層の拡... — はてなブックマーク テクノロジー / score: 50 ()</description>
-</item>
-<item>
-<title>[50] Googleが意思決定モデル「Gemini Decision 2」をリリース、テキスト・画像・音声・動画・PDFを入力可能でベンチマークテストでは世界最高性能</title>
-<link>https://gigazine.net/news/20261216-google-gemini-decision-2/</link>
-<guid isPermaLink="true">https://gigazine.net/news/20261216-google-gemini-decision-2/</guid>
-<pubDate>Wed, 16 Dec 2026 02:28:00 +0000</pubDate>
-<category>GIGAZINE</category>
-<description>Googleが意思決定モデル「Gemini Decision 2」を現地時間の2026年12月15日にリリースしました。前バージョンから性能が向上して第三者機関のベンチマークテストで世界最高性能を記録しています。 続きを読む... — GIGAZINE / score: 50 ()</description>
-</item>
-<item>
-<title>[50] Anker、iPhone 18 Pro向けケース「Anker Magnetic Phone Case」を発売——ウーブンナイロン素材採用やキックスタンドなどが特徴</title>
-<link>https://taisy0.com/2026/12/16/231766.html</link>
-<guid isPermaLink="true">https://taisy0.com/2026/12/16/231766.html</guid>
-<pubDate>Wed, 16 Dec 2026 02:27:17 +0000</pubDate>
-<category>気になる、記になる…</category>
-<description>本日、Ankerが、iPhone 18 Pro/iPhone 17 Proシリーズに対応した「Anker Magnetic Phone Case」を発売しました。 本製品は、厳選された高耐久のナイロン繊維を3Dジャガード […] — 気になる、記になる… / score: 50 ()</description>
-</item>
-<item>
-<title>[50] ワンダークエストグローバル、創業100周年を迎えたトルコワインの名門「ドルジャ（DOLUCA）」の日本市場での販売を本格化</title>
-<link>https://ascii.jp/elem/000/004/461/4461465/?rss</link>
-<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461465/?rss</guid>
-<pubDate>Wed, 16 Dec 2026 02:24:16 +0000</pubDate>
-<category>ASCII.jp</category>
-<description>ワンダークエストグローバル、創業100周年を迎えたトルコワインの名門「ドルジャ（DOLUCA）」の日本市場での販売を本格化 — ASCII.jp / score: 50 ()</description>
-</item>
-<item>
-<title>[50] Googleが音楽生成AIの「Lyria 4」を発表</title>
-<link>https://gigazine.net/news/20261216-google-lyria-4/</link>
-<guid isPermaLink="true">https://gigazine.net/news/20261216-google-lyria-4/</guid>
-<pubDate>Wed, 16 Dec 2026 02:20:00 +0000</pubDate>
-<category>GIGAZINE</category>
-<description>Googleが音楽生成AI「Lyria 4」を発表しました。生成した音楽を繰り返し修正できるのが特徴で、2026年12月15日から順次展開されています。 続きを読む... — GIGAZINE / score: 50 ()</description>
-</item>
-<item>
-<title>[50] 【12月下旬発送】可変速再生、ビートシンク、CDリッピングまで。CDを遊び尽くすポータブルプレーヤー、teenage engineering「EP/BC–1 professional CD player」リリース！</title>
-<link>https://computermusic.jp/2026/12/ep-bc-1professional-cd-player/</link>
-<guid isPermaLink="true">https://computermusic.jp/2026/12/ep-bc-1professional-cd-player/</guid>
-<pubDate>Wed, 16 Dec 2026 02:16:52 +0000</pubDate>
-<category>Computer Music Japan</category>
-<description>可変速再生、ビートシンク、CDリッピングまで。CDを遊び尽くすポータブルプレーヤー、teenage engineering「EP/BC–1 professional CD player」が予約受付中。 2026年12月1... The post 【12月下旬発送】可変速再生、ビートシンク、CDリッピングまで。CDを遊び尽くすポータブルプレーヤー、teenage engineering「EP/BC–1 professional CD player」リリース！ first appeared on Computer Music Japan . — Computer Music Japan / score: 50 ()</description>
-</item>
-<item>
-<title>[50] 「うれしすぎる、俺得すぎる」羽生結弦さん、『平成 新・鬼ヶ島』がSwitchで遊べると大興奮</title>
-<link>https://ascii.jp/elem/000/004/461/4461351/?rss</link>
-<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461351/?rss</guid>
-<pubDate>Wed, 16 Dec 2026 02:15:00 +0000</pubDate>
-<category>ASCII.jp</category>
-<description>任天堂が「Nintendo Classics」に『平成 新・鬼ヶ島 前編』『平成 新・鬼ヶ島 後編』を追加した件について、フィギュアスケート選手の羽生結弦さんが反応を寄せていた。 — ASCII.jp / score: 50 ()</description>
-</item>
-<item>
-<title>[50] 日本の歴史を、北から南までまるごと。日本史アプリ「Tokimaru」が「琉球・沖縄の歴史」「北海道の歴史」の2冊を配信開始</title>
-<link>https://ascii.jp/elem/000/004/461/4461468/?rss</link>
-<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461468/?rss</guid>
-<pubDate>Wed, 16 Dec 2026 02:10:00 +0000</pubDate>
-<category>ASCII.jp</category>
-<description>日本の歴史を、北から南までまるごと。日本史アプリ「Tokimaru」が「琉球・沖縄の歴史」「北海道の歴史」の2冊を配信開始 — ASCII.jp / score: 50 ()</description>
-</item>
-<item>
-<title>[50] 社長も社員も「全員の話を聴く」社外メンタルヘルス推進室「Well-Cove」提供開始――形だけのチェックで、働く人と経営者を孤独にさせない｜株式会社ニイラ・サニージェム株式会社</title>
-<link>https://ascii.jp/elem/000/004/461/4461467/?rss</link>
-<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461467/?rss</guid>
-<pubDate>Wed, 16 Dec 2026 02:10:00 +0000</pubDate>
-<category>ASCII.jp</category>
-<description>社長も社員も「全員の話を聴く」社外メンタルヘルス推進室「Well-Cove」提供開始――形だけのチェックで、働く人と経営者を孤独にさせない｜株式会社ニイラ・サニージェム株式会社 — ASCII.jp / score: 50 ()</description>
 </item>
 </channel>
 </rss>
