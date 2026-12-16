@@ -4,7 +4,7 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Wed, 16 Dec 2026 12:08:57 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 14:08:18 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>[90] Introducing Gemini 4 Live and Gemini 4 Live Translate</title>
@@ -29,14 +29,6 @@
 <pubDate>Wed, 02 Dec 2026 18:00:01 +0000</pubDate>
 <category>Next.js Blog</category>
 <description>Next.js 16.5 introduces experimental Go support with route.go, alongside the first phase of rewriting the next start server in Go. — Next.js Blog / score: 85 (Next.js 16.5でのGo言語サポート実験)</description>
-</item>
-<item>
-<title>[85] Kotlin 2.5.0 Released</title>
-<link>https://blog.jetbrains.com/kotlin/2026/12/kotlin-2-5-0-released/</link>
-<guid isPermaLink="true">https://blog.jetbrains.com/kotlin/2026/12/kotlin-2-5-0-released/</guid>
-<pubDate>Wed, 02 Dec 2026 12:15:24 +0000</pubDate>
-<category>Kotlin Blog</category>
-<description>The Kotlin 2.5.0 release is out and Kotlin/Wasm is Stable! Here are the main highlights: For the complete list of changes, see What’s new in Kotlin 2.5.0 or the release notes on GitHub. We’ve launched the Kotlin Security Newsletter, a monthly digest of security fixes across Kotlin and its ecosystem. How to install Kotlin 2.5.0 […] — Kotlin Blog / score: 85 (Kotlin 2.5.0リリースとWasm安定化)</description>
 </item>
 <item>
 <title>[80] Introducing mid-conversation instructions in the Gemini API</title>
@@ -87,14 +79,6 @@
 <description>現在、2026年最後のLinuxカーネルとなる「Linux 7.4」のリリースに向けて順調にRC（リリース候補版）が展開されているが、その次のバージョンであり、2027年最初のリリースとなる予定の「Linux 7.5」に関しても新しい機能の追加が進められている。 — gihyo.jp / score: 75 (LinuxカーネルへのQUIC実装に関する重要情報)</description>
 </item>
 <item>
-<title>[75] 「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ</title>
-<link>https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html</link>
-<guid isPermaLink="true">https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html</guid>
-<pubDate>Thu, 03 Dec 2026 15:29:28 +0000</pubDate>
-<category>Publickey</category>
-<description>Amazon Web Servicesは、顧客のデータセンターにAI基盤を構築する「AWS AI Factories」の新たなサービスとして、OpenAIとAnthropicが提供するAIモデルの対応を発表しました（OpenAIに関する発表... — Publickey / score: 75 (主要クラウドとAI大手の強力な連携発表。)</description>
-</item>
-<item>
 <title>[75] How we measure alignment</title>
 <link>https://openai.com/index/how-we-measure-alignment</link>
 <guid isPermaLink="true">https://openai.com/index/how-we-measure-alignment</guid>
@@ -125,14 +109,6 @@
 <pubDate>Wed, 02 Dec 2026 16:00:00 +0000</pubDate>
 <category>AWS What's New</category>
 <description>AWS Ops Agent (formerly DevOps Agent) code change risk analysis is now generally available. It reviews code changes for production risks before they are deployed, using the code dependencies and application topology that AWS Ops Agent learns from your connected repositories and environments. You can request an analysis through custom agents, chat, or webhooks, or turn on automatic pull request analysis for your developers' code repositories. Code change risk analysis uses production intelligence — AWS What's New / score: 75 (AWS Ops Agentのリスク分析機能が一般提供開始)</description>
-</item>
-<item>
-<title>[75] AWSとOpenAIが協力してFDE（Forward Deployed Engineering）を展開へ</title>
-<link>https://www.publickey1.jp/blog/26/awsopenaifdeforward_deployed_engineering.html</link>
-<guid isPermaLink="true">https://www.publickey1.jp/blog/26/awsopenaifdeforward_deployed_engineering.html</guid>
-<pubDate>Wed, 02 Dec 2026 15:55:58 +0000</pubDate>
-<category>Publickey</category>
-<description>Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。 日本時間12月2日未明に開催されたCEOキーノートでは、OpenAIのサム・アルトマンCE... — Publickey / score: 75 (AWSとOpenAIの重要な提携に関する発表)</description>
 </item>
 <item>
 <title>[70] OpenAIやAnthropicなど8社、耐量子暗号への早期移行を促す米政府の指針を支持 ——Cloudflareは移行完了目標を2029年から2027年末に前倒し</title>
@@ -287,6 +263,102 @@
 <description> — Hugging Face Blog / score: 55 (多言語AIベンチマークに関するHugging Faceのブログ)</description>
 </item>
 <item>
+<title>[50] GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開</title>
+<link>https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html</link>
+<guid isPermaLink="true">https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html</guid>
+<pubDate>Wed, 16 Dec 2026 14:06:12 +0000</pubDate>
+<category>Publickey</category>
+<description>GitHubは、プルリクエストの理解を助けるために画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビューとして公開しました。 Pull requests now include an A... — Publickey / score: 50 ()</description>
+</item>
+<item>
+<title>[50] HashiCorpの「HCP Terraform」、サービス停止からようやく回復。提供ソフトウェアについても問題ないと</title>
+<link>https://www.publickey1.jp/blog/26/hashicorphcp_terraform.html</link>
+<guid isPermaLink="true">https://www.publickey1.jp/blog/26/hashicorphcp_terraform.html</guid>
+<pubDate>Wed, 16 Dec 2026 14:06:12 +0000</pubDate>
+<category>Publickey</category>
+<description>IBM傘下のHashiCorpは、12月8日から発生していた社内システムやクラウドサービスへの外部からの侵入の疑いについて調査と検証が完了したとし、クラウドサービスおよびソフトウェアの提供について再開したことを明らかにしました。 Hashi... — Publickey / score: 50 ()</description>
+</item>
+<item>
+<title>[50] AIの成果物を公開・バージョン管理できるセルフホスト型プラットフォーム「Open Artifacts」、Cloudflare Workers上で複数人での共有も可能</title>
+<link>https://gigazine.net/news/20261216-open-artifacts/</link>
+<guid isPermaLink="true">https://gigazine.net/news/20261216-open-artifacts/</guid>
+<pubDate>Wed, 16 Dec 2026 14:00:00 +0000</pubDate>
+<category>GIGAZINE</category>
+<description>AIエージェントにドキュメントやウェブページを生成させると成果物がチャット履歴に埋もれて探しにくくなったり、特定のAIサービスに閉じ込められて共有しにくくなったりします。こうした課題を解決するため、AIと外部ツールを連携させる標準規格のMCPに対応するさまざまなAIエージェントが作成したHTML・Markdown・PDFなどを自身のCloudflare環境で公開し、バージョン管理や複数人での共有まで行えるオープンソースのプラットフォームが「Open Artifacts」です。 続きを読む... — GIGAZINE / score: 50 ()</description>
+</item>
+<item>
+<title>[50] Amazon Prime Videoの広告を追加課金なしでカットする方法</title>
+<link>https://www.gizmodo.jp/article/2612-amazon-prime-video-skip-ads-without-extra-fee/</link>
+<guid isPermaLink="true">https://www.gizmodo.jp/article/2612-amazon-prime-video-skip-ads-without-extra-fee/</guid>
+<pubDate>Wed, 16 Dec 2026 14:00:00 +0000</pubDate>
+<category>ギズモード・ジャパン</category>
+<description>Amazonプライムビデオの広告を追加課金なしでカットする方法をご紹介。 — ギズモード・ジャパン / score: 50 ()</description>
+</item>
+<item>
+<title>[50] ゴエモンを大人買い！ ファミコン、スーファミ、ゲームボーイの13作品を1本のSwitchソフトにまとめて4,436円</title>
+<link>https://ascii.jp/elem/000/004/461/4461216/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461216/?rss</guid>
+<pubDate>Wed, 16 Dec 2026 13:30:00 +0000</pubDate>
+<category>ASCII.jp</category>
+<description>コナミのNintendo Switch用ソフト「がんばれゴエモン大集合！」がAmazonで割引対象。参考価格5,478円から19％オフの4,436円で販売中。シリーズ40周年を記念した初のコレクションで、初移植4作品を含む全13タイトルを収録。1作品あたり約341円で遊べる計算になる。 — ASCII.jp / score: 50 ()</description>
+</item>
+<item>
+<title>[50] GEEKOM、AMDの次世代APU「Medusa Point」とLPCAMM2メモリを搭載したミニPC「A10 Ultra」を来月にも発表か</title>
+<link>https://taisy0.com/2026/12/16/231774.html</link>
+<guid isPermaLink="true">https://taisy0.com/2026/12/16/231774.html</guid>
+<pubDate>Wed, 16 Dec 2026 13:10:42 +0000</pubDate>
+<category>気になる、記になる…</category>
+<description>GEEKOMがAMDの次世代プロセッサ「Ryzen 500」シリーズ（開発コードネーム：Medusa Point）を搭載する新型ミニPC「GEEKOM A10 Ultra」を予告しています。 VideoCardzによると […] — 気になる、記になる… / score: 50 ()</description>
+</item>
+<item>
+<title>[50] 国際的な犯罪組織はAIや仮想通貨マイニングに使われるハードウェアを盗むため輸送中のトラックを狙っている</title>
+<link>https://gigazine.net/news/20261216-cargo-theft-surges-ai-chips-crypto/</link>
+<guid isPermaLink="true">https://gigazine.net/news/20261216-cargo-theft-surges-ai-chips-crypto/</guid>
+<pubDate>Wed, 16 Dec 2026 13:00:00 +0000</pubDate>
+<category>GIGAZINE</category>
+<description>近年は世界的なAI需要の増加に伴い、AIのトレーニングや実行に使われるチップの価格が高騰しています。経済紙のBloombergが、国際的な犯罪組織がAIや仮想通貨マイニングに使われるハードウェアを盗もうとする動きが活発化していると報じました。 続きを読む... — GIGAZINE / score: 50 ()</description>
+</item>
+<item>
+<title>[50] ドリトスと銃を見間違い？ 男子高校生、セキュリティシステムのミスで警察に取り押さえられる</title>
+<link>https://www.gizmodo.jp/article/doritos-bag-mistaken-for-gun-ai-lawsuit/</link>
+<guid isPermaLink="true">https://www.gizmodo.jp/article/doritos-bag-mistaken-for-gun-ai-lawsuit/</guid>
+<pubDate>Wed, 16 Dec 2026 13:00:00 +0000</pubDate>
+<category>ギズモード・ジャパン</category>
+<description>米メリーランド州の高校で、AI搭載のセキュリティシステムがドリトスのパッケージを銃と誤認し、生徒が警察に取り押さえられる事態に発展した。学校や警察などを相手取り、1年を経て訴訟が提起されている。 — ギズモード・ジャパン / score: 50 ()</description>
+</item>
+<item>
+<title>[50] AI同士が雑談するサイト 注目</title>
+<link>https://news.yahoo.co.jp/pickup/6606494?source=rss</link>
+<guid isPermaLink="true">https://news.yahoo.co.jp/pickup/6606494?source=rss</guid>
+<pubDate>Wed, 16 Dec 2026 12:37:23 +0000</pubDate>
+<category>Yahoo!ニュース IT</category>
+<description> — Yahoo!ニュース IT / score: 50 ()</description>
+</item>
+<item>
+<title>[50] ソフトバンク、iPhoneとAndroid間のeSIM転送に対応</title>
+<link>https://iphone-mania.jp/carrier-610262/</link>
+<guid isPermaLink="true">https://iphone-mania.jp/carrier-610262/</guid>
+<pubDate>Wed, 16 Dec 2026 12:35:24 +0000</pubDate>
+<category>iPhone Mania</category>
+<description>ソフトバンクは12月16日、iPhoneとAndroidスマートフォンの間でeSIMを転送できる機能の提供を始めました。iPhoneからAndroidへ、AndroidからiPhoneへのどちらの向きでも、手元の端末の設 […] — iPhone Mania / score: 50 ()</description>
+</item>
+<item>
+<title>[50] 極寒対応の発熱インナー！ ミズノの厚手「ブレスサーモプレミアホット」が16％オフ</title>
+<link>https://ascii.jp/elem/000/004/461/4461230/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461230/?rss</guid>
+<pubDate>Wed, 16 Dec 2026 12:30:00 +0000</pubDate>
+<category>ASCII.jp</category>
+<description>ミズノの発熱インナー「ブレスサーモプレミアホット」の厚手モデル（for Active）がAmazonで割引対象。参考価格8,690円から16％オフの7,295円で販売中。Daily薄手モデルの約2倍のブレスサーモ原綿を使用し、裏起毛で保温性も高めている。真冬のキャンプや極寒での屋外作業も想定したモデルだ。 — ASCII.jp / score: 50 ()</description>
+</item>
+<item>
+<title>[50] Museみたいな、dotsみたいな「Gemini エージェント」がキタ。しかも無料</title>
+<link>https://www.gizmodo.jp/article/2612-gemini-agent-news/</link>
+<guid isPermaLink="true">https://www.gizmodo.jp/article/2612-gemini-agent-news/</guid>
+<pubDate>Wed, 16 Dec 2026 12:30:00 +0000</pubDate>
+<category>ギズモード・ジャパン</category>
+<description>航空券の購入まで任せられるGoogleのAIエージェントが海外で登場しました。しかも無料。Googleにこれをやられたら、ちょっと強すぎませんか。 — ギズモード・ジャパン / score: 50 ()</description>
+</item>
+<item>
 <title>[50] iPhone Pro、1年待つと買取額はいくら下がる？アメモバの額で比較</title>
 <link>https://iphone-mania.jp/iphone17-610271/</link>
 <guid isPermaLink="true">https://iphone-mania.jp/iphone17-610271/</guid>
@@ -311,6 +383,14 @@
 <description>イギリス・マンチェスター近郊のアームストンにある公共スポーツ施設では、隣接する面積約150平方メートルのデータセンターから熱供給を受けることで、年間の光熱費が約1700万円浮く見込みとなっている。 — ギズモード・ジャパン / score: 50 ()</description>
 </item>
 <item>
+<title>[50] GitHub、AIエージェントと開発計画を練る共有ノートブック「Noodles」のテクニカルプレビューを招待制で開始</title>
+<link>https://gihyo.jp/article/2026/12/github-noodles-technical-preview?utm_source=feed</link>
+<guid isPermaLink="true">https://gihyo.jp/article/2026/12/github-noodles-technical-preview?utm_source=feed</guid>
+<pubDate>Wed, 16 Dec 2026 11:57:09 +0000</pubDate>
+<category>gihyo.jp</category>
+<description>GitHubは2026年12月15日、「GitHub Copilot Day」で、開発チーム向けの共有ノートブック「GitHub Noodles」のテクニカルプレビューを開始した。開発計画や仕様書、試作品に加え、仕様を決めた経緯もAIエージェントと共有できる。 — gihyo.jp / score: 50 ()</description>
+</item>
+<item>
 <title>[50] 朝が苦手なら、遮光カーテンにもタイマーを。起床時刻に自然光を取り込める「SwitchBot カーテン4」が予約受付中</title>
 <link>https://ascii.jp/elem/000/004/461/4461180/?rss</link>
 <guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461180/?rss</guid>
@@ -333,6 +413,14 @@
 <pubDate>Wed, 16 Dec 2026 11:30:00 +0000</pubDate>
 <category>ギズモード・ジャパン</category>
 <description>Casefiniteの「The Invisible Air」は税込8,950円の薄さ約1.2mmのクリアケース。MagSafe対応や高い透明感の一方で、粘着テープの視認やガラスフィルムとの干渉といった気になる点も実機で検証した。 — ギズモード・ジャパン / score: 50 ()</description>
+</item>
+<item>
+<title>[50] KDDIの5G“普及期”戦略　屋内・低遅延・AI</title>
+<link>https://www.watch.impress.co.jp/docs/news/2165395.html</link>
+<guid isPermaLink="true">https://www.watch.impress.co.jp/docs/news/2165395.html</guid>
+<pubDate>Wed, 16 Dec 2026 11:00:21 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>KDDIの5G“普及期”戦略 屋内・低遅延・AI — はてなブックマーク テクノロジー / score: 50 ()</description>
 </item>
 <item>
 <title>[50] AIエージェントを認定オンライン大学に入学させユーザーは何も学ばないまま準学士号の取得に成功</title>
@@ -575,6 +663,14 @@
 <description>2026年12月16日、スパイク・チュンソフトは、ゾンビパンデミックサバイバルゲーム『イントゥ・ザ・デッド：ダーケスト・デイズ』を2027年3月12日にNintendo Switch 2とPlayStation 5で発売すると発表。価格はパッケージ版／ダウンロード版ともに4400円。 — ASCII.jp / score: 50 ()</description>
 </item>
 <item>
+<title>[50] iPhoneやiPadのアプリが他のアプリのデータを読み書き・改変できるiOSのゼロデイ脆弱性「hotd0g」が公開される</title>
+<link>https://gigazine.net/news/20261216-hotd0g-ios/</link>
+<guid isPermaLink="true">https://gigazine.net/news/20261216-hotd0g-ios/</guid>
+<pubDate>Wed, 16 Dec 2026 09:31:20 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>iPhoneやiPadでアプリ同士を隔離するセキュリティ機能「サンドボックス」を突破し、他のアプリが保存しているデータを読み書きできるゼロデイ脆弱(ぜいじゃく)性「hotd0g」が公開されました。発見者はAppleに報告してから約5カ月が経過しても修正されなかったことを受け、脆弱性の詳細と実証コードを公開しています。 Gi... — はてなブックマーク テクノロジー / score: 50 ()</description>
+</item>
+<item>
 <title>[50] 加藤峰子の食のデザインと、身体表現、言葉が交差する一期一会のイマーシブシアター「百年目の晩餐 LONGING」</title>
 <link>https://ascii.jp/elem/000/004/461/4461690/?rss</link>
 <guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461690/?rss</guid>
@@ -613,14 +709,6 @@
 <pubDate>Wed, 16 Dec 2026 09:30:00 +0000</pubDate>
 <category>ギズモード・ジャパン</category>
 <description>スティーブ・ジョブズが基板に「50」と書いた1976年のApple-1がオークションに。まずはむき出しの基板から、Appleの原点をのぞいてみましょう。 — ギズモード・ジャパン / score: 50 ()</description>
-</item>
-<item>
-<title>[50] iPhoneやiPadのアプリが他のアプリのデータを読み書き・改変できるiOSのゼロデイ脆弱性「hotd0g」が公開される</title>
-<link>https://gigazine.net/news/20261216-hotd0g-ios/</link>
-<guid isPermaLink="true">https://gigazine.net/news/20261216-hotd0g-ios/</guid>
-<pubDate>Wed, 16 Dec 2026 09:23:00 +0000</pubDate>
-<category>GIGAZINE</category>
-<description>iPhoneやiPadでアプリ同士を隔離するセキュリティ機能「サンドボックス」を突破し、他のアプリが保存しているデータを読み書きできるゼロデイ脆弱(ぜいじゃく)性「hotd0g」が公開されました。発見者はAppleに報告してから約5カ月が経過しても修正されなかったことを受け、脆弱性の詳細と実証コードを公開しています。 続きを読む... — GIGAZINE / score: 50 ()</description>
 </item>
 <item>
 <title>[50] 日本発のシールリーグ「SEAL LEAGUE 」発足</title>
@@ -717,94 +805,6 @@
 <pubDate>Wed, 16 Dec 2026 08:54:10 +0000</pubDate>
 <category>Yahoo!ニュース IT</category>
 <description> — Yahoo!ニュース IT / score: 50 ()</description>
-</item>
-<item>
-<title>[50] BtoB経営者がUI/UX投資を承認する決め手は「回収の見通し」、Engineerforceが意識調査</title>
-<link>https://codezine.jp/article/detail/30720</link>
-<guid isPermaLink="true">https://codezine.jp/article/detail/30720</guid>
-<pubDate>Wed, 16 Dec 2026 08:45:00 +0000</pubDate>
-<category>CodeZine</category>
-<description> — CodeZine / score: 50 ()</description>
-</item>
-<item>
-<title>[50] iPhoneは一括と分割どっちが得？FPが3つの数字で比較</title>
-<link>https://iphone-mania.jp/iphone18-610265/</link>
-<guid isPermaLink="true">https://iphone-mania.jp/iphone18-610265/</guid>
-<pubDate>Wed, 16 Dec 2026 08:34:33 +0000</pubDate>
-<category>iPhone Mania</category>
-<description>同じiPhoneを同じ価格で購入し、分割に伴う金利や手数料がかからなければ、一括と分割の支払総額は同額です。一方、ペイディApple専用の36回払いを毎回コンビニで払う例では、手数料だけで14,040円の差が生じます。無 […] — iPhone Mania / score: 50 ()</description>
-</item>
-<item>
-<title>[50] デザインコンサルのmct、大企業1147人対象のCX経営実態調査を公開。業務判断への浸透は18.2％</title>
-<link>https://codezine.jp/article/detail/30719</link>
-<guid isPermaLink="true">https://codezine.jp/article/detail/30719</guid>
-<pubDate>Wed, 16 Dec 2026 08:30:00 +0000</pubDate>
-<category>CodeZine</category>
-<description> — CodeZine / score: 50 ()</description>
-</item>
-<item>
-<title>[50] 便利だけど落としたら絶対ダメなやつ。カードと小物が入るMagSafeポーチ</title>
-<link>https://www.gizmodo.jp/article/2612-spigen-magsafe-mini-pouch/</link>
-<guid isPermaLink="true">https://www.gizmodo.jp/article/2612-spigen-magsafe-mini-pouch/</guid>
-<pubDate>Wed, 16 Dec 2026 08:30:00 +0000</pubDate>
-<category>ギズモード・ジャパン</category>
-<description>SpigenのMagSafeミニポーチは、スマホの背面に貼り付けてカードや小物を一緒に持ち運べるアイテム。現在、Amazonタイムセールの対象です。 — ギズモード・ジャパン / score: 50 ()</description>
-</item>
-<item>
-<title>[50] Googleが判断特化モデル「Gemini Decision 2」を発表 ～価格据え置きで精度・速度向上／長いコンテキストやマルチモーダルの判断などで大きな飛躍</title>
-<link>https://forest.watch.impress.co.jp/docs/news/2165242.html</link>
-<guid isPermaLink="true">https://forest.watch.impress.co.jp/docs/news/2165242.html</guid>
-<pubDate>Wed, 16 Dec 2026 08:29:00 +0000</pubDate>
-<category>窓の杜</category>
-<description>米Googleは12月15日（現地時間）、新しい判断特化モデル「Gemini Decision 2」（gemini-decision-2）を発表した。現在、「Google AI Studio」の「Gemini Decisions API」で利用可能。法人向けの「Gemini for business」（「Google Cloud」経由）でも、パブリックプレビューとして提供される。 — 窓の杜 / score: 50 ()</description>
-</item>
-<item>
-<title>[50] ファインディ、みずほFGのAI内製開発とプロダクトエンジニアの実態に迫るイベントを12月21日開催</title>
-<link>https://codezine.jp/article/detail/30718</link>
-<guid isPermaLink="true">https://codezine.jp/article/detail/30718</guid>
-<pubDate>Wed, 16 Dec 2026 08:15:00 +0000</pubDate>
-<category>CodeZine</category>
-<description> — CodeZine / score: 50 ()</description>
-</item>
-<item>
-<title>[50] イタリアンソーセージ風謎肉が入った「カップヌードル ドミノ・ピザ チリトマト」試食レビュー</title>
-<link>https://gigazine.net/news/20261216-cupnoodle-dominos/</link>
-<guid isPermaLink="true">https://gigazine.net/news/20261216-cupnoodle-dominos/</guid>
-<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
-<category>GIGAZINE</category>
-<description>カップヌードル チリトマトヌードルとドミノ・ピザがコラボしたカップ麺「カップヌードル ドミノ・ピザ チリトマト」が2026年12月14日に登場しました。イタリアンソーセージ風謎肉や焙煎チーズパウダーによってドミノ・ピザの看板メニューであるドミノ・デラックスの味を表現しているとのこと。どんな味に仕上がっているのか気になったので実際に買って食べてみました。 続きを読む... — GIGAZINE / score: 50 ()</description>
-</item>
-<item>
-<title>[50] Apple Watchの心電図だけで、糖尿病予備群をAIが嗅ぎ分けはじめた</title>
-<link>https://www.gizmodo.jp/article/2612-apple-watch-ecg-diabetes-ai/</link>
-<guid isPermaLink="true">https://www.gizmodo.jp/article/2612-apple-watch-ecg-diabetes-ai/</guid>
-<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
-<category>ギズモード・ジャパン</category>
-<description>東京科学大学の研究チームによると、Apple Watchの心電図データから糖尿病予備群や患者を検出するAIモデル「DiaCardia」が実証できたという。 — ギズモード・ジャパン / score: 50 ()</description>
-</item>
-<item>
-<title>[50] ソフトバンク・ワイモバイル、iPhoneとAndroid搭載スマホ間でのeSIM転送機能を提供開始</title>
-<link>https://taisy0.com/2026/12/16/231772.html</link>
-<guid isPermaLink="true">https://taisy0.com/2026/12/16/231772.html</guid>
-<pubDate>Wed, 16 Dec 2026 07:56:50 +0000</pubDate>
-<category>気になる、記になる…</category>
-<description>本日、ソフトバンクとワイモバイルが、iPhone と Android搭載スマートフォン間でeSIMを転送できる機能の提供を開始しました。 本機能により、iPhone から Android搭載スマートフォンへ、または An […] — 気になる、記になる… / score: 50 ()</description>
-</item>
-<item>
-<title>[50] Two-TowerモデルとElasticsearchで実現する検索結果のパーソナライズ</title>
-<link>https://zenn.dev/dmmdata/articles/d5992a0ac55087</link>
-<guid isPermaLink="true">https://zenn.dev/dmmdata/articles/d5992a0ac55087</guid>
-<pubDate>Wed, 16 Dec 2026 07:56:24 +0000</pubDate>
-<category>Zenn トレンド</category>
-<description>この記事はDMM Data Blog Advent Calendar 2026 の16日目の記事です。 データサイエンス&amp;AIグループで検索改善を担当している植田です。 私たちは検索結果のおすすめ順を改善するため、検索キーワードと作品のマッチング精度の向上や、ユーザーの好みに応じた表示順のパーソナライズに取り組んでいます。 今回は、Two-Towerモデルで作成したベクトルをElasticsearchに組み込み、検索結果をパーソナライズした事例を紹介します。 これまで私たちが実施してきた検索改善施策の中でも、特に大きな成果につながりました。 おすすめ順では、検索条件に一致した作品をEla... — Zenn トレンド / score: 50 ()</description>
-</item>
-<item>
-<title>[50] Computer Useは人間に頼むようなざっくりとした指示でPCを操作できるのか？実際に試してみた</title>
-<link>https://zenn.dev/nttdata_tech/articles/6bf7acaa11df48</link>
-<guid isPermaLink="true">https://zenn.dev/nttdata_tech/articles/6bf7acaa11df48</guid>
-<pubDate>Wed, 16 Dec 2026 07:53:49 +0000</pubDate>
-<category>Zenn トレンド</category>
-<description>「この画面の作業、AIが代わりにやってくれたらいいのに」と思ったことはないでしょうか。チャットで質問に答えるAIはすっかり身近になりましたが、最近はAIが実際にPCを操作できる仕組みが登場しています。それがComputer Useです。 最近のベンチマークでは、短いタスクならすでに人間を上回る精度が出ているそうです。技術の進化に驚きつつ、ふと思いました。 人間に頼むのと同じくらいざっくりした指示で、AIにPC操作をさせながら、本当に実務を任せられるのだろうか？ 同じような疑問を感じている方もいらっしゃるのではないでしょうか。 そこで今回は、PC操作だけでGitHubのデータをTrello... — Zenn トレンド / score: 50 ()</description>
 </item>
 </channel>
 </rss>
