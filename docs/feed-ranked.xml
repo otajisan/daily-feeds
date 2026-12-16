@@ -4,7 +4,7 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Tue, 15 Dec 2026 22:07:59 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 00:17:31 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>[90] [AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now</title>
@@ -167,14 +167,6 @@
 <description>AWS Ops Agent (formerly AWS DevOps Agent) now goes deeper into networking, AI workload operations, FinOps, and Well-Architected optimization. It applies this expertise across chat, investigations, and improvements, without separate tools or setup. For networking (preview), AWS Ops Agent uses automated reasoning to troubleshoot connectivity issues across your accounts and Regions, finds missing or misconfigured firewalls, and recommends ways to improve network resiliency and close monitoring gaps — AWS What's New / score: 75 (AWS Ops Agentの専門領域拡充とアップデート)</description>
 </item>
 <item>
-<title>[75] Announcing data groups to simplify multi-tenancy in Amazon Aurora (Preview)</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-data-groups/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-data-groups/</guid>
-<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Today, AWS announces the preview of data groups for Amazon Aurora PostgreSQL, giving multi-tenant application developers control over individual tenants' data within a shared Aurora cluster. Data groups make multi-tenant architectures easier to manage and more cost-efficient to run on shared clusters. Each tenant, represented as a data group, can now be encrypted with its own AWS KMS key, restored from a backup independently, and moved between clusters within seconds, with no application changes — AWS What's New / score: 75 (Auroraマルチテナント向けデータグループのプレビュー)</description>
-</item>
-<item>
 <title>[75] Amazon、推論モデル「Ergo」をオープンウェイトで公開</title>
 <link>https://gihyo.jp/article/2026/12/amazon-ergo?utm_source=feed</link>
 <guid isPermaLink="true">https://gihyo.jp/article/2026/12/amazon-ergo?utm_source=feed</guid>
@@ -189,14 +181,6 @@
 <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
 <category>AWS What's New</category>
 <description>Today, AWS announces the preview of database cluster groups for Amazon Aurora MySQL, a new capability to manage multiple database clusters as a group, simplifying operations and scaling while preserving the flexibility and control of independent database clusters. With database cluster group, you can coordinate operations across related database clusters, including rolling minor version upgrades, maintenance, monitoring, and backups that restore them to a consistent point in time, making it easi — AWS What's New / score: 72 (Aurora MySQLのデータベースクラスターグループ機能)</description>
-</item>
-<item>
-<title>[72] AWS Ops Agent adds directed mitigation plans to speed up incident response</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-directed-mitigation-plans/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-directed-mitigation-plans/</guid>
-<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>AWS Ops Agent (formerly AWS DevOps Agent) now guides you through executing the mitigation plan so you can move from root cause to resolution faster while staying in control. Finding the root cause is only part of incident response. You still need to act on it safely. With directed mitigation plans, you define which actions AWS Ops Agent can take and approve actions before they run. AWS Ops Agent checks that each action is safe to apply before it runs, confirms afterward that the issue is resolve — AWS What's New / score: 72 (AWS Ops Agentの迅速なインシデント軽減支援)</description>
 </item>
 <item>
 <title>[70] OpenAIやAnthropicなど8社、耐量子暗号への早期移行を促す米政府の指針を支持 ——Cloudflareは移行完了目標を2029年から2027年末に前倒し</title>
@@ -271,14 +255,6 @@
 <description>AWS Ops Agent (formerly DevOps Agent) integrates with Well-Architected optimization, a service provided by AWS Support, to provide recommendations across cost, security, resilience, and performance. It prioritizes recommendations based on your business goals, impact, and effort, and provides ready-to-use AWS Systems Manager (SSM) runbooks to automate supported fixes. You can also upload AWS CloudFormation, Terraform, or AWS Cloud Development Kit (AWS CDK) files to get specific infrastructure as  — AWS What's New / score: 70 (AWS Ops AgentとWell-Architectedの統合)</description>
 </item>
 <item>
-<title>[70] AWS Ops Agent  adds constellations for cross-team incident response</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-constellations/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-constellations/</guid>
-<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>AWS Ops Agent (formerly known as AWS DevOps Agent) now supports constellations for cross-team incident management. With constellations, AWS Ops Agent coordinates investigations across your teams and applications. It learns relationships between team-specific Agent Spaces and brings the right team's Agent Spaces into cross-team incident investigations. Each team configures and manages their own agent's skills, memories, capabilities, and permissions. When incidents span multiple teams and applica — AWS What's New / score: 70 (AWS Ops Agentのインシデント対応連携機能)</description>
-</item>
-<item>
 <title>[70] OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots</title>
 <link>https://openai.com/index/expanding-our-salesforce-partnership</link>
 <guid isPermaLink="true">https://openai.com/index/expanding-our-salesforce-partnership</guid>
@@ -303,18 +279,10 @@
 <description>Amazon Web Servicesは、マネージドサービスとして提供しているAmazon Aurora PostgreSQLの新機能としてデータベースのブランチ作成機能をプレビュー公開しました。 Aurora PostgreSQL now... — Publickey / score: 65 (AWSのAuroraに新機能追加、実用的。)</description>
 </item>
 <item>
-<title>[65] Bringing dots to more people in ChatGPT</title>
-<link>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</link>
-<guid isPermaLink="true">https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</guid>
-<pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-<category>OpenAI News</category>
-<description>Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work. — OpenAI News / score: 65 (ChatGPTの新機能提供拡大に関する公式ニュース)</description>
-</item>
-<item>
 <title>[60] Claude Platform release notes — December 16, 2026</title>
 <link>https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-advisor-call-spans</link>
 <guid isPermaLink="true">https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-advisor-call-spans</guid>
-<pubDate>Tue, 15 Dec 2026 22:06:26 +0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
 <category>Claude リリースノート</category>
 <description>API tracing now covers the advisor tool ’s calls to its model. Each call has an anthropic.model_request span with the advisor’s model and token usage. — Claude リリースノート / score: 60 (Claudeプラットフォームのベータ機能リリースノート)</description>
 </item>
@@ -407,20 +375,260 @@
 <description>Sakana AIは2026年12月2日、公式モバイルアプリ「Sakana AIアプリ」をiOSとAndroid向けに公開した。3月からWebで提供してきた対話型AIサービス「Sakana Chat」を、スマートフォンのアプリでも利用できる。 — gihyo.jp / score: 55 (Sakana AIの公式モバイルアプリ公開)</description>
 </item>
 <item>
-<title>[55] How GoDaddy brings OpenAI Daybreak into everyday security work</title>
-<link>https://openai.com/business/customer-stories/godaddy</link>
-<guid isPermaLink="true">https://openai.com/business/customer-stories/godaddy</guid>
-<pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-<category>OpenAI News</category>
-<description>GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development. — OpenAI News / score: 55 (OpenAIツールを活用したセキュリティ業務の事例)</description>
+<title>[50] 【無料】Steinway Model Dを収録したピアノ音源、Soniccouture「Hammersmith FREE」無償配布開始！</title>
+<link>https://computermusic.jp/2026/12/hammersmith-free/</link>
+<guid isPermaLink="true">https://computermusic.jp/2026/12/hammersmith-free/</guid>
+<pubDate>Wed, 16 Dec 2026 00:16:00 +0000</pubDate>
+<category>Computer Music Japan</category>
+<description>Steinway Model Dを収録したピアノ音源、Soniccouture「Hammersmith FREE」無償配布開始です。 Hammersmith FREE 「Hammersmith Pro Model D G... The post 【無料】Steinway Model Dを収録したピアノ音源、Soniccouture「Hammersmith FREE」無償配布開始！ first appeared on Computer Music Japan . — Computer Music Japan / score: 50 ()</description>
 </item>
 <item>
-<title>[55] Momentic builds software tests that adapt as products change</title>
-<link>https://openai.com/business/customer-stories/momentic</link>
-<guid isPermaLink="true">https://openai.com/business/customer-stories/momentic</guid>
-<pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-<category>OpenAI News</category>
-<description>Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build. — OpenAI News / score: 55 (AIを活用した適応型ソフトウェアテストの事例)</description>
+<title>[50] Kindleストアの日替わりマンガセール｢マンガ年末7DAYS祭｣——3日目は｢ちはやふる｣や｢マイホームヒーロー｣など3000冊以上が対象</title>
+<link>https://taisy0.com/2026/12/16/231748.html</link>
+<guid isPermaLink="true">https://taisy0.com/2026/12/16/231748.html</guid>
+<pubDate>Wed, 16 Dec 2026 00:10:42 +0000</pubDate>
+<category>気になる、記になる…</category>
+<description>AmazonがKindleストアで今週1週間限定で開催中の「マンガ年末7DAYS祭」。3日目のセールがスタートしました。 本セールは、今週1週間、日替わりでKindleマンガが50％ポイント還元で販売されるもので、マンガ […] — 気になる、記になる… / score: 50 ()</description>
+</item>
+<item>
+<title>[50] Shokz、｢耳に福くる Shokz 福袋 2027｣を発売——｢OpenDots One｣＋｢α｣の2台のイヤホンが入って29,880円</title>
+<link>https://taisy0.com/2026/12/16/231747.html</link>
+<guid isPermaLink="true">https://taisy0.com/2026/12/16/231747.html</guid>
+<pubDate>Wed, 16 Dec 2026 00:03:42 +0000</pubDate>
+<category>気になる、記になる…</category>
+<description>Shokzが、一年の感謝を込めて、数量限定の福袋「耳に福くる Shokz 福袋 2027」を発売しました。 「耳に福くる Shokz 福袋2027」の29,880円（税込）で、イヤーカフ型イヤホン「OpenDots On […] — 気になる、記になる… / score: 50 ()</description>
+</item>
+<item>
+<title>[50] Mac miniの米国内最終組み立てが開始〜ヒューストン工場から来週出荷へ</title>
+<link>https://iphone-mania.jp/mac-610238/</link>
+<guid isPermaLink="true">https://iphone-mania.jp/mac-610238/</guid>
+<pubDate>Wed, 16 Dec 2026 00:00:58 +0000</pubDate>
+<category>iPhone Mania</category>
+<description>Appleは現地時間12月15日、Mac miniの最終組み立てを米テキサス州ヒューストンの施設で開始し、出荷を始めたと発表しました。製品は来週にも米国の顧客に届く見通しです。ヒューストンで組み立てられるMac mini […] — iPhone Mania / score: 50 ()</description>
+</item>
+<item>
+<title>[50] 「一生面倒を見るつもりでエンジニアを雇ってほしい」──東京ガスが“強い”内製開発組織を作るまで</title>
+<link>https://codezine.jp/article/detail/30552</link>
+<guid isPermaLink="true">https://codezine.jp/article/detail/30552</guid>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<category>CodeZine</category>
+<description>創業140年の東京ガスが、内製開発に舵を切った。それまでベンチャー企業を中心にキャリアを歩んできた池ノ上倫士氏が、同社のVPoEに就いて半年。Developers X Summit 2026のクロージング講演で語ったのは、速くならない原因を3つに分解したうえで打った4つの手と、その裏にある狙いだ。評価制度は査定ではなく育成の道具に、開発生産性指標は成績表ではなく事業KPIの原資に置き直されている。 — CodeZine / score: 50 ()</description>
+</item>
+<item>
+<title>[50] pCloud、3TBクラウドにパスワード管理と暗号化をセット　買い切りで759ドル</title>
+<link>https://ascii.jp/elem/000/004/460/4460844/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/460/4460844/?rss</guid>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<category>ASCII.jp</category>
+<description>pCloudは12月29日まで、最大5人で使える買い切りプラン「3in1 Family Lifetime Bundle」を61％引きの759ドルで提供。3TBのクラウドストレージにパスワード管理とゼロ知識暗号化が付き、家族それぞれが非公開の保存領域を持てる。 — ASCII.jp / score: 50 ()</description>
+</item>
+<item>
+<title>[50] 誰がそれを管理し、組織がその管理をどのように実証するのか　「セキュリティの主権」を考える</title>
+<link>https://ascii.jp/elem/000/004/460/4460475/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/460/4460475/?rss</guid>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<category>ASCII.jp</category>
+<description>セキュリティがどこで実行され、誰がそれを管理し、組織がその管理をどのように実証するかは、今や取締役会レベルの問題となっています。 — ASCII.jp / score: 50 ()</description>
+</item>
+<item>
+<title>[50] 幼稚園の現場で走り回っていた職員たちの時間  くるみ幼稚園は顔認証や園内放送で呼び出しゼロに</title>
+<link>https://ascii.jp/elem/000/004/459/4459483/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/459/4459483/?rss</guid>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<category>ASCII.jp</category>
+<description>2026年11月13日、幕張メッセで開かれたサイボウズの年次イベント「Cybozu Days Japan 2026」で、「kintone AWARD 2026」のファイナリスト6組が業務改善の成果を披露した。3番手に登壇し、グランプリを獲得したのが、東海・北陸地区代表の今小路学園くるみ幼稚園だ。 — ASCII.jp / score: 50 ()</description>
+</item>
+<item>
+<title>[50] フィラデルフィアの橋の改修が遅れている原因は、データセンター？</title>
+<link>https://www.gizmodo.jp/article/philadelphia-bridge-renovation-delay-datacenter/</link>
+<guid isPermaLink="true">https://www.gizmodo.jp/article/philadelphia-bridge-renovation-delay-datacenter/</guid>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<category>ギズモード・ジャパン</category>
+<description>米フィラデルフィアのマーケット・ストリート橋の改修工事が2029年後半へとずれ込んだ。全米的な電力ケーブル不足が原因であり、背景にはデータセンターの建設ラッシュによる需要急増がある。 — ギズモード・ジャパン / score: 50 ()</description>
+</item>
+<item>
+<title>[50] Apple、｢Magic Mouse｣や｢Magic Trackpad｣向けの最新ファームウェアアップデートを配信開始</title>
+<link>https://taisy0.com/2026/12/16/231741.html</link>
+<guid isPermaLink="true">https://taisy0.com/2026/12/16/231741.html</guid>
+<pubDate>Tue, 15 Dec 2026 23:54:22 +0000</pubDate>
+<category>気になる、記になる…</category>
+<description>MacRumorsによると、Appleが、「Magic Mouse」や「Magic Keyboard」などのアクセサリ向けの最新のファームウェアアップデートをリリースしました。 対象製品一覧は以下の通りで、アップデート後 […] — 気になる、記になる… / score: 50 ()</description>
+</item>
+<item>
+<title>[50] Google、音楽生成AIモデル「Lyria 4」を発表 ～言葉で編曲できる“音楽生成の「Nano Banana」”／日本語を含む歌詞翻訳などにも対応。「Google Flow Music」などで提供開始</title>
+<link>https://forest.watch.impress.co.jp/docs/news/2165122.html</link>
+<guid isPermaLink="true">https://forest.watch.impress.co.jp/docs/news/2165122.html</guid>
+<pubDate>Tue, 15 Dec 2026 23:40:00 +0000</pubDate>
+<category>窓の杜</category>
+<description>米Googleは12月15日（現地時間）、新しい音楽生成モデル「Lyria 4」を発表した。音楽制作サービス「Google Flow Music」で同日より利用できる。 — 窓の杜 / score: 50 ()</description>
+</item>
+<item>
+<title>[50] FRONTIER、『リネージュ クラシック』推奨PC発売　AMD RyzenとCore Ultraの2モデル</title>
+<link>https://ascii.jp/elem/000/004/461/4461285/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/461/4461285/?rss</guid>
+<pubDate>Tue, 15 Dec 2026 23:30:00 +0000</pubDate>
+<category>ASCII.jp</category>
+<description>FRONTIERは『リネージュ クラシック』推奨PCを直販で販売開始。Ryzen 7 5700XとRadeon RX 9060 XT搭載の「FRZAB550CB/LC」、Core Ultra 5 250KF PlusとGeForce RTX 5060 Ti搭載の「FRXAB860B/LC」の2モデルを用意する。 — ASCII.jp / score: 50 ()</description>
+</item>
+<item>
+<title>[50] 16歳未満のSNSを禁止して1年。オーストラリアで起きた意外なこと</title>
+<link>https://www.gizmodo.jp/article/2612-australia-sns-ban-one-year-later/</link>
+<guid isPermaLink="true">https://www.gizmodo.jp/article/2612-australia-sns-ban-one-year-later/</guid>
+<pubDate>Tue, 15 Dec 2026 23:30:00 +0000</pubDate>
+<category>ギズモード・ジャパン</category>
+<description>16歳未満のSNSアカウント保有を禁じる法律を施行したオーストラリア。規制から1年が経ったが、10サービス中8つで若年層のユーザーが増加していることが判明しました。 — ギズモード・ジャパン / score: 50 ()</description>
+</item>
+<item>
+<title>[50] Apple、2027年も｢Apple Watch｣のチャレンジ企画｢謹賀新年チャレンジ｣を開催へ——来年で10回目</title>
+<link>https://taisy0.com/2026/12/16/231737.html</link>
+<guid isPermaLink="true">https://taisy0.com/2026/12/16/231737.html</guid>
+<pubDate>Tue, 15 Dec 2026 23:16:09 +0000</pubDate>
+<category>気になる、記になる…</category>
+<description>MacRumorsによると、Appleが、2027年1月1日より毎年恒例の「Apple Watch」ユーザー向けのアクティビティチャレンジ「謹賀新年チャレンジ」を開催することが分かりました。 「謹賀新年チャレンジ」は、2 […] — 気になる、記になる… / score: 50 ()</description>
+</item>
+<item>
+<title>[50] 究極の音楽玩具コレクション、UVI「Toy Suite 2」リリース！</title>
+<link>https://computermusic.jp/2026/12/toy-suite-2/</link>
+<guid isPermaLink="true">https://computermusic.jp/2026/12/toy-suite-2/</guid>
+<pubDate>Tue, 15 Dec 2026 23:12:22 +0000</pubDate>
+<category>Computer Music Japan</category>
+<description>究極の音楽玩具コレクション、UVI「Toy Suite 2」リリースです。 Toy Suite 2 多くの人にとって、初めて手にした楽器はおもちゃだったはずです。 『Toy Suite 2』には、オルゴール... The post 究極の音楽玩具コレクション、UVI「Toy Suite 2」リリース！ first appeared on Computer Music Japan . — Computer Music Japan / score: 50 ()</description>
+</item>
+<item>
+<title>[50] アメモバの買取額、iPhone17 Proが11,000円値下がり</title>
+<link>https://iphone-mania.jp/iphone17-610197/</link>
+<guid isPermaLink="true">https://iphone-mania.jp/iphone17-610197/</guid>
+<pubDate>Tue, 15 Dec 2026 23:00:23 +0000</pubDate>
+<category>iPhone Mania</category>
+<description>中古スマートフォンの買取を行うアメモバで、iPhoneの買取額が値下がりしています。iPhone Maniaが11月25日と12月14日の256GB・中古・国内版SIMフリーの買取額を比べたところ、下げ幅がいちばん大きい […] — iPhone Mania / score: 50 ()</description>
+</item>
+<item>
+<title>[50] OpenAI、音声やテキストでPCを高速操作する「Skydive」をmacOS向けに提供開始</title>
+<link>https://codezine.jp/article/detail/30703</link>
+<guid isPermaLink="true">https://codezine.jp/article/detail/30703</guid>
+<pubDate>Tue, 15 Dec 2026 23:00:00 +0000</pubDate>
+<category>CodeZine</category>
+<description> — CodeZine / score: 50 ()</description>
+</item>
+<item>
+<title>[50] Android版Thunderbirdのカレンダー機能はこんな感じの見た目になる予定</title>
+<link>https://gigazine.net/news/20261216-thunderbird-android-calendar-design/</link>
+<guid isPermaLink="true">https://gigazine.net/news/20261216-thunderbird-android-calendar-design/</guid>
+<pubDate>Tue, 15 Dec 2026 23:00:00 +0000</pubDate>
+<category>GIGAZINE</category>
+<description>メール管理アプリ「Thunderbird」のAndroid版でカレンダー機能の開発が進行中です。新たに、初期デザインと開発状況が公開されました。 続きを読む... — GIGAZINE / score: 50 ()</description>
+</item>
+<item>
+<title>[50] iPhone Duoの折りたたみテストが100万回突破！ 実質パカパカし放題だ</title>
+<link>https://www.gizmodo.jp/article/iphone-duo_folding-test_1million/</link>
+<guid isPermaLink="true">https://www.gizmodo.jp/article/iphone-duo_folding-test_1million/</guid>
+<pubDate>Tue, 15 Dec 2026 23:00:00 +0000</pubDate>
+<category>ギズモード・ジャパン</category>
+<description>米CNETが専用の機械を使い、10月26日からiPhone Duoの折りたたみテストを実施して32日目に100万回を突破した。ヒンジの劣化は見られたもののディスプレイの表示能力には影響がなく、タフな構造であることが確認された。 — ギズモード・ジャパン / score: 50 ()</description>
+</item>
+<item>
+<title>[50] Meta、｢Muse｣のWindows向け公式アプリを配信開始</title>
+<link>https://taisy0.com/2026/12/16/231734.html</link>
+<guid isPermaLink="true">https://taisy0.com/2026/12/16/231734.html</guid>
+<pubDate>Tue, 15 Dec 2026 22:59:02 +0000</pubDate>
+<category>気になる、記になる…</category>
+<description>Metaが、パーソナルAIエージェント「Muse」のWindows向け公式アプリをリリースしました。 これまで、「Muse」のデスクトップ向けアプリはMac向けのみの提供でしたが、Windows版もようやくリリースされ、 […] — 気になる、記になる… / score: 50 ()</description>
+</item>
+<item>
+<title>[50] AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/</guid>
+<pubDate>Tue, 15 Dec 2026 22:56:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>AWS HealthOmics now supports reading run inputs from Amazon S3 buckets that use a Requester Pays configuration, removing the need to copy shared genomics datasets into your own S3 buckets prior to your runs. AWS HealthOmics is a HIPAA-eligible service that helps healthcare and life sciences customers accelerate scientific breakthroughs with fully managed bioinformatics workflows. Data providers, research consortia, and sequencing partners often share large datasets in Requester Pays buckets, whe — AWS What's New / score: 50 ()</description>
+</item>
+<item>
+<title>[50] 刷新されたプリセットブラウザと、多彩な音作りの新機能を搭載したベストセラードラムがパワーアップ、XLN Audio「Addictive Drums 2.10」リリース！</title>
+<link>https://computermusic.jp/2026/12/addictive-drums-2-10/</link>
+<guid isPermaLink="true">https://computermusic.jp/2026/12/addictive-drums-2-10/</guid>
+<pubDate>Tue, 15 Dec 2026 22:54:58 +0000</pubDate>
+<category>Computer Music Japan</category>
+<description>刷新されたプリセットブラウザと、多彩な音作りの新機能を搭載したベストセラードラムがパワーアップ、XLN Audio「Addictive Drums 2.10」リリースです。 Addictive Drums 2 ミックスに... The post 刷新されたプリセットブラウザと、多彩な音作りの新機能を搭載したベストセラードラムがパワーアップ、XLN Audio「Addictive Drums 2.10」リリース！ first appeared on Computer Music Japan . — Computer Music Japan / score: 50 ()</description>
+</item>
+<item>
+<title>[50] Bluesky、投稿の編集機能をテスト開始——投稿後5分内であれば編集可能</title>
+<link>https://taisy0.com/2026/12/16/231731.html</link>
+<guid isPermaLink="true">https://taisy0.com/2026/12/16/231731.html</guid>
+<pubDate>Tue, 15 Dec 2026 22:48:50 +0000</pubDate>
+<category>気になる、記になる…</category>
+<description>Blueskyが、現在、投稿を編集出来る機能のテストを実施しています。 この機能はあくまでベータ版として提供されており、「設定＞ベータ版の機能」から利用可能で、投稿後5分以内であれば誤字を修正したり、ALTテキストを追加 […] — 気になる、記になる… / score: 50 ()</description>
+</item>
+<item>
+<title>[50] Apple、開発者向けに｢macOS 26.7.5 RC｣と｢macOS 15.8.5 RC｣をリリース</title>
+<link>https://taisy0.com/2026/12/16/231729.html</link>
+<guid isPermaLink="true">https://taisy0.com/2026/12/16/231729.html</guid>
+<pubDate>Tue, 15 Dec 2026 22:40:35 +0000</pubDate>
+<category>気になる、記になる…</category>
+<description>本日、Appleが、開発者に対し、「macOS Tahoe 26.7.5」と「macOS Sequoia 15.8.5」のRC版をリリースしました。 RCとは「Release Candidate（リリース候補版）」の略で […] — 気になる、記になる… / score: 50 ()</description>
+</item>
+<item>
+<title>[50] Apple、｢iOS 27.4｣や｢macOS 27.4｣などの開発者向けベータ1を配信開始</title>
+<link>https://taisy0.com/2026/12/16/231727.html</link>
+<guid isPermaLink="true">https://taisy0.com/2026/12/16/231727.html</guid>
+<pubDate>Tue, 15 Dec 2026 22:38:09 +0000</pubDate>
+<category>気になる、記になる…</category>
+<description>本日、Appleが、開発者に対し、「iOS 27.4」や「macOS 27.4」などの開発者向けベータ1の配信を開始しました。 配信が開始されたのは、「iOS 27.4」「iPadOS 27.4」「macOS 27.4」 […] — 気になる、記になる… / score: 50 ()</description>
+</item>
+<item>
+<title>[50] Insta360、E-ink デジタルフォトカード「Insta360 Toast」を国内でも正式に発売</title>
+<link>https://taisy0.com/2026/12/16/231725.html</link>
+<guid isPermaLink="true">https://taisy0.com/2026/12/16/231725.html</guid>
+<pubDate>Tue, 15 Dec 2026 22:35:09 +0000</pubDate>
+<category>気になる、記になる…</category>
+<description>Insta360が、先月に中国で先行発売されていたE-ink デジタルフォトカード「Insta360 Toast」を国内でも正式に発売しました。 「Insta360 Toast」は「E Ink Spectra 6」技術を […] — 気になる、記になる… / score: 50 ()</description>
+</item>
+<item>
+<title>[50] 【アップデート情報】窓の杜収録ソフト　12月16日　～「Excel電子印鑑」「Adobe Express Photos」「Python」など</title>
+<link>https://forest.watch.impress.co.jp/docs/update/library/2165103.html</link>
+<guid isPermaLink="true">https://forest.watch.impress.co.jp/docs/update/library/2165103.html</guid>
+<pubDate>Tue, 15 Dec 2026 22:30:00 +0000</pubDate>
+<category>窓の杜</category>
+<description>Excelのシートにさまざまな判子を押せるアドイン — 窓の杜 / score: 50 ()</description>
+</item>
+<item>
+<title>[50] GWは最大11連休！ 2027年の旅行計画で知らないと損する4つのこと</title>
+<link>https://ascii.jp/elem/000/004/460/4460911/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/460/4460911/?rss</guid>
+<pubDate>Tue, 15 Dec 2026 22:30:00 +0000</pubDate>
+<category>ASCII.jp</category>
+<description>2027年のGWは有休3日で11連休に！ 一方、機内持ち込みルールや海外の入国手続きには注意が必要です。せっかくの旅行で余計な出費やトラブルを避けるために、2027年の旅を計画する前に知っておきたい4つのポイントを紹介します。 — ASCII.jp / score: 50 ()</description>
+</item>
+<item>
+<title>[50] 新しいユーロ紙幣の顔は、鳥、鳥、鳥、鳥、鳥、鳥。実物はもっと綺麗なんです</title>
+<link>https://www.gizmodo.jp/article/2612-new-euro-banknotes-birds-design/</link>
+<guid isPermaLink="true">https://www.gizmodo.jp/article/2612-new-euro-banknotes-birds-design/</guid>
+<pubDate>Tue, 15 Dec 2026 22:30:00 +0000</pubDate>
+<category>ギズモード・ジャパン</category>
+<description>これは全部集めて飾りたい。2030年が待ち遠しいです。 — ギズモード・ジャパン / score: 50 ()</description>
+</item>
+<item>
+<title>[50] Metaのパーソナルエージェント「Muse」にWindowsアプリ、無償でダウンロード可能／PC操作やファイルへのアクセス、音声入力にも対応【やじうまの杜】</title>
+<link>https://forest.watch.impress.co.jp/docs/serial/yajiuma/2165120.html</link>
+<guid isPermaLink="true">https://forest.watch.impress.co.jp/docs/serial/yajiuma/2165120.html</guid>
+<pubDate>Tue, 15 Dec 2026 22:25:00 +0000</pubDate>
+<category>窓の杜</category>
+<description>米Metaは12月15日（現地時間）、パーソナルAIエージェント「Muse」のWindowsアプリを発表した。現在、「Microsoft Store」から無償でダウンロードできる。 — 窓の杜 / score: 50 ()</description>
+</item>
+<item>
+<title>[50] 外付けSSDも、これくらい身軽でいい。バッファローのケーブル不要な500GBモデルが1万1520円</title>
+<link>https://ascii.jp/elem/000/004/460/4460848/?rss</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/460/4460848/?rss</guid>
+<pubDate>Tue, 15 Dec 2026 22:10:00 +0000</pubDate>
+<category>ASCII.jp</category>
+<description>バッファローのスティック型外付けSSD（500GB）がAmazonのタイムセール対象。過去価格12,800円から10％オフの11,520円で販売中。約17gの小型軽量ボディーにスライド式USB端子を備え、ケーブルなしでPCに直接接続できる。PCのデータ保存やバックアップだけでなく、テレビの録画にも使えるモデルだ。 — ASCII.jp / score: 50 ()</description>
+</item>
+<item>
+<title>[50] ドコモdカードの不正利用調査にAI導入、約75%の案件で補償対応が迅速化</title>
+<link>https://iphone-mania.jp/carrier-610182/</link>
+<guid isPermaLink="true">https://iphone-mania.jp/carrier-610182/</guid>
+<pubDate>Tue, 15 Dec 2026 22:07:57 +0000</pubDate>
+<category>iPhone Mania</category>
+<description>NTTドコモ・フィナンシャルグループは12月15日、NTTドコモと協業し、クレジットカード「dカード」の不正利用調査業務の一部にAIを導入したと発表しました。利用者からの申告内容や取引情報をAIが分析することで、調査期間 […] — iPhone Mania / score: 50 ()</description>
 </item>
 <item>
 <title>[50] こども応援米が好評。2割安く未利用食品を買える買い物サイト「チアドン」継続へ</title>
@@ -543,6 +751,14 @@
 <description>Amazon Connect Customer now provides an event stream for agent time-off events, enabling you to keep your human resource (HR) systems in sync with time-off request activity in Connect Customer. Time-off request events including creation, approval, rejection, and cancellation, are published to Amazon EventBridge. You can use these events to update your HR systems automatically and to notify agents as soon as a request is updated. This eliminates duplicate data entry and cross-system lookups, redu — AWS What's New / score: 50 ()</description>
 </item>
 <item>
+<title>[50] Meta、コードの形式検証を支援する「code-proof」を公開 ——AIエージェントが証明を組み立て、Leanが検査 | gihyo.jp</title>
+<link>https://gihyo.jp/article/2026/12/meta-code-proof</link>
+<guid isPermaLink="true">https://gihyo.jp/article/2026/12/meta-code-proof</guid>
+<pubDate>Tue, 15 Dec 2026 18:48:24 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>Meta⁠⁠、コードの形式検証を支援する「code-proof」を公開 —⁠—AIエージェントが証明を組み立て⁠⁠、Leanが検査 Metaは2026年12月14日、コーディングエージェント向けの形式検証スキル「code-proof」をGitHubで公開した。AIエージェントがプログラムの動作をモデル化し、仕様に反する例を探したり、仕様を満たすことの証明... — はてなブックマーク テクノロジー / score: 50 ()</description>
+</item>
+<item>
 <title>[50] Lyria 4: Evolving music generation into co-production</title>
 <link>https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/</link>
 <guid isPermaLink="true">https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/</guid>
@@ -589,222 +805,6 @@
 <pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
 <category>Next.js Blog</category>
 <description>The December 2026 security release for Next.js is now available — Next.js Blog / score: 50 ()</description>
-</item>
-<item>
-<title>[50] Amazon Connect Customer now supports automated evaluations in two new AWS Regions</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-automated-evaluations-new-aws-regions/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-automated-evaluations-new-aws-regions/</guid>
-<pubDate>Tue, 15 Dec 2026 18:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Amazon Connect Customer now supports automated performance evaluations of human and AI agents in the Africa (Cape Town) and Asia Pacific (Seoul) Regions. Managers can describe evaluation criteria in natural language, use AI to evaluate up to 100% of customer contacts, and get aggregated performance insights over time. For each evaluation answer AI fills, it provides justification and points to the specific moments in the conversation that support the answer. Managers can use these to coach human — AWS What's New / score: 50 ()</description>
-</item>
-<item>
-<title>[50] How Kotlin developers are using AI today</title>
-<link>https://blog.jetbrains.com/kotlin/2026/12/how-kotlin-developers-are-using-ai-today/</link>
-<guid isPermaLink="true">https://blog.jetbrains.com/kotlin/2026/12/how-kotlin-developers-are-using-ai-today/</guid>
-<pubDate>Tue, 15 Dec 2026 17:57:42 +0000</pubDate>
-<category>Kotlin Blog</category>
-<description>What 623 developers told us about AI-assisted workflows, the quality of AI-generated Kotlin code, and Kotlin’s role in the age of agents AI coding tools have already become the new norm for many. But adoption alone tells us little about the day-to-day use of AI tools, the quality of AI-generated Kotlin code, or how much […] — Kotlin Blog / score: 50 ()</description>
-</item>
-<item>
-<title>[50] How Gemini 4 is helping scientists accelerate their research</title>
-<link>https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/</link>
-<guid isPermaLink="true">https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/</guid>
-<pubDate>Tue, 15 Dec 2026 17:53:30 +0000</pubDate>
-<category>Google DeepMind</category>
-<description> — Google DeepMind / score: 50 ()</description>
-</item>
-<item>
-<title>[50] How Gemini 4 is helping scientists accelerate their research</title>
-<link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/</link>
-<guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/</guid>
-<pubDate>Tue, 15 Dec 2026 17:30:00 +0000</pubDate>
-<category>Google AI Blog</category>
-<description>Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background. — Google AI Blog / score: 50 ()</description>
-</item>
-<item>
-<title>[50] AWS Direct Connect announces new location near Santiago, Chile</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-santiago-scala/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-santiago-scala/</guid>
-<pubDate>Tue, 15 Dec 2026 17:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>Today, AWS announced a new AWS Direct Connect location at the Scala Data Centers Huechuraba campus near Santiago, Chile. This is the second Direct Connect location in Chile. From this location, you can establish private, direct network access to all public AWS Regions (except those in China), AWS GovCloud (US) Regions, and AWS Local Zones. The site offers dedicated 10 Gbps and 100 Gbps connections, with MACsec encryption available. Direct Connect lets you establish a private, physical network co — AWS What's New / score: 50 ()</description>
-</item>
-<item>
-<title>[50] AWS Deadline Cloud now supports multi-region fleets</title>
-<link>https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-multi-region-fleets/</link>
-<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-multi-region-fleets/</guid>
-<pubDate>Tue, 15 Dec 2026 17:00:00 +0000</pubDate>
-<category>AWS What's New</category>
-<description>AWS Deadline Cloud now supports multi-region Service-Managed Fleets, allowing one fleet to run workers across multiple AWS Regions. Deadline Cloud is a fully managed service that helps teams run compute-intensive workloads for visual effects, animation, product design, simulation, and gaming. When a deadline moves up or a project grows, teams need to scale fast and get the compute they need, including in-demand CPU and GPU instance types. Multi-region fleets let your fleet draw on capacity acros — AWS What's New / score: 50 ()</description>
-</item>
-<item>
-<title>[50] Is your website AI-crawler ready? How to optimize content so bots can read it</title>
-<link>https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn/</link>
-<guid isPermaLink="true">https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn/</guid>
-<pubDate>Tue, 15 Dec 2026 17:00:00 +0000</pubDate>
-<category>Google Cloud Blog</category>
-<description>For twenty-five years, the contract between websites and crawlers was simple: a bot indexes your HTML, ranks it against competitors, and hands a human ten blue links to click. That was SEO. That contract is breaking. AI answer engines, the LLM-powered assistants and search experiences now mediating a growing share of how people find information, don't crawl to build an index of links. They ingest page content directly, summarize it, and hand the user one answer . Far fewer people click through t — Google Cloud Blog / score: 50 ()</description>
-</item>
-<item>
-<title>[50] Introducing source-based NAT rules: Deterministic egress on one managed gateway</title>
-<link>https://cloud.google.com/blog/products/networking/introducing-source-based-nat-rules/</link>
-<guid isPermaLink="true">https://cloud.google.com/blog/products/networking/introducing-source-based-nat-rules/</guid>
-<pubDate>Tue, 15 Dec 2026 17:00:00 +0000</pubDate>
-<category>Google Cloud Blog</category>
-<description>Inside a Virtual Private Cloud (VPC), enterprise architectures have grown increasingly modular, isolating microservices, multi-tenant platforms, and GPU/TPU workloads behind strict governance boundaries. Yet at the egress boundary, that internal context disappears. Cloud NAT can steer outbound traffic by destination, but historically, there’s been no native way to select an egress IP address by source, leaving audited payment services, developer sandboxes, AI workloads, and acquired subsidiaries — Google Cloud Blog / score: 50 ()</description>
-</item>
-<item>
-<title>[50] Optimizing token usage with semantic caching</title>
-<link>https://cloud.google.com/blog/products/databases/semantic-caching-with-memorystore-for-valkey-on-google-cloud/</link>
-<guid isPermaLink="true">https://cloud.google.com/blog/products/databases/semantic-caching-with-memorystore-for-valkey-on-google-cloud/</guid>
-<pubDate>Tue, 15 Dec 2026 17:00:00 +0000</pubDate>
-<category>Google Cloud Blog</category>
-<description>As AI applications move from development to production, companies need a more reliable infrastructure to support them. Users expect faster performance, and leadership needs to control costs. Semantic caching lets systems handle high-volume queries efficiently, delivering consistent results without continuously scaling expensive backend resources or driving up token costs. Why traditional caching fails for generative AI In traditional application architectures, caching is often the first step tow — Google Cloud Blog / score: 50 ()</description>
-</item>
-<item>
-<title>[50] Query Google Maps Platform Geospatial Analytics in BigQuery with AI agents and skills</title>
-<link>https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud/</link>
-<guid isPermaLink="true">https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud/</guid>
-<pubDate>Tue, 15 Dec 2026 17:00:00 +0000</pubDate>
-<category>Google Cloud Blog</category>
-<description>BigQuery allows LLMs to query massive spatial datasets with ease. And with Google Maps Platform Geospatial Analytics datasets, you can unlock the full value of geospatial insights that involve workflows that go beyond generating a single SQL query. Geospatial Analytics brings three datasets into BigQuery — Places Insights , Roads Management Insights , and Street View Insights — and each one needs work that goes beyond writing a SELECT statement: Choosing the right map representation: An agent ha — Google Cloud Blog / score: 50 ()</description>
-</item>
-<item>
-<title>[50] Running LangGraph, Claude Agent SDK, and custom hooks with Agents CLI</title>
-<link>https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli/</link>
-<guid isPermaLink="true">https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli/</guid>
-<pubDate>Tue, 15 Dec 2026 17:00:00 +0000</pubDate>
-<category>Google Cloud Blog</category>
-<description>Most engineering teams do not standardize every AI agent on one framework or language. One team builds with Agent Development Kit (ADK) , where Agents CLI now offers built-in templates across Python, Go, and experimental Java, Kotlin, and TypeScript support. Another brings an existing LangGraph workflow toward production, and a third builds with the Claude Agent SDK. Supporting them all usually pushes platform teams toward awkward workarounds: Maintaining separate evaluation and deployment pipel — Google Cloud Blog / score: 50 ()</description>
-</item>
-<item>
-<title>[50] How Snap cut reinforcement learning time 2.7x on GKE — with the same GPUs</title>
-<link>https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/</link>
-<guid isPermaLink="true">https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/</guid>
-<pubDate>Tue, 15 Dec 2026 17:00:00 +0000</pubDate>
-<category>Google Cloud Blog</category>
-<description>Snap aims to help people discover relevant content and connect with friends on Snapchat. This case study focuses on improving the computational efficiency of a video recommendation model used in the recommendation workflow. Generative retrieval is one component of the video recommendation workflow, generating candidates for downstream recommendation processes. To begin with, Snap employs a compact model (Qwen3-0.6B) that uses viewing-history signals to generate Semantic IDs representing potentia — Google Cloud Blog / score: 50 ()</description>
-</item>
-<item>
-<title>[50] NASA最新宇宙望遠鏡の初公開画像の壁紙〜iPhoneやMac向け高画質版</title>
-<link>https://iphone-mania.jp/funny-610231/</link>
-<guid isPermaLink="true">https://iphone-mania.jp/funny-610231/</guid>
-<pubDate>Tue, 15 Dec 2026 16:39:01 +0000</pubDate>
-<category>iPhone Mania</category>
-<description>NASAが2026年にSpaceXのFalcon Heavyロケットで打ち上げた次世代の大型宇宙望遠鏡「Nancy Grace Roman Space Telescope（ナンシー・グレース・ローマン宇宙望遠鏡）」から初 […] — iPhone Mania / score: 50 ()</description>
-</item>
-<item>
-<title>[50] v3.16.0a3</title>
-<link>https://github.com/python/cpython/releases/tag/v3.16.0a3</link>
-<guid isPermaLink="true">https://github.com/python/cpython/releases/tag/v3.16.0a3</guid>
-<pubDate>Tue, 15 Dec 2026 16:16:01 +0000</pubDate>
-<category>CPython リリース</category>
-<description>Python 3.16.0a3 — CPython リリース / score: 50 ()</description>
-</item>
-<item>
-<title>[50] Ask HN: How do I stop getting dumber</title>
-<link>https://simonwillison.net/2026/Dec/15/hn-50906511/</link>
-<guid isPermaLink="true">https://simonwillison.net/2026/Dec/15/hn-50906511/</guid>
-<pubDate>Tue, 15 Dec 2026 15:58:40 +0000</pubDate>
-<category>Simon Willison</category>
-<description>My comment on Ask HN: How do I stop getting dumber — Hacker News. Stay curious. One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more). In an interview in the "Coders at Work" book he said (paraphrasing) that he kept on finding that learning new, lower layers of the stack paid off. At LiveJournal understanding how data was arranged on spinning hard drive platters helped him figure out new ways to opti — Simon Willison / score: 50 ()</description>
-</item>
-<item>
-<title>[50] iPhone Duoは開くと本当に便利？LINEなど定番アプリ15本で実機検証</title>
-<link>https://iphone-mania.jp/iphone18-610230/</link>
-<guid isPermaLink="true">https://iphone-mania.jp/iphone18-610230/</guid>
-<pubDate>Tue, 15 Dec 2026 15:57:01 +0000</pubDate>
-<category>iPhone Mania</category>
-<description>折りたたみ式のiPhone Duoは、本体を開くと7.6インチの大画面でアプリを利用できます。しかし、普段使っているアプリは、画面が大きくなることで本当に便利になるのでしょうか。筆者が所有するiPhone Duoで、LI […] — iPhone Mania / score: 50 ()</description>
-</item>
-<item>
-<title>[50] Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation</title>
-<link>https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</link>
-<guid isPermaLink="true">https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</guid>
-<pubDate>Tue, 15 Dec 2026 15:47:52 +0000</pubDate>
-<category>Hugging Face Blog</category>
-<description> — Hugging Face Blog / score: 50 ()</description>
-</item>
-<item>
-<title>[50] 今すぐ Lean を使うのをやめてください - cannorin.net</title>
-<link>https://www.cannorin.net/blog/2026-12-16-lean</link>
-<guid isPermaLink="true">https://www.cannorin.net/blog/2026-12-16-lean</guid>
-<pubDate>Tue, 15 Dec 2026 15:39:32 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>Mathematics is now a subfield of computer science. — Pedro Domingos (@pmddomingos) November 21, 2026 大学時代に ε-δ 論法に挫折し，暗記でなんとか試験を乗り越えて全て忘れ，今に至るまで過ごしていますか？ そんな自分でも，コーディング LLM に Lean で書いてもらえば大丈夫！ ソフトウェアの仕様も，法律の条... — はてなブックマーク テクノロジー / score: 50 ()</description>
-</item>
-<item>
-<title>[50] iPadがさらにMacに近づく？外部ディスプレイの新機能2つが判明</title>
-<link>https://iphone-mania.jp/ipad-610209/</link>
-<guid isPermaLink="true">https://iphone-mania.jp/ipad-610209/</guid>
-<pubDate>Tue, 15 Dec 2026 15:30:08 +0000</pubDate>
-<category>iPhone Mania</category>
-<description>iPadOS27の内部コードから、外部ディスプレイにホーム画面とロック画面を表示する2つの未公開機能が見つかったと、Appleの各OSの解析情報を発信しているpdfu氏（＠itspdfu）がXに投稿しました。Appleは […] — iPhone Mania / score: 50 ()</description>
-</item>
-<item>
-<title>[50] 将来的にiPhone Flipと競合？Galaxy Z Flip9は開発継続見込み</title>
-<link>https://iphone-mania.jp/apple-610207/</link>
-<guid isPermaLink="true">https://iphone-mania.jp/apple-610207/</guid>
-<pubDate>Tue, 15 Dec 2026 15:15:00 +0000</pubDate>
-<category>iPhone Mania</category>
-<description>Samsungの社内サーバーに、縦折りスマートフォン「Galaxy Z Flip9」のSKU（型番：SM-F786BZKAEUX）が登録されていることが確認されました。一時ささやかれていた開発中止説を覆す新たな情報です。 […] — iPhone Mania / score: 50 ()</description>
-</item>
-<item>
-<title>[50] Building Robust and Domain-Adapted Tabular Foundation Models</title>
-<link>https://huggingface.co/blog/ibm-research/rad-tfm</link>
-<guid isPermaLink="true">https://huggingface.co/blog/ibm-research/rad-tfm</guid>
-<pubDate>Tue, 15 Dec 2026 15:13:08 +0000</pubDate>
-<category>Hugging Face Blog</category>
-<description> — Hugging Face Blog / score: 50 ()</description>
-</item>
-<item>
-<title>[50] RISC-Vの命令セットアーキテクチャ、ISO/IEC国際標準として正式承認される</title>
-<link>https://www.publickey1.jp/blog/26/risc-visoiec.html</link>
-<guid isPermaLink="true">https://www.publickey1.jp/blog/26/risc-visoiec.html</guid>
-<pubDate>Tue, 15 Dec 2026 15:09:37 +0000</pubDate>
-<category>Publickey</category>
-<description>オープンなCPUアーキテクチャ「RISC-V」（リスクファイブ）の仕様策定と普及推進のための団体「RISC-V International」は、RISC-Vの命令セットアーキテクチャがISO/IEC国際標準として正式に承認されたことを明らか... — Publickey / score: 50 ()</description>
-</item>
-<item>
-<title>[50] 日本国内のソフトウェアとクラウドサービスの市場規模、2029年には約6兆4000億円に。基幹業務アプリケーション市場が高成長を見込む。ITRが予想</title>
-<link>https://www.publickey1.jp/blog/26/202964000itr.html</link>
-<guid isPermaLink="true">https://www.publickey1.jp/blog/26/202964000itr.html</guid>
-<pubDate>Tue, 15 Dec 2026 15:08:15 +0000</pubDate>
-<category>Publickey</category>
-<description>調査会社のアイ・ティ・アールは、日本国内のソフトウェアおよびクラウドサービス市場に関する予測を発表しました。 発表によると、日本国内のソフトウェアおよびクラウドサービスの市場規模は2024年時点で3兆6868億円。2026年が約4兆7700... — Publickey / score: 50 ()</description>
-</item>
-<item>
-<title>[50] iOS27.4ベータをまもなく公開？2027年末までの新製品予想を更新【12/15】</title>
-<link>https://iphone-mania.jp/apple-610198/</link>
-<guid isPermaLink="true">https://iphone-mania.jp/apple-610198/</guid>
-<pubDate>Tue, 15 Dec 2026 15:05:00 +0000</pubDate>
-<category>iPhone Mania</category>
-<description>Appleが2026年12月15日、iOS27.3をリリースしました。早ければ1週間以内に、iOS27.4のベータテストが開始される見込みです。 iOS27.4のベータテストが1年前のiOS26.3と同様のスケジュール感 […] — iPhone Mania / score: 50 ()</description>
-</item>
-<item>
-<title>[50] How scientists really use AI, according to new data</title>
-<link>https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/</link>
-<guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/</guid>
-<pubDate>Tue, 15 Dec 2026 15:00:00 +0000</pubDate>
-<category>Google AI Blog</category>
-<description>Dark blue graphic with a glowing mesh of connected dots and the text “Google AI &amp; Economy. AI in Science: Early insights.” — Google AI Blog / score: 50 ()</description>
-</item>
-<item>
-<title>[50] OpenAI初のAIデバイス、2027年第2四半期に量産開始し600万台出荷の可能性</title>
-<link>https://iphone-mania.jp/apple-610204/</link>
-<guid isPermaLink="true">https://iphone-mania.jp/apple-610204/</guid>
-<pubDate>Tue, 15 Dec 2026 15:00:00 +0000</pubDate>
-<category>iPhone Mania</category>
-<description>OpenAIが開発を進めている初のコンシューマー向け人工知能（AI）ハードウェアデバイスについて、新たなサプライチェーン情報および事業計画に関する見通しを、アナリストのミンチー・クオ氏が伝えています。 クオ氏の最新情報で […] — iPhone Mania / score: 50 ()</description>
-</item>
-<item>
-<title>[50] RTX 5090搭載PCが25万円引き、パソコンショップSEVENの12月16日セール</title>
-<link>https://ascii.jp/elem/000/004/460/4460788/?rss</link>
-<guid isPermaLink="true">https://ascii.jp/elem/000/004/460/4460788/?rss</guid>
-<pubDate>Tue, 15 Dec 2026 15:00:00 +0000</pubDate>
-<category>ASCII.jp</category>
-<description>パソコンショップSEVENは12月16日、BTOパソコン全10商品を最大25万円引きで販売する24時間限定セールを実施。RTX 5090搭載の「ZEFT G62CB」は214万9800円（税抜）で、RTX 5070搭載の「ZEFT R68M」「ZEFT R60ST」も対象となる。 — ASCII.jp / score: 50 ()</description>
 </item>
 </channel>
 </rss>
