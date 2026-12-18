@@ -4,13 +4,13 @@
 <title>daily-feeds</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Fri, 18 Dec 2026 18:08:26 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 20:06:36 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>Build in the cloud, ship behind the air gap: Cloud-speed DevX with GDC Sandbox</title>
 <link>https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox/</link>
 <guid isPermaLink="true">https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox/</guid>
-<pubDate>Fri, 18 Dec 2026 18:06:54 +0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 20:04:52 +0000</pubDate>
 <category>Google Cloud Blog</category>
 <description> — Google Cloud Blog / score: 50 ()</description>
 </item>
@@ -18,9 +18,33 @@
 <title>Code behind the air gap, ship at cloud speed: High-side DevX with Google Antigravity on Google Distributed Cloud</title>
 <link>https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/</link>
 <guid isPermaLink="true">https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/</guid>
-<pubDate>Fri, 18 Dec 2026 18:06:54 +0000</pubDate>
+<pubDate>Fri, 18 Dec 2026 20:04:52 +0000</pubDate>
 <category>Google Cloud Blog</category>
 <description> — Google Cloud Blog / score: 50 ()</description>
+</item>
+<item>
+<title>How our field engineers fixed production issues faster with real-time agent evaluation</title>
+<link>https://cloud.google.com/blog/topics/consulting/fix-production-issues-faster-with-real-time-agent-evaluation/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/topics/consulting/fix-production-issues-faster-with-real-time-agent-evaluation/</guid>
+<pubDate>Fri, 18 Dec 2026 20:00:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>Deploying a conversational agent is only part of preparing it for production. Once real users interact with a multi-step system, models can drift from brand guidelines, pass incorrect parameters to external tools or return answers that conflict with retrieved facts. Without continuous evaluation, teams might not discover those errors until customers report them. To identify those issues as they occur, our Google Cloud Consulting team built a real-time evaluation pipeline that records each conver — Google Cloud Blog / score: 50 ()</description>
+</item>
+<item>
+<title>Amazon EC2 G7 instances now available in AWS GovCloud (US-West) Region</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-govcloud-west/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-govcloud-west/</guid>
+<pubDate>Fri, 18 Dec 2026 18:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Amazon Elastic Compute Cloud (Amazon EC2) G7 instances powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs are now available in AWS GovCloud (US-West) Region. G7 instances deliver up to 4.6x AI inference performance and up to 2.1 graphics performance compared to G6 instances. G7 instances also deliver faster performance for GPU-accelerated data analytics workloads. Customers can use G7 instances for deploying AI models for language translation, video and image analysis, speech recogniti — AWS What's New / score: 50 ()</description>
+</item>
+<item>
+<title>Amazon EC2 G7 instances now available in additional Regions</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-additional-regions/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-additional-regions/</guid>
+<pubDate>Fri, 18 Dec 2026 18:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Amazon Elastic Compute Cloud (Amazon EC2) G7 instances powered by NVIDIA RTX PRO 4500 Blackwell Server Edition GPUs are now available in AWS Israel (Tel Aviv), Asia Pacific (Seoul, Tokyo) and Canada (Central) Regions. G7 instances deliver up to 4.6x AI inference performance and up to 2.1 graphics performance compared to G6 instances. Customers can use G7 instances for deploying AI models for language translation, video and image analysis, speech recognition and recommender systems. They also acc — AWS What's New / score: 50 ()</description>
 </item>
 <item>
 <title>The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology</title>
@@ -37,6 +61,14 @@
 <pubDate>Fri, 18 Dec 2026 17:37:00 +0000</pubDate>
 <category>AWS What's New</category>
 <description>AWS Lambda durable functions now supports stopping durable executions in bulk. When a bug or operational incident results in the need to stop multiple durable executions, you can now stop a set of executions with a single API request, simplifying operations when running at scale in production. With Lambda durable functions, you can build resilient multi-step applications and AI workflows that run for up to one year, with built-in checkpointing and automatic retries. With this launch, you can now — AWS What's New / score: 50 ()</description>
+</item>
+<item>
+<title>AWS Clean Rooms supports larger worker types up to 32 vCPU for PySpark</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-clean-rooms-32-vcpu-worker-types-pyspark/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/aws-clean-rooms-32-vcpu-worker-types-pyspark/</guid>
+<pubDate>Fri, 18 Dec 2026 17:15:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>AWS Clean Rooms now supports larger worker types of up to 32 vCPUs with 244 GB of memory for PySpark analyses, letting you run more compute and memory-intensive workloads. Previously, the largest worker type available was 16 vCPUs with 120 GB of memory. Larger workers can help improve performance for complex queries on large datasets, optimizing costs for customers. For example, an advertiser collaborating with a publisher can use larger workers to run complex feature engineering across billions — AWS What's New / score: 50 ()</description>
 </item>
 <item>
 <title>The year in Google Cloud - 2026</title>
@@ -63,12 +95,36 @@
 <description>Today, we’re introducing the Looker plugin for the Data agent in ChatGPT Work . The plugin connects ChatGPT Work directly to the Looker semantic layer, so your teams can ask business questions in plain language and build interactive charts and dashboards from governed enterprise data. Because Looker compiles every query using LookML , its semantic modeling language, answers stay grounded in consistent metric definitions while enforcing your existing row-level access controls. Figure 1 - Ground C — Google Cloud Blog / score: 50 ()</description>
 </item>
 <item>
+<title>Interoperability and choice in the agentic era</title>
+<link>https://cloud.google.com/blog/topics/public-sector/interoperability-and-choice-in-the-agentic-era/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/topics/public-sector/interoperability-and-choice-in-the-agentic-era/</guid>
+<pubDate>Fri, 18 Dec 2026 17:00:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>Public sector IT leaders face a familiar pitfall: feeling locked into massive, complex software bundles. For state, local, education, and federal agencies bound by rigid procurement cycles, looming renewals bring rising costs, inflexible licensing, and the challenge of untangling deeply embedded legacy systems. Driving value in the agentic era requires more than just layering new tools on top of old processes; it requires rethinking how work gets done without a high-risk, overnight "rip-and-repl — Google Cloud Blog / score: 50 ()</description>
+</item>
+<item>
+<title>What’s new with Google Cloud</title>
+<link>https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/</link>
+<guid isPermaLink="true">https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/</guid>
+<pubDate>Fri, 18 Dec 2026 17:00:00 +0000</pubDate>
+<category>Google Cloud Blog</category>
+<description>Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip : Not sure where to find what you’re looking for on the Google Cloud blog? Start here: Google Cloud blog 101: Full list of topics, links, and resources . aside_block &lt;ListValue: []&gt; Dec 14 - Dec 18 Developers and architects can now connect a single Gemini orchestrator to mixed Oracle estates across Orac — Google Cloud Blog / score: 40 (Google Cloudの一般的な最新情報まとめ)</description>
+</item>
+<item>
 <title>How we co-designed and trained the next fully open Olmo on Google Cloud TPUs</title>
 <link>https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/</link>
 <guid isPermaLink="true">https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/</guid>
 <pubDate>Fri, 18 Dec 2026 16:30:00 +0000</pubDate>
 <category>Google Cloud Blog</category>
 <description>Google Cloud and the Seattle-based Ai2 ( Allen Institute for AI ) co-designed and trained the next version of Olmo from scratch on Cloud TPUs. Starting before step zero, we ran architecture co-design, custom kernels, 14-trillion-token pretraining with Cloud Pathways, long-context and multimodal mid-training, and supervised fine-tuning (SFT) in open-source MaxText , with reinforcement learning now underway across the open-source TPU stack. This U.S.-based 72.6B-parameter (4.1B active) hybrid Mixt — Google Cloud Blog / score: 50 ()</description>
+</item>
+<item>
+<title>Google’s 2026 year in review: Research breakthroughs for the agentic era</title>
+<link>https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/</link>
+<guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/</guid>
+<pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
+<category>Google AI Blog</category>
+<description>Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4. — Google AI Blog / score: 50 ()</description>
 </item>
 <item>
 <title>Introducing Gemini Helium</title>
@@ -749,62 +805,6 @@
 <pubDate>Fri, 18 Dec 2026 08:30:00 +0000</pubDate>
 <category>InfoQ Japan</category>
 <description>Amazon EKSは最近、Kubernetes バージョンのロールバック機能を導入した。これにより、アップグレード後に問題が発生した場合、運用担当者は7日以内であればクラスターのコントロールプレーンを以前の Kubernetes バージョンへ戻すことができる。この機能は、問題のあるアップデートから迅速に復旧するためのセーフティネットをチームに提供し、クラスターのインプレースアップグレードに伴うリスクを軽減する。 By Renato Losio Translated by 越村 直子 — InfoQ Japan / score: 50 ()</description>
-</item>
-<item>
-<title>iPhone Air 2は2眼カメラ搭載で本体厚が増加？Face IDとの干渉回避か</title>
-<link>https://iphone-mania.jp/iphone-air-610400/</link>
-<guid isPermaLink="true">https://iphone-mania.jp/iphone-air-610400/</guid>
-<pubDate>Fri, 18 Dec 2026 08:26:33 +0000</pubDate>
-<category>iPhone Mania</category>
-<description>2027年春に発売が見込まれる薄型モデル「iPhone Air 2」について、新たなモックアップの画像を、YouTubeチャンネル「Max Tech」のVadim Yuryev氏がXに投稿しました。 2眼カメラの搭載に伴 […] — iPhone Mania / score: 50 ()</description>
-</item>
-<item>
-<title>デザインハーネスの設計パターン｜こぎそ</title>
-<link>https://note.com/kgsi/n/n39ef074ef515</link>
-<guid isPermaLink="true">https://note.com/kgsi/n/n39ef074ef515</guid>
-<pubDate>Fri, 18 Dec 2026 08:25:01 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>「デザインハーネスの概念はわかったけど、具体的にどうすればいいか？」 デザインハーネスという定義自体は広がってきたものの、実際の設計パターンの解説はまだ十分とは言えず、最近よくこの質問を受けます。デザインハーネスは、AIの出力品質を保つために「制約する・コンテキストを渡す・検証する・フィードバックす... — はてなブックマーク テクノロジー / score: 50 ()</description>
-</item>
-<item>
-<title>iPhoneのアプリは毎回強制終了すべき？3アプリで検証</title>
-<link>https://iphone-mania.jp/iphone15-610387/</link>
-<guid isPermaLink="true">https://iphone-mania.jp/iphone15-610387/</guid>
-<pubDate>Fri, 18 Dec 2026 08:24:06 +0000</pubDate>
-<category>iPhone Mania</category>
-<description>iPhoneを使い終えるたびにアプリを強制終了していませんか？Appleは、使っていないアプリを終了してもバッテリー駆動時間は延びないと説明しています。 iPhone15 Proで3つのアプリを計18回開き直したところ、 […] — iPhone Mania / score: 50 ()</description>
-</item>
-<item>
-<title>ガラスの表面をツルツルに磨くとかえって滑りにくくなる理由とは？</title>
-<link>https://gigazine.net/news/20261218-static-electricity-surfaces-slippery/</link>
-<guid isPermaLink="true">https://gigazine.net/news/20261218-static-electricity-surfaces-slippery/</guid>
-<pubDate>Fri, 18 Dec 2026 08:20:00 +0000</pubDate>
-<category>GIGAZINE</category>
-<description>物体同士の摩擦を減らすには表面を滑らかに磨くのが一般的です。しかし、アムステルダム大学とオランダ先端ナノリソグラフィー研究センター(ARCNL)の研究チームは、極めて乾燥した環境でガラス同士を滑らせた場合、表面を粗くすることで摩擦が約30％減少することを発見しました。表面の粗さと滑りやすさの関係には静電気が深く関わっているとのことです。 続きを読む... — GIGAZINE / score: 50 ()</description>
-</item>
-<item>
-<title>Epic Games、「Unreal Engine 5.9」を公開 ～EULA改訂でエンジンソースの公開・配布が可能に／グループ全体の直近12カ月の総収益が1,000万米ドル未満ならシート不要</title>
-<link>https://forest.watch.impress.co.jp/docs/news/2166072.html</link>
-<guid isPermaLink="true">https://forest.watch.impress.co.jp/docs/news/2166072.html</guid>
-<pubDate>Fri, 18 Dec 2026 08:13:00 +0000</pubDate>
-<category>窓の杜</category>
-<description>米Epic Gamesは12月10日（現地時間）、「Unreal Engine 5.9」をリリースした。リアルタイム3D制作プラットフォーム（ゲームエンジン）「Unreal Engine」（UE）の最新版で、多くの改善が施されている。主な変更点は、以下のとおり。 — 窓の杜 / score: 50 ()</description>
-</item>
-<item>
-<title>Apple Watch UltraとGarmin両対応のバンド｢MinZ OMNI｣シリーズにレザーモデルが登場——ワイドなフォルムはそのままに上品さをプラス</title>
-<link>https://taisy0.com/2026/12/18/232157.html</link>
-<guid isPermaLink="true">https://taisy0.com/2026/12/18/232157.html</guid>
-<pubDate>Fri, 18 Dec 2026 08:08:23 +0000</pubDate>
-<category>気になる、記になる…</category>
-<description>本日、アシカンが、「Apple Watch Ultra」と「Garmin」の両製品に対応したハイブリッドモデルとなる26mmワイド幅のレザーバンド「MinZ OMNI Leather 26」を発売しました。 「MinZ […] — 気になる、記になる… / score: 50 ()</description>
-</item>
-<item>
-<title>JR東日本、「えきねっと」への不正アクセスで1万3336人分のJRE IDが漏えい　JRE IDによるログインや一部機能が停止中</title>
-<link>https://internet.watch.impress.co.jp/docs/news/2166125.html</link>
-<guid isPermaLink="true">https://internet.watch.impress.co.jp/docs/news/2166125.html</guid>
-<pubDate>Fri, 18 Dec 2026 08:08:13 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>JR東日本、「えきねっと」への不正アクセスで1万3336人分のJRE IDが漏えい JRE IDによるログインや一部機能が停止中 — はてなブックマーク テクノロジー / score: 50 ()</description>
 </item>
 </channel>
 </rss>
