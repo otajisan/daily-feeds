@@ -4,21 +4,21 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Tue, 22 Dec 2026 18:07:45 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 20:06:43 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
 <item>
 <title>[60] Claude Platform release notes — December 22, 2026</title>
-<link>https://platform.claude.com/docs/en/release-notes/overview#resumption</link>
-<guid isPermaLink="true">https://platform.claude.com/docs/en/release-notes/overview#resumption</guid>
+<link>https://platform.claude.com/docs/en/release-notes/overview#analytics-api-rows-without-model-or-product</link>
+<guid isPermaLink="true">https://platform.claude.com/docs/en/release-notes/overview#analytics-api-rows-without-model-or-product</guid>
 <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
 <category>Claude リリースノート</category>
-<description>We’ve launched Resumable Messages in beta with the resumption-2026-10-08 beta header. A response that stops at max_tokens , at the server timeout, or with pause_turn can return a resumption token. The client can send the complete blocks back with the token, and Claude continues from where it stopped. See Resumable Messages . — Claude リリースノート / score: 60 (Claudeプラットフォームのベータ機能リリースノート)</description>
+<description>Claude Enterprise cost and usage reports can now have null in model , product , and context_window . This applies to data from November 1, 2026 (UTC), in the Usage and Cost Analytics API and the Claude Enterprise Analytics API . Update your integration to accept these values. See Working with the API . These reports now show some costs during the month instead of after it closes. They aren’t new charges. November and December 2026 totals can be higher than in reports that you saved earlier. Requ — Claude リリースノート / score: 60 (Claudeプラットフォームのベータ機能リリースノート)</description>
 </item>
 <item>
 <title>[50] Build in the cloud, ship behind the air gap: Cloud-speed DevX with GDC Sandbox</title>
 <link>https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox/</link>
 <guid isPermaLink="true">https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox/</guid>
-<pubDate>Tue, 22 Dec 2026 18:06:13 +0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 20:05:12 +0000</pubDate>
 <category>Google Cloud Blog</category>
 <description> — Google Cloud Blog / score: 50 ()</description>
 </item>
@@ -26,9 +26,33 @@
 <title>[50] Code behind the air gap, ship at cloud speed: High-side DevX with Google Antigravity on Google Distributed Cloud</title>
 <link>https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/</link>
 <guid isPermaLink="true">https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/</guid>
-<pubDate>Tue, 22 Dec 2026 18:06:13 +0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 20:05:12 +0000</pubDate>
 <category>Google Cloud Blog</category>
 <description> — Google Cloud Blog / score: 50 ()</description>
+</item>
+<item>
+<title>[50] How we got Gemini back to the frontier</title>
+<link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/</link>
+<guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/</guid>
+<pubDate>Tue, 22 Dec 2026 19:20:00 +0000</pubDate>
+<category>Gemini (Google Blog)</category>
+<description>Portrait of Melvin Johnson smiling, surrounded by Gemini model cards including Helium and Neon against a dark blue nebula. — Gemini (Google Blog) / score: 50 ()</description>
+</item>
+<item>
+<title>[50] The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</title>
+<link>https://openai.com/index/chatgpt-financial-services-updates</link>
+<guid isPermaLink="true">https://openai.com/index/chatgpt-financial-services-updates</guid>
+<pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
+<category>OpenAI News</category>
+<description>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data. — OpenAI News / score: 50 ()</description>
+</item>
+<item>
+<title>[50] Amazon S3 Files is now available in the AWS European Sovereign Cloud</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-files-european-sovereign-cloud/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-files-european-sovereign-cloud/</guid>
+<pubDate>Tue, 22 Dec 2026 18:24:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Amazon S3 Files is now available in the AWS European Sovereign Cloud. S3 Files delivers a shared file system that connects any AWS compute resource directly with your data in Amazon S3. That means file-based applications, agents, and teams can now access and work with your S3 data as a file system using the tools they already depend on. Built using Amazon EFS, S3 Files gives you the performance and simplicity of a file system with the scalability, durability, and cost-effectiveness of S3. For a  — AWS What's New / score: 50 ()</description>
 </item>
 <item>
 <title>[50] Lenovoの11.6インチの折りたたみディスプレイを搭載したWindows 11 PC「Yoga Foldable Concept」の存在が明らかに</title>
@@ -39,12 +63,28 @@
 <description>Windows Latestによると、Lenovoが、11.6インチの折りたたみディスプレイを搭載したWindows 11搭載PC「Yoga Foldable Concept」を開発していることが分かりました。 同サイト […] — 気になる、記になる… / score: 50 ()</description>
 </item>
 <item>
+<title>[50] Amazon RDS for PostgreSQL announces Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and 11.22-rds.20261202</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-postgresql-extended-support/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-postgresql-extended-support/</guid>
+<pubDate>Tue, 22 Dec 2026 17:00:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Amazon Relational Database Service (RDS) for PostgreSQL announces Amazon RDS Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and 11.22-rds.20261202. Amazon RDS Extended Support provides up to three additional years of fixes for critical Common Vulnerabilities and Exposures (CVE) and bugs beyond a major version's end of standard support date, giving you more time to upgrade to a new major version. You can upgrade your database using Amazon RDS Blue/Green Deployments , in-p — AWS What's New / score: 50 ()</description>
+</item>
+<item>
 <title>[50] コンビニ4社、合計5,000円以上のApple Gift Card購入かApple Accountへのチャージで10％還元するキャンペーンを開始（1月5日まで）</title>
 <link>https://taisy0.com/2026/12/23/232352.html</link>
 <guid isPermaLink="true">https://taisy0.com/2026/12/23/232352.html</guid>
 <pubDate>Tue, 22 Dec 2026 16:44:33 +0000</pubDate>
 <category>気になる、記になる…</category>
 <description>セブンイレブン、ローソン、ファミリーマート・ミニストップのコンビニ各社が、本日よりレジで累積5,000円以上をApple AccountにチャージもしくはApple Gift Cardを購入して登録すると、10%分のAp […] — 気になる、記になる… / score: 50 ()</description>
+</item>
+<item>
+<title>[50] [みんなのケータイ]コードを1行も書かずに「Gemini」で「Chrome」の拡張機能が開発できた</title>
+<link>https://k-tai.watch.impress.co.jp/docs/column/minna/2167076.html</link>
+<guid isPermaLink="true">https://k-tai.watch.impress.co.jp/docs/column/minna/2167076.html</guid>
+<pubDate>Tue, 22 Dec 2026 15:39:32 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>[みんなのケータイ]コードを1行も書かずに「Gemini」で「Chrome」の拡張機能が開発できた — はてなブックマーク テクノロジー / score: 50 ()</description>
 </item>
 <item>
 <title>[50] Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に</title>
@@ -205,6 +245,14 @@
 <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
 <category>GIGAZINE</category>
 <description>知らないユーザーのGeminiチャットのタイトルを取得する方法を発見したとセキュリティ研究者が報告しました。既にGoogleに報告済みで、修正も済んでいるとのことです。 続きを読む... — GIGAZINE / score: 50 ()</description>
+</item>
+<item>
+<title>[50] An update on OpenAI’s approach to safety cases</title>
+<link>https://openai.com/index/openai-safety-cases-update</link>
+<guid isPermaLink="true">https://openai.com/index/openai-safety-cases-update</guid>
+<pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+<category>OpenAI News</category>
+<description>OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring. — OpenAI News / score: 50 ()</description>
 </item>
 <item>
 <title>[50] 「NHK ONE」システムに不正アクセス 1800件余の個人情報漏えい | NHKニュース</title>
@@ -655,6 +703,14 @@
 <description>2026年12月11日に公表した 「はてなブログ」の脆弱性を悪用した不正アクセスによる、当社サービスにおける情報漏えいおよびアカウントの不正利用に関するお詫びとご報告（以下「第一報」）について、その後の調査で新たに判明した事項をご報告いたします。 追加調査の結果、対象となるユーザーの人数と、閲覧された情報... — はてなブックマーク テクノロジー / score: 50 ()</description>
 </item>
 <item>
+<title>[50] Amazon RDS Custom now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server</title>
+<link>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-custom-supports-latest-cumulative-update-gdr-microsoft-sql-server/</link>
+<guid isPermaLink="true">https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-custom-supports-latest-cumulative-update-gdr-microsoft-sql-server/</guid>
+<pubDate>Tue, 22 Dec 2026 08:30:00 +0000</pubDate>
+<category>AWS What's New</category>
+<description>Amazon Relational Database Service (Amazon RDS) Custom for SQL Server now supports the latest Cumulative Updates (CU) and General Distribution Release (GDR) updates for Microsoft SQL Server. This release includes support for SQL Server 2019 CU32+GDR KB5132745 (RDS version 15.00.4510.2.v1) and SQL Server 2022 CU27+GDR KB5129300 (RDS version 16.00.4315.2.v1). For additional information on the improvements and fixes included in these updates, see Microsoft documentation for KB5132745 and KB5129300. — AWS What's New / score: 50 ()</description>
+</item>
+<item>
 <title>[50] JavaScript不要、CSSのみでコードを色分けする等幅フォント「Geist Mono Highlight」</title>
 <link>https://gihyo.jp/article/2026/12/geist-mono-highlight?utm_source=feed</link>
 <guid isPermaLink="true">https://gihyo.jp/article/2026/12/geist-mono-highlight?utm_source=feed</guid>
@@ -719,12 +775,12 @@
 <description>米OpenAIは12月21日（現地時間）、セキュリティ研究向けのAIモデル 「GPT-6.2 Cyber」 を発表した。「GPT-6.2 Astra」をベースにサイバーセキュリティ向けの追加訓練を施したモデルで、11月に発表された「GPT-6 Cyber」の後継にあたる。脆弱性を突くエクスプロイト（攻撃コード）の発見から修正パッチの作成、そのパッチに抜け道がないかの検証までをこなす能力を持ち、同社はこれらの作業でもっとも強力なモデルと位置付けている。 — 窓の杜 / score: 50 ()</description>
 </item>
 <item>
-<title>[50] ゲーム音楽の名手・古代祐三氏、最新AIで「約18年前の自分の曲」復刻に挑む。本人ですら“再現ほぼ不可能”だった曲が、蘇る - AUTOMATON</title>
-<link>https://automaton-media.com/articles/newsjp/20261222-486463/</link>
-<guid isPermaLink="true">https://automaton-media.com/articles/newsjp/20261222-486463/</guid>
-<pubDate>Tue, 22 Dec 2026 07:17:58 +0000</pubDate>
+<title>[50] 情報処理技術者試験及び情報処理安全確保支援士試験 2027年度以降の試験制度について | 試験情報 | IPA 独立行政法人 情報処理推進機構</title>
+<link>https://www.ipa.go.jp/shiken/syllabus/henkou/2026/20261222.html</link>
+<guid isPermaLink="true">https://www.ipa.go.jp/shiken/syllabus/henkou/2026/20261222.html</guid>
+<pubDate>Tue, 22 Dec 2026 07:26:21 +0000</pubDate>
 <category>はてなブックマーク テクノロジー</category>
-<description>ChatGPTを展開するOpenAIは12月11日、最新フラグシップAIモデル「GPT-6.3 Astra」を公開した。GPT-6.3 Astraでは、音をテキストや画像と同じように直接トークンとして処理できるようになったことで、同社の従来のモデルと比べて音声や動画の分析力が特に向上している。そんな最新AIを用いて、すでにファイルが完全な状態... — はてなブックマーク テクノロジー / score: 50 ()</description>
+<description>新試験制度の公開資料 新試験制度の試験区分体系、各試験区分の出題構成、出題範囲等は、試験要綱をご参照ください。 新試験制度の試験要綱（Ver.2.1.0）(PDF:738 KB) （注釈） 試験で使用する情報技術に関する用語・プログラム言語など（Ver.2.1.0）（後日掲載予定） 出題範囲の細目についてはシラバスを、出題イメージ... — はてなブックマーク テクノロジー / score: 50 ()</description>
 </item>
 <item>
 <title>[50] Appleの2027年新製品ロードマップ更新〜9to5Macが新情報を伝える</title>
@@ -749,62 +805,6 @@
 <pubDate>Tue, 22 Dec 2026 07:00:00 +0000</pubDate>
 <category>ギズモード・ジャパン</category>
 <description>ダイソーの110円のハンガーストッパーをドア枠に両面テープで取り付けたところ、濡れた洗濯物が自重や風で落ちなくなった。耐荷重は600gで、省スペースに部屋干し場所を増やせる。 — ギズモード・ジャパン / score: 50 ()</description>
-</item>
-<item>
-<title>[50] AIチップの中国向け輸出規制を強化する法案がアメリカ議会両院を通過</title>
-<link>https://gigazine.net/news/20261222-house-passes-export-controls-modernization-act/</link>
-<guid isPermaLink="true">https://gigazine.net/news/20261222-house-passes-export-controls-modernization-act/</guid>
-<pubDate>Tue, 22 Dec 2026 06:54:00 +0000</pubDate>
-<category>GIGAZINE</category>
-<description>人工知能向けに用いられる半導体の対中輸出規制を強化する内容の「2026年輸出規制近代化法」法案が、アメリカ上院での満場一致での可決に続いて、下院も331対0の満場一致で可決しました。法案はドナルド・トランプ大統領に回され、大統領が署名すると法律として成立します。 続きを読む... — GIGAZINE / score: 50 ()</description>
-</item>
-<item>
-<title>[50] 高さ調整が可能に！空中浮遊のようなアイソレーションを実現するデカップラー、DMSD「DMSD 60 Pro L」発表！</title>
-<link>https://computermusic.jp/2026/12/dmsd-60-pro-l/</link>
-<guid isPermaLink="true">https://computermusic.jp/2026/12/dmsd-60-pro-l/</guid>
-<pubDate>Tue, 22 Dec 2026 06:39:35 +0000</pubDate>
-<category>Computer Music Japan</category>
-<description>高さ調整が可能に！空中浮遊のようなアイソレーションを実現するデカップラー、DMSD「DMSD 60 Pro L」発表です。 DMSD 60 Pro L DMSD 60 PRO Lは、スピーカーとスタンドを徹底的にアイソレ... The post 高さ調整が可能に！空中浮遊のようなアイソレーションを実現するデカップラー、DMSD「DMSD 60 Pro L」発表！ first appeared on Computer Music Japan . — Computer Music Japan / score: 50 ()</description>
-</item>
-<item>
-<title>[50] skills .sh の人気上位を偽スキルが占めた LeaderboardCoup についてまとめてみた - piyolog</title>
-<link>https://piyolog.hatenadiary.jp/entry/2026/12/22/152809</link>
-<guid isPermaLink="true">https://piyolog.hatenadiary.jp/entry/2026/12/22/152809</guid>
-<pubDate>Tue, 22 Dec 2026 06:35:22 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>2026年12月21日、Vercelは同社が運営するAIエージェント用スキルのディレクトリ skills.sh で、人気スキルと同名の悪意あるスキルがランキングの上位に載っていたと公表しました。偽スキルは Windows 向けの情報窃取型マルウェアを配るためのもので、ここでは関連する情報をまとめます。 LeaderboardCoupとは何か Leader... — はてなブックマーク テクノロジー / score: 50 ()</description>
-</item>
-<item>
-<title>[50] 三菱総合研究所、クラウドの主権性を48項目で評価するフレームワークを構築</title>
-<link>https://codezine.jp/article/detail/30778</link>
-<guid isPermaLink="true">https://codezine.jp/article/detail/30778</guid>
-<pubDate>Tue, 22 Dec 2026 06:30:00 +0000</pubDate>
-<category>CodeZine</category>
-<description> — CodeZine / score: 50 ()</description>
-</item>
-<item>
-<title>[50] iPad mini（A20 Pro）より電池が持つタブレット4機種～最大13,380mAh</title>
-<link>https://iphone-mania.jp/ipadmini-610687/</link>
-<guid isPermaLink="true">https://iphone-mania.jp/ipadmini-610687/</guid>
-<pubDate>Tue, 22 Dec 2026 06:21:45 +0000</pubDate>
-<category>iPhone Mania</category>
-<description>有機EL（OLED）のiPad mini（A20 Pro）は、4,900mAhのバッテリーで、動画視聴や編集、Web閲覧を混ぜた使い方をすると約8時間持ちます。海外メディアが挙げた4機種の最大はOnePlus Pad 4 […] — iPhone Mania / score: 50 ()</description>
-</item>
-<item>
-<title>[50] シスコ、AIエージェントが脅威調査を担う「Splunk SecOps on AWS」発表</title>
-<link>https://codezine.jp/article/detail/30777</link>
-<guid isPermaLink="true">https://codezine.jp/article/detail/30777</guid>
-<pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
-<category>CodeZine</category>
-<description> — CodeZine / score: 50 ()</description>
-</item>
-<item>
-<title>[50] Epic Gamesが自社製品をAIに学習させる行為を禁止へ、フォートナイトなど自社ライセンス製品に適用予定</title>
-<link>https://gigazine.net/news/20261222-epic-games-ai-training-tos/</link>
-<guid isPermaLink="true">https://gigazine.net/news/20261222-epic-games-ai-training-tos/</guid>
-<pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
-<category>GIGAZINE</category>
-<description>ゲーム「フォートナイト」などを開発するEpic Gamesがサービス利用規約を更新し、AI学習に関する条項を盛り込んだことが分かりました。Epic Gamesは以前から積極的にAIの導入を進めているため、一部では「自分たちはAIを使うのに他人から使われるのは嫌なのか」と反発する声が上がりましたが、CEOは「理由がある」として反論しています。 続きを読む... — GIGAZINE / score: 50 ()</description>
 </item>
 </channel>
 </rss>
