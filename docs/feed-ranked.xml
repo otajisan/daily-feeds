@@ -4,21 +4,21 @@
 <title>daily-feeds (Ranked)</title>
 <link>https://otajisan.github.io/daily-feeds</link>
 <description>日本語Tech記事とAI/LLM関連ニュースの集約フィード(Geminiによる注目度スコア付き)</description>
-<lastBuildDate>Tue, 22 Dec 2026 16:08:58 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 18:07:45 +0000</lastBuildDate>
 <atom:link href="https://otajisan.github.io/daily-feeds/feed-ranked.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>[60] Claude Platform release notes — December 21, 2026</title>
-<link>https://platform.claude.com/docs/en/release-notes/overview#claude-opus-5-6</link>
-<guid isPermaLink="true">https://platform.claude.com/docs/en/release-notes/overview#claude-opus-5-6</guid>
-<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+<title>[60] Claude Platform release notes — December 22, 2026</title>
+<link>https://platform.claude.com/docs/en/release-notes/overview#resumption</link>
+<guid isPermaLink="true">https://platform.claude.com/docs/en/release-notes/overview#resumption</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
 <category>Claude リリースノート</category>
-<description>We’ve launched Claude Opus 5.6 ( claude-opus-5-6 ), built for long-running agentic coding and knowledge work. It costs $4 USD per MTok of input and $20 USD per MTok of output. The model is available on the Claude API, Amazon Bedrock ( bedrock-runtime ) , Claude Platform on AWS , Claude Models on Google Cloud (Anthropic managed) , Claude Models on Google Cloud (Google managed) , and Claude in Microsoft Foundry . To get started, see What’s new in Claude Opus 5.6 and Prompting Claude Opus 5.6 . Cla — Claude リリースノート / score: 60 (Claudeプラットフォームのベータ機能リリースノート)</description>
+<description>We’ve launched Resumable Messages in beta with the resumption-2026-10-08 beta header. A response that stops at max_tokens , at the server timeout, or with pause_turn can return a resumption token. The client can send the complete blocks back with the token, and Claude continues from where it stopped. See Resumable Messages . — Claude リリースノート / score: 60 (Claudeプラットフォームのベータ機能リリースノート)</description>
 </item>
 <item>
 <title>[50] Build in the cloud, ship behind the air gap: Cloud-speed DevX with GDC Sandbox</title>
 <link>https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox/</link>
 <guid isPermaLink="true">https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox/</guid>
-<pubDate>Tue, 22 Dec 2026 16:06:21 +0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 18:06:13 +0000</pubDate>
 <category>Google Cloud Blog</category>
 <description> — Google Cloud Blog / score: 50 ()</description>
 </item>
@@ -26,9 +26,25 @@
 <title>[50] Code behind the air gap, ship at cloud speed: High-side DevX with Google Antigravity on Google Distributed Cloud</title>
 <link>https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/</link>
 <guid isPermaLink="true">https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/</guid>
-<pubDate>Tue, 22 Dec 2026 16:06:21 +0000</pubDate>
+<pubDate>Tue, 22 Dec 2026 18:06:13 +0000</pubDate>
 <category>Google Cloud Blog</category>
 <description> — Google Cloud Blog / score: 50 ()</description>
+</item>
+<item>
+<title>[50] Lenovoの11.6インチの折りたたみディスプレイを搭載したWindows 11 PC「Yoga Foldable Concept」の存在が明らかに</title>
+<link>https://taisy0.com/2026/12/23/232360.html</link>
+<guid isPermaLink="true">https://taisy0.com/2026/12/23/232360.html</guid>
+<pubDate>Tue, 22 Dec 2026 17:33:54 +0000</pubDate>
+<category>気になる、記になる…</category>
+<description>Windows Latestによると、Lenovoが、11.6インチの折りたたみディスプレイを搭載したWindows 11搭載PC「Yoga Foldable Concept」を開発していることが分かりました。 同サイト […] — 気になる、記になる… / score: 50 ()</description>
+</item>
+<item>
+<title>[50] コンビニ4社、合計5,000円以上のApple Gift Card購入かApple Accountへのチャージで10％還元するキャンペーンを開始（1月5日まで）</title>
+<link>https://taisy0.com/2026/12/23/232352.html</link>
+<guid isPermaLink="true">https://taisy0.com/2026/12/23/232352.html</guid>
+<pubDate>Tue, 22 Dec 2026 16:44:33 +0000</pubDate>
+<category>気になる、記になる…</category>
+<description>セブンイレブン、ローソン、ファミリーマート・ミニストップのコンビニ各社が、本日よりレジで累積5,000円以上をApple AccountにチャージもしくはApple Gift Cardを購入して登録すると、10%分のAp […] — 気になる、記になる… / score: 50 ()</description>
 </item>
 <item>
 <title>[50] Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に</title>
@@ -149,6 +165,14 @@
 <pubDate>Tue, 22 Dec 2026 12:33:00 +0000</pubDate>
 <category>GIGAZINE</category>
 <description>「三ツ矢サイダー」の冬の新商品として、果糖ブドウ糖液糖を使用せず砂糖だけで甘さを設計した「全糖処方」の強炭酸飲料『三ツ矢冬の贅沢スイート』が2026年12月22日(火)から登場したので、買ってきて飲んでみました。 続きを読む... — GIGAZINE / score: 50 ()</description>
+</item>
+<item>
+<title>[50] 卒論俺一人だけ一発OKだった。教授が「4年生の98％がAIを使ってる」という統計を出してきて、AI判定出た人は全部消してやり直しに→教授の判断もかなり危ういのでは？</title>
+<link>https://togetter.com/li/2787735</link>
+<guid isPermaLink="true">https://togetter.com/li/2787735</guid>
+<pubDate>Tue, 22 Dec 2026 12:31:10 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>卒論俺一人だけ一発OKだった。教授が「4年生の98％がAIを使ってる」という統計を出してきて、AI判定出た人は全部消してやり直しに→教授の判断もかなり危ういのでは？ — はてなブックマーク テクノロジー / score: 50 ()</description>
 </item>
 <item>
 <title>[50] 見た目はレトロ、処理性能は従来の2倍以上！ 3.5型Androidゲーム機「AYANEO POCKET Micro2」が予約受付中</title>
@@ -575,6 +599,14 @@
 <description>無料のAI翻訳サービス「Proton Translate」が登場。ログなし、AI学習なしのプライバシー重視／日本語を含む75言語対応で画像の翻訳も利用可能。開発者向けのAPIも — はてなブックマーク テクノロジー / score: 50 ()</description>
 </item>
 <item>
+<title>[50] AIには「失礼に頼んだほうがいい説」「専門家だと名乗らせた方がいい説」今のClaudeで確かめてみた</title>
+<link>https://zenn.dev/sdb_blog/articles/ai-politeness-persona</link>
+<guid isPermaLink="true">https://zenn.dev/sdb_blog/articles/ai-politeness-persona</guid>
+<pubDate>Tue, 22 Dec 2026 09:00:06 +0000</pubDate>
+<category>Zenn トレンド</category>
+<description>こんにちは！SDBの矢崎です！ Social Databank Advent Calendar 2026 22日目です！ 皆さん、仕事でもプライベートでもAIを頻繁に使ってらっしゃると思いますが、頼み方ってどれくらい意識してますか？私は性格上、たとえAIでもどうしても人として扱ってしまうので、ほぼ必ず丁寧語で会話してます。でも、社内の他の人のAIへの頼み方を見てみると、かなり人によってまちまち、という感じでした。 その時ふと、「AIには失礼な口調で頼むと正答率が上がる」という論文があったことを思い出しました。また、「あなたは〇〇の専門家です」と役割を与えるのが定番の小技として紹介されてい... — Zenn トレンド / score: 50 ()</description>
+</item>
+<item>
 <title>[50] DJI「Osmo Pocket 4シリーズ」が2026年に国内の複数のアワードで受賞</title>
 <link>https://ascii.jp/elem/000/004/463/4463386/?rss</link>
 <guid isPermaLink="true">https://ascii.jp/elem/000/004/463/4463386/?rss</guid>
@@ -629,6 +661,14 @@
 <pubDate>Tue, 22 Dec 2026 08:10:00 +0000</pubDate>
 <category>gihyo.jp</category>
 <description>Vercel所属の開発者Shu Ding氏は2026年12月21日、コードを色分けする実験的な等幅カラーフォント「Geist Mono Highlight」を開発し、Xで紹介した。 — gihyo.jp / score: 50 ()</description>
+</item>
+<item>
+<title>[50] 古いiPhoneでは銀行アプリが使えない時代に 三井住友銀行、8機種が対象外に</title>
+<link>https://ascii.jp/elem/000/004/463/4463035/</link>
+<guid isPermaLink="true">https://ascii.jp/elem/000/004/463/4463035/</guid>
+<pubDate>Tue, 22 Dec 2026 08:05:50 +0000</pubDate>
+<category>はてなブックマーク テクノロジー</category>
+<description>三井住友銀行は12月21日、「三井住友銀行アプリ」でiOS 18未満の端末のサポートを12月23日から順次終了すると発表した。対応OSを従来のiOS 15.2以上から引き上げるのは、快適で安全なサービスを提供するためとしている。今回は告知からサポート終了の開始まで、わずか2日しかない。 使えなくなる8機種、ブラウザーでのロ... — はてなブックマーク テクノロジー / score: 50 ()</description>
 </item>
 <item>
 <title>[50] 国交省など、2031年度末にETCセキュリティ規格を変更へ 旧規格のETC車載器は順次利用不可に</title>
@@ -719,6 +759,14 @@
 <description>人工知能向けに用いられる半導体の対中輸出規制を強化する内容の「2026年輸出規制近代化法」法案が、アメリカ上院での満場一致での可決に続いて、下院も331対0の満場一致で可決しました。法案はドナルド・トランプ大統領に回され、大統領が署名すると法律として成立します。 続きを読む... — GIGAZINE / score: 50 ()</description>
 </item>
 <item>
+<title>[50] 高さ調整が可能に！空中浮遊のようなアイソレーションを実現するデカップラー、DMSD「DMSD 60 Pro L」発表！</title>
+<link>https://computermusic.jp/2026/12/dmsd-60-pro-l/</link>
+<guid isPermaLink="true">https://computermusic.jp/2026/12/dmsd-60-pro-l/</guid>
+<pubDate>Tue, 22 Dec 2026 06:39:35 +0000</pubDate>
+<category>Computer Music Japan</category>
+<description>高さ調整が可能に！空中浮遊のようなアイソレーションを実現するデカップラー、DMSD「DMSD 60 Pro L」発表です。 DMSD 60 Pro L DMSD 60 PRO Lは、スピーカーとスタンドを徹底的にアイソレ... The post 高さ調整が可能に！空中浮遊のようなアイソレーションを実現するデカップラー、DMSD「DMSD 60 Pro L」発表！ first appeared on Computer Music Japan . — Computer Music Japan / score: 50 ()</description>
+</item>
+<item>
 <title>[50] skills .sh の人気上位を偽スキルが占めた LeaderboardCoup についてまとめてみた - piyolog</title>
 <link>https://piyolog.hatenadiary.jp/entry/2026/12/22/152809</link>
 <guid isPermaLink="true">https://piyolog.hatenadiary.jp/entry/2026/12/22/152809</guid>
@@ -757,54 +805,6 @@
 <pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
 <category>GIGAZINE</category>
 <description>ゲーム「フォートナイト」などを開発するEpic Gamesがサービス利用規約を更新し、AI学習に関する条項を盛り込んだことが分かりました。Epic Gamesは以前から積極的にAIの導入を進めているため、一部では「自分たちはAIを使うのに他人から使われるのは嫌なのか」と反発する声が上がりましたが、CEOは「理由がある」として反論しています。 続きを読む... — GIGAZINE / score: 50 ()</description>
-</item>
-<item>
-<title>[50] パンを焼くのに20秒。トースターを1万2000Wに魔改造した猛者、現る</title>
-<link>https://www.gizmodo.jp/article/2612-12000w-toaster-mod/</link>
-<guid isPermaLink="true">https://www.gizmodo.jp/article/2612-12000w-toaster-mod/</guid>
-<pubDate>Tue, 22 Dec 2026 06:00:00 +0000</pubDate>
-<category>ギズモード・ジャパン</category>
-<description>とあるYouTubeクリエイターが給湯器用のヒーター4本を搭載した消費電力1万2000Wのトースターを自作、わずか20秒でパン焼きに成功しました。 — ギズモード・ジャパン / score: 50 ()</description>
-</item>
-<item>
-<title>[50] 経産省とIPA、情報処理技術者試験などの2027年度以降の新制度発表</title>
-<link>https://internet.watch.impress.co.jp/docs/news/2166911.html</link>
-<guid isPermaLink="true">https://internet.watch.impress.co.jp/docs/news/2166911.html</guid>
-<pubDate>Tue, 22 Dec 2026 05:58:03 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>経産省とIPA、情報処理技術者試験などの2027年度以降の新制度発表 — はてなブックマーク テクノロジー / score: 50 ()</description>
-</item>
-<item>
-<title>[50] 【New Relic】わざと暴走させたBedrockに4分で気づけた！直すとコストは約91%減</title>
-<link>https://qiita.com/KyoyaNishida/items/2456b6a79bdca11a61b1?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</link>
-<guid isPermaLink="true">https://qiita.com/KyoyaNishida/items/2456b6a79bdca11a61b1?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items</guid>
-<pubDate>Tue, 22 Dec 2026 05:53:32 +0000</pubDate>
-<category>Qiita 人気記事</category>
-<description>はじめに 生成AIのAPIは、使った分だけ料金がかかります。 だから、バグで呼びすぎても、請求を見るまで気づけないかもしれません。 そこで、Amazon Bedrockの呼び出しをNew Relic AI Monitoringで記録して、わざとコストを暴走させてみました。... — Qiita 人気記事 / score: 50 ()</description>
-</item>
-<item>
-<title>[50] SSD生産を東芝が手放す。キオクシアに譲渡しニアラインHDDを強化</title>
-<link>https://pc.watch.impress.co.jp/docs/news/2166799.html</link>
-<guid isPermaLink="true">https://pc.watch.impress.co.jp/docs/news/2166799.html</guid>
-<pubDate>Tue, 22 Dec 2026 05:45:29 +0000</pubDate>
-<category>はてなブックマーク テクノロジー</category>
-<description>SSD生産を東芝が手放す。キオクシアに譲渡しニアラインHDDを強化 — はてなブックマーク テクノロジー / score: 50 ()</description>
-</item>
-<item>
-<title>[50] 「Movable Type」に“緊急”を含む4件の脆弱性、一部はすでに攻撃を観測／認証なしで「Perl」コードが実行されるおそれも。サポート終了版にも影響</title>
-<link>https://forest.watch.impress.co.jp/docs/news/2166885.html</link>
-<guid isPermaLink="true">https://forest.watch.impress.co.jp/docs/news/2166885.html</guid>
-<pubDate>Tue, 22 Dec 2026 05:44:36 +0000</pubDate>
-<category>窓の杜</category>
-<description>シックス・アパート（株）は12月22日、「Movable Type」「Movable Type Premium」のセキュリティアップデートを発表した。認証を経ずに任意の「Perl」コードを実行されるおそれがある問題など、4件の脆弱性が修正されている。一部の脆弱性はすでに攻撃が観測されており、速やかな対応が必要だ。 — 窓の杜 / score: 50 ()</description>
-</item>
-<item>
-<title>[50] テキサス州のデータセンター計画、6割以上が「顧客ゼロ」のまま送電網に接続申請</title>
-<link>https://www.gizmodo.jp/article/2612-texas-ai-data-centers-ercot-audit-ownership-customers-xsh/</link>
-<guid isPermaLink="true">https://www.gizmodo.jp/article/2612-texas-ai-data-centers-ercot-audit-ownership-customers-xsh/</guid>
-<pubDate>Tue, 22 Dec 2026 05:35:00 +0000</pubDate>
-<category>ギズモード・ジャパン</category>
-<description>テキサス州のデータセンター計画の6割以上が、まだ顧客がいないにもかかわらず、地域の送電網運用機関に大規模需要がある前提で接続申請をしていることが分かりました。 — ギズモード・ジャパン / score: 50 ()</description>
 </item>
 </channel>
 </rss>
